@@ -60,6 +60,10 @@ def page(path, title, desc, kicker, h1, lead, body, crumbs=None):
           'referrer:function(){try{var u=new URL(document.referrer);return u.origin+u.pathname}catch(e){return ""}}};</script>'
           '<script data-goatcounter="https://vhg-guide.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>')
     pic = ic(PAGE_ICONS.get(path, "book"))
+    rid = dex.region_of(path, PAGE_ICONS)
+    is_topic = rid and not path.startswith("regions/")
+    bcls = " ".join(c for c in (f"rg-{rid}" if rid else "", "topic" if is_topic else "") if c)
+    bcls = f' class="{bcls}"' if bcls else ""
     out = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(title)}</title>
@@ -73,9 +77,9 @@ def page(path, title, desc, kicker, h1, lead, body, crumbs=None):
 <script>document.documentElement.classList.add("navjs")</script>
 {gc}
 </head>
-<body><a class="skip" href="#main">Skip to main content</a>
+<body{bcls}><a class="skip" href="#main">Skip to main content</a>
 <header><nav id="site-nav" aria-label="Main"><a class="brand" href="{P}index.html">{NAME}</a><button type="button" class="navtoggle" aria-expanded="false" aria-controls="site-nav">Menu</button>{nav}</nav>
-<small>{kicker}</small><div class="hero"><span class="pic">{pic}</span><h1>{h1}</h1></div><p>{lead}</p>
+<span class="hero-art" aria-hidden="true">{pic}</span><small>{kicker}</small><div class="hero"><span class="pic">{pic}</span><h1>{h1}</h1></div><p>{lead}</p>
 <button type="button" class="readaloud" hidden>{ic("speaker")}<span>Read aloud</span></button></header>
 <main id="main">
 {body}
@@ -106,7 +110,7 @@ URLS = []
 # ---------------- Home ----------------
 # Picture tiles: one big symbol and one to three words each, so the site can be used without reading much.
 TILE_GROUPS = [
-    ("Help now", [("help.html", "phone", "Get help", "Call or text someone", "tile-help"),
+    ("Start here", [("help.html", "phone", "Get help", "Call or text someone", ""),
                   ("basics.html", "food", "Food and bills", "Food, heat, phone", ""),
                   ("help-groups.html", "peer_support", "Help groups", "Drinking, drugs, betting", ""),
                   ("rides.html", "transportation", "Rides", "Bus, Medicaid, seniors", ""),

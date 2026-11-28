@@ -83,6 +83,17 @@ def region_cards(ic, page_icons):
         f'<span class="dx-n">0</span> of {len(r[5])} learned</span></a></li>' for r in REGIONS) + "</ul>"
 
 
+def region_of(path, page_icons):
+    """The region id a page belongs to (a region page or one of its topics), or None."""
+    if path.startswith("regions/"):
+        rid = path[len("regions/"):-len(".html")]
+        return rid if any(r[0] == rid for r in REGIONS) else None
+    for r, t in all_topics(page_icons):
+        if t[0] == path:
+            return r[0]
+    return None
+
+
 def wrap(path, body, ic, page_icons):
     """Adds the region strip on top and Next up at the bottom of any page that belongs to a region."""
     flat = all_topics(page_icons)

@@ -198,3 +198,22 @@ a.bq-res b{grid-area:n;color:#0f6b6b;text-decoration:underline}
 .bq-line{grid-area:l;font-size:.95rem;color:#3d4a45}
 .bq-some{color:#3d4a45}
 #bq-results:focus{outline:none}
+/* Visual polish: each region gets its own colour at the top, and topic pages read as cards */
+header{position:relative;overflow:hidden;background:var(--deep);background-image:radial-gradient(circle at 85% 20%,rgba(255,255,255,.10) 0,rgba(255,255,255,0) 45%),linear-gradient(135deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.22) 100%)}
+body[class*="rg-"] header{background-color:var(--rg)}
+header>*{position:relative}
+header .hero-art{position:absolute;right:max(10px,calc((100vw - 1180px)/2));bottom:-40px;width:260px;height:260px;opacity:.12;pointer-events:none}
+header .hero-art .ic{width:100%;height:100%;color:#fff}
+@media (max-width:700px){header .hero-art{width:160px;height:160px;bottom:-24px;right:-20px}}
+.topic main>section:not(.tensec):not(:has(#src-h)){background:#fff;border:1px solid var(--line);border-left:6px solid var(--rg);border-radius:14px;padding:18px 22px;margin:0 0 22px}
+.topic main>section h2{color:var(--deep)}
+.topic main>section h2 .ic,.topic .tensec h2{color:var(--rg)}
+.topic main>section>:last-child{margin-bottom:0}
+.topic ol.steps{list-style:none;padding:0;counter-reset:st}
+.topic ol.steps li{counter-increment:st;position:relative;padding:4px 0 4px 48px;min-height:36px}
+.topic ol.steps li::before{content:counter(st);position:absolute;left:0;top:2px;width:34px;height:34px;border-radius:50%;background:var(--rg);color:#fff;font:700 17px/34px system-ui,sans-serif;text-align:center}
+.topic main>section ul:not(.tiles):not(.src) li{margin:0 0 8px}
+.topic main>section ul:not(.tiles):not(.src) li::marker{color:var(--rg)}
+.topic table{border-radius:10px;overflow:hidden}
+.topic th{background:color-mix(in srgb,var(--rg) 12%,#fff)}
+@media print{header .hero-art{display:none}.topic main>section{border:0;padding:0}}
