@@ -62,15 +62,6 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding-top:18px;font-si
 .say li{margin:.15rem 0;font-weight:600}
 h2 .ic{vertical-align:-4px;margin-right:.35rem}
 /* Picture-first navigation: big symbols so people who read little can still find their way */
-.helpbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:#fff;border-bottom:3px solid #a3261b;padding:8px max(12px,calc((100vw - 1080px)/2))}
-.hb-t{font-weight:700;color:#7a1c13;margin-right:6px}
-.hb{display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:6px 14px 6px 10px;border-radius:12px;text-decoration:none;color:#fff;font-weight:700;line-height:1.1}
-.hb .ic{width:30px;height:30px;color:#fff}
-.hb b{display:block;font-size:22px}
-.hb small{display:block;font-size:13px;font-weight:600}
-.hb.red{background:#a3261b}.hb.green{background:var(--deep)}.hb.blue{background:var(--link)}
-.hb.more{background:#fff;color:var(--deep);border:2px solid var(--deep)}.hb.more .ic{color:var(--deep)}
-.hb:hover{filter:brightness(1.12)}
 .hero{display:flex;align-items:center;gap:18px}
 .pic{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;flex:none}
 header .pic{width:84px;height:84px;background:#f0d79a}
@@ -92,13 +83,11 @@ ul.tiles.big{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
 ul.tiles.big .tl{font-size:26px}
 .card .iconrow .ic{width:44px;height:44px}
 @media (max-width:600px){
- .hb-t{width:100%}
- .hb{flex:1 1 40%;justify-content:flex-start}
  header .pic{width:64px;height:64px}header .pic .ic{width:40px;height:40px}
  ul.tiles{grid-template-columns:repeat(2,1fr)}
  .tile .pic{width:72px;height:72px}
 }
-@media print{.helpbar,.readaloud{display:none}}
+@media print{.readaloud{display:none}}
 .lead2{font-size:22px;font-weight:700;color:var(--deep);margin:0 0 16px}
 ul.todo{list-style:none;padding:0;columns:2 300px;column-gap:28px}
 ul.todo li{position:relative;padding:6px 0 6px 40px;break-inside:avoid;min-height:36px}
@@ -112,7 +101,7 @@ table.fill td{height:40px}
 .worksheet p{line-height:2.4}
 ol.steps li{margin:0 0 10px}
 @media print{
- header nav,header .pic,header small,.helpbar,.printbtn,.readaloud,footer,.skip,section:has(#src-h),.note{display:none!important}
+ header nav,header .pic,header small,.printbtn,.readaloud,footer,.skip,section:has(#src-h),.note{display:none!important}
  header{padding:0}header h1{font-size:20pt;color:#000;margin:0 0 6pt}
  body{font-size:12pt;background:#fff}
  main{padding:0}
@@ -173,8 +162,6 @@ ul.dextiles .tile.done{background:#f2f8f3}
 .dx-done{display:inline-flex;align-items:center;gap:4px;font-weight:700;color:#1f6a3a;font-size:15px}
 .dx-done[hidden]{display:none}
 @media print{.dexbar,.nextup,.dxprog{display:none}}
-.quickexit-wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0 0 20px}
-a.quickexit{display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;border-radius:10px;background:#8b1d1d;color:#fff;font-weight:700;text-decoration:none}
 .dx-region .ic,button.learn .ic,.dx-done .ic{color:currentColor}
 ul.dextiles .tile .pic .ic{color:var(--rg)}
 .rg-love{--rg:#a3266b}.rg-world{--rg:#0f6b6b}.rg-skills{--rg:#4f5d16}

@@ -35,7 +35,3 @@
   });
   paint();
 })();
-document.addEventListener("click", function (e) {
-  var q = e.target.closest && e.target.closest("a.quickexit");
-  if (q) { e.preventDefault(); window.location.replace(q.href); }
-});
