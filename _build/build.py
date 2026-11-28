@@ -38,14 +38,6 @@ import beliefs
 PAGE_ICONS.update(beliefs.page_icons())
 PAGE_ICONS.update({_fc.page_path(s): "map_pin" for s in _fc.CARDS if s != "united-states"})
 
-# Big tap-to-call buttons that sit at the top of every page.
-HELPBAR = ('<nav class="helpbar" aria-label="Get help now"><span class="hb-t">Get help now</span>'
-           '<a class="hb red" href="tel:911">{i911}<span><span class="sr">Call </span><b>911</b><small>Emergency</small></span></a>'
-           '<a class="hb green" href="tel:988">{i988}<span><span class="sr">Call </span><b>988</b><small>Crisis, talk</small></span></a>'
-           '<a class="hb blue" href="tel:211">{i211}<span><span class="sr">Call </span><b>211</b><small>Food, rent, bills</small></span></a>'
-           '<a class="hb more" href="{P}help.html">{imore}<span><b>More</b><small>help</small></span></a></nav>')
-
-
 def ic(name):
     return ('<svg class="ic" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">'
             f'<use href="{{P}}assets/icons.svg#{name}"/></svg>')
@@ -68,7 +60,6 @@ def page(path, title, desc, kicker, h1, lead, body, crumbs=None):
           'referrer:function(){try{var u=new URL(document.referrer);return u.origin+u.pathname}catch(e){return ""}}};</script>'
           '<script data-goatcounter="https://vhg-guide.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>')
     pic = ic(PAGE_ICONS.get(path, "book"))
-    helpbar = HELPBAR.format(i911=ic("siren"), i988=ic("crisis"), i211=ic("phone"), imore=ic("bigarrow"), P="{P}")
     out = f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(title)}</title>
@@ -83,13 +74,12 @@ def page(path, title, desc, kicker, h1, lead, body, crumbs=None):
 {gc}
 </head>
 <body><a class="skip" href="#main">Skip to main content</a>
-{helpbar}
 <header><nav id="site-nav" aria-label="Main"><a class="brand" href="{P}index.html">{NAME}</a><button type="button" class="navtoggle" aria-expanded="false" aria-controls="site-nav">Menu</button>{nav}</nav>
 <small>{kicker}</small><div class="hero"><span class="pic">{pic}</span><h1>{h1}</h1></div><p>{lead}</p>
 <button type="button" class="readaloud" hidden>{ic("speaker")}<span>Read aloud</span></button></header>
 <main id="main">
 {body}
-<footer><p>{NAME} is a free guide to the things everyone is expected to know and do, created and maintained by <a href="https://travisvought.com/">Travis Vought</a>. <a href="mailto:travis@vethomeguard.org?subject=Earth%20Rules%20correction">Report a mistake</a> · <a href="{P}about.html">About and sources</a> · <a href="{P}privacy.html">Privacy</a></p>
+<footer><p>{NAME} is a free guide to the things everyone is expected to know and do, created and maintained by <a href="https://travisvought.com/">Travis Vought</a>. <a href="mailto:travis@vethomeguard.org?subject=Earth%20Rules%20correction">Report a mistake</a> · <a href="{P}about.html">About and sources</a> · <a href="{P}privacy.html">Privacy</a> · <a href="{P}help.html">Help lines</a></p>
 <p>General information from official and published sources, with the date each was checked. It is not legal, tax, financial or medical advice. Rules change and differ by state, so confirm with the source before you act.</p>
 <p>Need help finding local services? <a href="https://www.yogamomtalk.com/">Yoga Mom Talk</a> (moms and families) · <a href="https://mobilitytalk.org/">Mobility Talk</a> (disability and mobility) · <a href="https://guide.vethomeguard.org/">Veteran Resource Guide</a> (veterans and their families) · <a href="https://ninas-map.com/">Nina's Map</a> (Native communities)</p></footer>
 </main><script src="{P}assets/nav.js" defer></script><script src="{P}assets/read.js" defer></script><script src="{P}assets/dex.js" defer></script></body></html>

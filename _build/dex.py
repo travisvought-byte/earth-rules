@@ -127,9 +127,7 @@ def build(page, ic, ext, checklist, checked, tiles, URLS, page_icons):
     # ---------- topic pages ----------
     for e in ENTRIES:
         r = next(r for r in REGIONS if r[0] == e["region"])
-        b = ('<p class="quickexit-wrap"><a class="quickexit" href="https://www.google.com/">Leave this site fast</a> '
-             '<span>Takes you to Google and won\'t come back here with the Back button.</span></p>') if e["slug"] == "leaving-abuse" else ""
-        b += f"""<section class="tensec rg-{r[0]}" aria-labelledby="q-h"><h2 id="q-h">In 10 seconds</h2>
+        b = f"""<section class="tensec rg-{r[0]}" aria-labelledby="q-h"><h2 id="q-h">In 10 seconds</h2>
 <p><strong>What it is:</strong> {links(e["what"])}</p><p><strong>Why it matters:</strong> {links(e["why"])}</p></section>
 <section aria-labelledby="st-h"><h2 id="st-h">{ic("yes")} Do this first</h2><ol class="steps">{"".join(f"<li>{links(s)}</li>" for s in e["steps"])}</ol></section>"""
         if e["numbers"]:
