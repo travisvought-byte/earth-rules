@@ -123,6 +123,7 @@ def build(page, ic, ext, checklist, checked, URLS):
        pol_say + where(police_fed, police_oh) +
        f'<section aria-labelledby="vic-h"><h2 id="vic-h">{ic("shield")} If you are the victim</h2>{victims}</section>' +
        '<p class="note">Keep your hands visible, stay calm, and don\'t run or physically resist, even if you believe the stop is wrong. Challenge it later with a lawyer. Write down badge numbers and car numbers when you can.</p>' +
+       '<p class="note">Arrested, jailed or dealing with a court in Ohio? Abuse of Office explains <a href="https://abuseofoffice.org/rights.html">your rights when arrested or jailed in Ohio</a> in plain words, with the law each one comes from.</p>' +
        enforce_note + checked([amend(4), amend(5), amend(6), amend(8), case("Miranda v. Arizona", 384, 436, 1966), case("Gideon v. Wainwright", 372, 335, 1963),
                                case("Berghuis v. Thompkins", 560, 370, 2010), case("Rodriguez v. United States", 575, 348, 2015),
                                orc("2921.29"), orc("2945.71"), ohcon("1.10"), ohcon("1.10a", "Ohio Constitution, Article I, Section 10a"), usc(18, 3771)]))
@@ -291,7 +292,9 @@ def build(page, ic, ext, checklist, checked, URLS):
     ])
     rp("veterans", "Your rights as a veteran or service member", "Your rights as a veteran or service member: your job back, VA appeals, free claim help, records, interest caps, leases and hiring preference.",
        "Your rights as a veteran or service member.", "You served. These are yours.",
-       where(vet_fed, vet_oh) + enforce_note +
+       where(vet_fed, vet_oh) +
+       '<p class="note">For VA benefits and local help for veterans and their families in every state, see the <a href="https://guide.vethomeguard.org/">Veteran Resource Guide</a>. Have a bad paper discharge? It also explains <a href="https://guide.vethomeguard.org/bad-paper/">what you can still get, and how to upgrade it</a>.</p>' +
+       enforce_note +
        checked([usc(38, 4312), usc(38, "5104C"), ext("https://www.va.gov/resources/choosing-a-decision-review-option/", "VA decision reviews"), usc(50, 3937), usc(50, 3955), usc(5, 2108), orc("4112.02")]))
 
     # ================= Disability =================
@@ -311,6 +314,7 @@ def build(page, ic, ext, checklist, checked, URLS):
        "Your rights with a disability.", "Access is not a favor. It is a right.",
        where(dis_fed, dis_oh) +
        '<p class="note">Complaints: ' + ext("https://www.ada.gov/", "ADA.gov") + ' for access problems.</p>' +
+       '<p class="note">Which office handles a problem at work, in housing, at school or with benefits, and how long you have: <a href="https://mobilitytalk.org/know-your-rights.html">Know your rights, from Mobility Talk</a>, which also lists disability and mobility help in every state.</p>' +
        enforce_note + checked([usc(42, 12182), usc(42, 12132), usc(42, 12112), cfr(28, "36.302"), usc(49, 41705), orc("4112.02"), orc("955.43")]))
 
     # ================= Index =================

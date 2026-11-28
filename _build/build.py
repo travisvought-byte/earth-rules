@@ -43,6 +43,37 @@ def ic(name):
             f'<use href="{{P}}assets/icons.svg#{name}"/></svg>')
 
 
+# Sister guides, in the shared order (owner direction, November 28, 2026: guides link to each other by how visitors
+# identify). Every page footer lists them all; Abuse of Office covers Ohio only, so its link says so.
+RELATED = ('More free guides: <a href="https://guide.vethomeguard.org/">Veteran Resource Guide</a> (veterans and their families) · '
+           '<a href="https://mobilitytalk.org/">Mobility Talk</a> (disability and mobility help) · '
+           '<a href="https://www.yogamomtalk.com/">Yoga Mom Talk</a> (moms, parents and families) · '
+           '<a href="https://ninas-map.com/">Nina\'s Map</a> (Native and Indigenous people) · '
+           '<a href="https://abuseofoffice.org/">Abuse of Office (Ohio)</a> (rights with police, jails and courts) · '
+           '<a href="https://the-reefer.com/">The Reefer</a> (cannabis laws and help in every state) · '
+           '<a href="https://www.findbingo.org/">Find Bingo</a> (bingo games and senior centers near you)')
+
+# "More help made for you": one picture tile per kind of visitor, each opening the sister guide made for them
+# (home page and Get help page). The big words say who it is for, in a few words like the other tiles; the small
+# words name the guide.
+MADE_FOR_YOU = [
+    ("https://guide.vethomeguard.org/", "veterans", "Veteran or military family", "Veteran Resource Guide"),
+    ("https://mobilitytalk.org/", "equipment", "Living with a disability", "Mobility Talk"),
+    ("https://www.yogamomtalk.com/", "children", "Mom or parent", "Yoga Mom Talk"),
+    ("https://ninas-map.com/", "map_pin", "Native American or Indigenous", "Nina's Map"),
+    ("https://abuseofoffice.org/rights.html", "shield", "Arrested or jailed in Ohio", "Your rights: Abuse of Office"),
+    ("https://the-reefer.com/", "medical", "Medical cannabis patient", "The Reefer"),
+    ("https://www.findbingo.org/", "peer_support", "Bingo or a senior center", "Find Bingo"),
+]
+
+
+def made_for_you(hid):
+    tl = "".join(f'<li><a class="tile" href="{h}" target="_blank" rel="noopener"><span class="pic">{ic(i)}</span><span class="tl">{w}</span>'
+                 f'<span class="th">{g}</span><span class="sr"> (opens in a new tab)</span></a></li>' for h, i, w, g in MADE_FOR_YOU)
+    return (f'<section aria-labelledby="{hid}"><h2 id="{hid}">More help made for you</h2>'
+            f'<p class="lead2">Free guides, each made for one group of people. Tap the one that fits you.</p><ul class="tiles">{tl}</ul></section>')
+
+
 def ext(url, text):
     return f'<a href="{url}" target="_blank" rel="noopener">{text}<span class="sr"> (opens in a new tab)</span></a>'
 
@@ -85,7 +116,7 @@ def page(path, title, desc, kicker, h1, lead, body, crumbs=None):
 {body}
 <footer><p>{NAME} is a free guide to the things everyone is expected to know and do, created and maintained by <a href="https://travisvought.com/">Travis Vought</a>. <a href="mailto:travis@vethomeguard.org?subject=Earth%20Rules%20correction">Report a mistake</a> · <a href="{P}about.html">About and sources</a> · <a href="{P}privacy.html">Privacy</a> · <a href="{P}help.html">Help lines</a></p>
 <p>General information from official and published sources, with the date each was checked. It is not legal, tax, financial or medical advice. Rules change and differ by state, so confirm with the source before you act.</p>
-<p>Need help finding local services? <a href="https://www.yogamomtalk.com/">Yoga Mom Talk</a> (moms and families) · <a href="https://mobilitytalk.org/">Mobility Talk</a> (disability and mobility) · <a href="https://guide.vethomeguard.org/">Veteran Resource Guide</a> (veterans and their families) · <a href="https://ninas-map.com/">Nina's Map</a> (Native communities)</p></footer>
+<p>{RELATED}</p></footer>
 </main><script src="{P}assets/nav.js" defer></script><script src="{P}assets/read.js" defer></script><script src="{P}assets/dex.js" defer></script></body></html>
 """
     out = out.replace("{P}", P)
@@ -127,6 +158,7 @@ def tiles(items):
 home = f"""
 <p class="lead2">Tap a picture.</p>
 {"".join(f'<section aria-labelledby="tg{n}"><h2 id="tg{n}">{g}</h2>{tiles(t)}</section>' for n, (g, t) in enumerate(TILE_GROUPS))}
+{made_for_you("mfy-h")}
 <section aria-labelledby="rg-h"><h2 id="rg-h">Explore your life</h2><p class="lead2">{len(dex.REGIONS)} regions. Learn them in any order and watch your progress fill up. <a href="explore.html">See the whole map</a>.</p>{dex.region_cards(ic, PAGE_ICONS)}</section>
 <section aria-labelledby="why-h" class="panel"><h2 id="why-h">Why this exists</h2><p>Nobody hands you a manual. School covers the quadratic formula and skips how to file a tax return, build credit, change your address or make a friend after college. Earth Rules puts those things in one place, in plain words, with a link to the official source for every rule and the date it was checked.</p><p>Where someone already explains a topic well, such as the IRS, USA.gov or Khan Academy, we link to them instead of rewriting it.</p></section>
 """
@@ -322,6 +354,7 @@ hp = f"""
 <li><a class="tile" href="https://www.consumerfinance.gov/" target="_blank" rel="noopener"><span class="pic">{ic("dollar")}</span><span class="tl">Money trouble</span><span class="th">Debt, bills, scams</span><span class="sr"> (opens in a new tab)</span></a></li>
 <li><a class="tile" href="https://www.usa.gov/benefits" target="_blank" rel="noopener"><span class="pic">{ic("benefits")}</span><span class="tl">Benefits</span><span class="th">Government help</span><span class="sr"> (opens in a new tab)</span></a></li>
 </ul></section>
+{made_for_you("mfy-h")}
 <section aria-labelledby="h3x"><h2 id="h3x">What each one does</h2>{checklist([
  ("siren", "<strong>911</strong> sends police, fire or an ambulance. Use it when someone is in danger right now."),
  ("crisis", "<strong>988</strong> is the Suicide and Crisis Lifeline. Call or text when things feel too heavy, for you or someone else. Veterans, press 1."),
@@ -369,6 +402,8 @@ oh = f"""
  ("benefits", ext("https://benefits.ohio.gov/", "Ohio Benefits") + ": food, health coverage and cash assistance applications."),
  ("rights_legal", ext("https://www.ohiolegalhelp.org/", "Ohio Legal Help") + ": free legal information and help finding a lawyer."),
  ("phone", "Dial <a href=\"tel:211\">211</a> for local help anywhere in Ohio."),
+ ("shield", "Arrested, jailed or dealing with a court in Ohio? <a href=\"https://abuseofoffice.org/rights.html\">Your rights when arrested or jailed in Ohio</a>, from Abuse of Office."),
+ ("peer_support", "Bingo games and senior centers near you: <a href=\"https://www.findbingo.org/ohio/\">Find Bingo in Ohio</a>."),
 ])}</section>
 {checked([ext("https://codes.ohio.gov/ohio-revised-code/section-4507.09", "Ohio Revised Code 4507.09"), ext("https://bmv.ohio.gov/", "Ohio BMV"), ext("https://tax.ohio.gov/", "Ohio Department of Taxation"), ext("https://www.ohiosos.gov/", "Ohio Secretary of State")])}
 """
