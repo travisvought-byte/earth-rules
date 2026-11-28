@@ -139,7 +139,7 @@ ENTRIES = [
 <li><strong>Work permit:</strong> Every minor age 14 through 17 needs a work permit. No minor can work more than 5 hours in a row without a 30-minute break.</li>
 <li><strong>Teen hours:</strong> Under 16, Ohio follows the same hour limits as federal law. Since October 9, 2026, Ohio also lets you work until 9 p.m. the night before a day with no school, if a parent says yes. Federal law can still be stricter. At 16 and 17, you can't start before 7 a.m. on a school day or work past 11 p.m. on a school night.</li>
 <li><strong>Voting at 17:</strong> If you will be 18 by the general election, you can register and vote in that year's primary to choose candidates. You can't vote on issues until you are 18.</li>
-<li><strong>Cannabis:</strong> Adult-use cannabis is legal only for people 21 and older, and stores must check a government photo ID.</li>
+<li><strong>Cannabis:</strong> Adult-use cannabis is legal only for people 21 and older, and stores must check a government photo ID. Cannabis laws differ from state to state; <a href="https://the-reefer.com/">The Reefer</a> covers cannabis laws and help in every state.</li>
 </ul>''',
         "sources": [
             ("https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture", "US Department of Labor: Fact Sheet 43, child labor rules"),
