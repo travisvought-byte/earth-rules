@@ -156,7 +156,7 @@ def tiles(items):
         for h, i, t, d, c in items) + "</ul>"
 
 
-home = summit_promo.card("Community event · Columbus, Ohio", "Two days of plain-language cannabis education for veterans, people with disabilities, moms and families, patients and the cannabis community: learning, clearing a record (expungement), cooking and healing.", track="earthrules:summit") + f"""
+home = summit_promo.card("Community event · Columbus, Ohio", "Two days of plain-language cannabis education for veterans, people with disabilities, moms and families, patients and the cannabis community: learning, record sealing and expungement, cooking and healing.", track="earthrules:summit") + f"""
 <p class="lead2">Tap a picture.</p>
 {"".join(f'<section aria-labelledby="tg{n}"><h2 id="tg{n}">{g}</h2>{tiles(t)}</section>' for n, (g, t) in enumerate(TILE_GROUPS))}
 {made_for_you("mfy-h")}
