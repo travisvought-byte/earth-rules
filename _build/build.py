@@ -50,6 +50,7 @@ RELATED = ('More free guides: <a href="https://guide.vethomeguard.org/">Veteran 
            '<a href="https://mobilitytalk.org/">Mobility Talk</a> (disability and mobility help) · '
            '<a href="https://www.yogamomtalk.com/">Yoga Mom Talk</a> (moms, parents and families) · '
            '<a href="https://ninas-map.com/">Nina\'s Map</a> (Native and Indigenous people) · '
+           '<a href="https://afromaps.org/">Afromaps</a> (Black communities: organizing, land, funding and help) · '
            '<a href="https://abuseofoffice.org/">Abuse of Office (Ohio)</a> (rights with police, jails and courts) · '
            '<a href="https://the-reefer.com/">The Reefer</a> (cannabis laws and help in every state) · '
            '<a href="https://www.findbingo.org/">Find Bingo</a> (bingo games and senior centers near you)')
@@ -62,6 +63,7 @@ MADE_FOR_YOU = [
     ("https://mobilitytalk.org/", "equipment", "Living with a disability", "Mobility Talk"),
     ("https://www.yogamomtalk.com/", "children", "Mom or parent", "Yoga Mom Talk"),
     ("https://ninas-map.com/", "map_pin", "Native American or Indigenous", "Nina's Map"),
+    ("https://afromaps.org/", "independent_living", "Black, or building Black community", "Afromaps"),
     ("https://abuseofoffice.org/rights.html", "shield", "Arrested or jailed in Ohio", "Your rights: Abuse of Office"),
     ("https://the-reefer.com/", "medical", "Medical cannabis patient", "The Reefer"),
     ("https://www.findbingo.org/", "peer_support", "Bingo or a senior center", "Find Bingo"),
