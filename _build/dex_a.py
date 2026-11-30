@@ -95,7 +95,8 @@ ENTRIES = [
             ("Finding ongoing help", '''<p>Treatment works. To find a therapist, counselor or treatment program near you:</p><ul><li><a href="https://findtreatment.gov/">FindTreatment.gov</a> is a free, confidential and anonymous federal search for mental health and substance use care.</li><li>SAMHSA's National Helpline, <a href="tel:18006624357">1-800-662-4357</a>, is free, open 24/7, in English and Spanish. It gives referrals, not counseling.</li><li>Your doctor can also refer you. See <a href="coverage.html">coverage</a> for how insurance helps pay, and <a href="help.html">help</a> for more hotlines.</li></ul><p>The same steps work for you. If you are the one struggling, you can call or text 988 too.</p>'''),
         ],
         "everywhere": '''<p>Everywhere, asking directly, listening, and connecting someone to a trusted person or professional helps. Many countries have their own crisis lines. See <a href="help.html">help</a>.</p>''',
-        "us": '''<p>988 works anywhere in the US by call, text or chat. SAMHSA, a federal agency, runs the National Helpline and FindTreatment.gov.</p>''',
+        "us": '''<p>988 works anywhere in the US by call, text or chat. SAMHSA, a federal agency, runs the National Helpline and FindTreatment.gov.</p>
+<p>Veterans and their families: the <a href="https://guide.vethomeguard.org/">Veteran Resource Guide</a> lists VA mental health care and local help for veterans in every state.</p>''',
         "ohio": '''<p>Ohio also runs the Ohio CareLine, <a href="tel:18007209616">1-800-720-9616</a>, a free, 24/7 call line staffed by behavioral health professionals for personal or family crises.</p>''',
         "sources": [
             ("https://www.nimh.nih.gov/health/publications/5-action-steps-for-helping-someone-in-emotional-pain", "NIMH: 5 action steps for helping someone in emotional pain"),
@@ -237,7 +238,8 @@ ENTRIES = [
             ("Help paying for repairs", '''<ul><li><strong>USDA Section 504</strong> helps very-low-income owners in rural areas. Loans up to $40,000 at 1% interest. Grants up to $10,000 for owners 62 and older. Apply year-round at your local USDA Rural Development office.</li><li>Your local Area Agency on Aging and city or county housing office may know of other repair programs. See <a href="aging-caregiving.html">aging and caregiving</a>.</li></ul>'''),
         ],
         "everywhere": '''<p>Everywhere, working smoke alarms and knowing how to shut off water and power make a home safer. Gas and big electrical work belong to licensed pros.</p>''',
-        "us": '''<p>In the US, the US Fire Administration and the Consumer Product Safety Commission publish free home safety guides. Renters: repairs may be your landlord's job. See <a href="rights/tenants.html">tenants' rights</a>.</p>''',
+        "us": '''<p>In the US, the US Fire Administration and the Consumer Product Safety Commission publish free home safety guides. Renters: repairs may be your landlord's job. See <a href="rights/tenants.html">tenants' rights</a>.</p>
+<p>Need a ramp, grab bars or wider doors? <a href="https://mobilitytalk.org/home-modifications.html">Mobility Talk's home modifications guide</a> lists who helps pay, from VA grants to USDA repair loans.</p>''',
         "ohio": '''<p>Ohio's 12 Area Agencies on Aging offer home maintenance, repairs and changes for older adults in some areas. Call <a href="tel:18662435678">1-866-243-5678</a> to reach yours.</p>''',
         "sources": [
             ("https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/smoke-alarms/", "US Fire Administration: Smoke alarms"),

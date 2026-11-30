@@ -109,7 +109,9 @@ def build(page, ic, ext, checklist, checked, tiles, URLS):
             ("crisis", f"<strong>Mexico:</strong> Línea de la Vida, {tel('800 911 2000')}."),
         ]),
         "<p>Mexico has joined the American Convention on Human Rights, a treaty that lets people take a country to the Inter-American Court of Human Rights in San José, Costa Rica. The United States signed it in 1977 but never ratified it, and Canada hasn't joined. In those two countries, your rights come from their own constitutions and laws.</p>",
-        tiles([("us.html", "map_pin", "United States", "Full guide", ""), ("../states/ohio.html", "map_pin", "Ohio", "Full guide", "")]),
+        tiles([("us.html", "map_pin", "United States", "Full guide", ""), ("../states/ohio.html", "map_pin", "Ohio", "Full guide", "")])
+        + '<p>Native American, First Nations, Inuit, Métis or Indigenous? Nina\'s Map has help and community for <a href="https://ninas-map.com/states/index.html">Native people in every US state</a>, '
+          '<a href="https://ninas-map.com/world/canada.html">First Nations, Inuit and Métis people in Canada</a> and <a href="https://ninas-map.com/world/mexico.html">Indigenous peoples in Mexico</a>.</p>',
         [ukadvice("the USA", "usa"), ukadvice("Canada", "canada"), ukadvice("Mexico", "mexico"),
          ext("https://988.ca/get-help/help-right-now", "9-8-8 Canada"), ext("https://988lifeline.org/", "988 Suicide and Crisis Lifeline (US)"),
          ext("https://www.conasama.salud.gob.mx/cnps/Img/suicidio.pdf", "Mexico CONASAMA: Línea de la Vida"),

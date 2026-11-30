@@ -146,6 +146,7 @@ def build(page, ic, ext, checklist, checked, tiles, URLS):
  ("medical", "<strong>Part A</strong> is hospital care. <strong>Part B</strong> is doctors and outpatient care. <strong>Part D</strong> is prescriptions."),
  ("no", "<strong>Original Medicare doesn't cover</strong> most dental care, eyeglasses or hearing aids. Many Medicare Advantage plans add some of these."),
  ("calendar", "<strong>Change plans</strong> each year from October 15 to December 7."),
+ ("service_dog", "<strong>Under 65 with a disability?</strong> Medicare usually starts after 24 months of Social Security disability benefits. Mobility Talk explains <a href=\"https://mobilitytalk.org/social-security-disability.html\">how to apply for SSDI and SSI</a>."),
  ("phone", "<strong>Free, unbiased help in Ohio:</strong> OSHIIP, " + tel("800-686-1578") + ". Compare doctors and plans at " + ext("https://www.medicare.gov/care-compare/", "Medicare Care Compare") + "."),
 ])}</section>
 <section aria-labelledby="aca-h" id="aca"><h2 id="aca-h">{ic("shield")} The Marketplace: buy your own plan</h2>{checklist([
@@ -158,15 +159,17 @@ def build(page, ic, ext, checklist, checked, tiles, URLS):
  ("no", "VA dental is limited to some veterans, such as those rated 100% service-connected or with a service-connected dental problem."),
  ("yes", "If you're enrolled in VA health care, you can buy low-cost " + ext("https://www.va.gov/health-care/about-va-health-benefits/dental-care/dental-insurance/", "VA dental insurance") + "."),
  ("map_pin", "Find a VA clinic: " + ext("https://www.va.gov/find-locations/", "VA locations") + "."),
+ ("veterans", "VA benefits and local help for veterans and their families in every state: the <a href=\"https://guide.vethomeguard.org/\">Veteran Resource Guide</a>."),
 ])}</section>
 <section aria-labelledby="none-h" id="none"><h2 id="none-h">{ic("medical")} No coverage? You can still get care</h2>{checklist([
  ("medical", ext("https://findahealthcenter.hrsa.gov/", "Community health centers") + " charge on a sliding scale by income, including dental at many of them."),
  ("siren", "Emergency rooms must check and stabilize you even if you can't pay. See <a href=\"rights/patients.html\">your rights as a patient</a>."),
  ("dollar", "Hospitals run by nonprofits must have a financial assistance policy. Ask for it before you pay a big bill."),
+ ("map_pin", "<strong>American Indian or Alaska Native?</strong> The " + ext("https://www.ihs.gov/aboutihs/", "Indian Health Service") + " and tribal and urban Indian clinics provide health care for Native people; each clinic sets who it serves. <a href=\"https://ninas-map.com/help.html#health\">Nina's Map: health care for Native people</a> lists them, with a map of clinics near you."),
 ])}</section>
 {checked([ext("https://medicaid.ohio.gov/", "Ohio Department of Medicaid"), ext("https://www.medicare.gov/", "Medicare.gov"), ext("https://www.healthcare.gov/", "HealthCare.gov"),
           ext("https://www.va.gov/health-care/about-va-health-benefits/dental-care/", "VA dental care"), ext("https://findahealthcenter.hrsa.gov/", "HRSA Find a Health Center"),
-          ext("https://insurance.ohio.gov/", "Ohio Department of Insurance (OSHIIP)")])}
+          ext("https://insurance.ohio.gov/", "Ohio Department of Insurance (OSHIIP)"), ext("https://www.ihs.gov/aboutihs/", "Indian Health Service: about IHS")])}
 """
     URLS.append(page("coverage.html", "Health coverage explained: Medicaid, Medicare, Marketplace, VA | Earth Rules",
                      "How Medicaid, Medicare, Marketplace plans and VA health care work, what they cover (including adult dental in Ohio Medicaid), and how to find a provider.",
@@ -196,6 +199,7 @@ def build(page, ic, ext, checklist, checked, tiles, URLS):
 <h3>Important numbers</h3>
 <table class="fill"><caption class="sr">Fill in your important numbers</caption><tr><th scope="col">Who</th><th scope="col">Name</th><th scope="col">Phone</th></tr>
 {"".join(f'<tr><td>{w}</td><td></td><td></td></tr>' for w in ["Emergency contact", "Doctor", "Pharmacy", "Dentist", "Caseworker", "Landlord", "Work"])}</table></div></section>
+<p class="note">Veterans: your DD-214 opens the door to VA benefits. The <a href="https://guide.vethomeguard.org/">Veteran Resource Guide</a> lists VA and state help for veterans and their families in every state.</p>
 {checked([ext("https://www.ssa.gov/number-card", "SSA: Social Security card"), ext("https://bmv.ohio.gov/", "Ohio BMV"),
           ext("https://odh.ohio.gov/know-our-programs/vital-statistics/", "Ohio Department of Health: vital statistics"), ext("https://www.columbus.gov/Services/Public-Health/Get-a-Birth-or-Death-Certificate", "Columbus Public Health: birth certificates"), ext("https://www.archives.gov/veterans/military-service-records", "National Archives: military records")])}
 """
@@ -230,6 +234,7 @@ def build(page, ic, ext, checklist, checked, tiles, URLS):
 <section aria-labelledby="kids-h" id="kids"><h2 id="kids-h">{ic("children")} Child care</h2>{checklist([
  ("search", "Find licensed child care and help paying at " + ext("https://childcare.gov/", "ChildCare.gov") + "."),
  ("map_pin", "<strong>Ohio:</strong> your county Job and Family Services office handles publicly funded child care."),
+ ("children", "Moms and parents: <a href=\"https://www.yogamomtalk.com/states.html\">Yoga Mom Talk's help by state</a> lists WIC, child care, Head Start and more for every state and county."),
 ])}</section>
 {checked([ext("https://www.fna.usda.gov/snap", "USDA SNAP"), ext("https://www.fna.usda.gov/wic", "USDA WIC"), ext("https://www.occ.ohio.gov/factsheet/home-energy-assistance-program-heap", "Ohio Consumers' Counsel: HEAP"),
           ext("https://www.fcc.gov/lifeline-consumers", "FCC Lifeline"), ext("https://childcare.gov/", "ChildCare.gov")])}
@@ -254,6 +259,7 @@ def build(page, ic, ext, checklist, checked, tiles, URLS):
  ("search", "<strong>OhioMeansJobs:</strong> job listings, resume help and training money at " + ext("https://ohiomeansjobs.ohio.gov/", "OhioMeansJobs.com") + " and centers in every county."),
  ("service_dog", "<strong>Disability:</strong> " + ext("https://ood.ohio.gov/", "Opportunities for Ohioans with Disabilities") + " pays for training and job help. Apply online or call " + tel("800-282-4536") + "."),
 ]))}
+<p class="note">Living with a disability? <a href="https://mobilitytalk.org/disability-jobs.html">Mobility Talk's guide to jobs with a disability</a> covers vocational rehab, Ticket to Work and keeping your benefits while you work, in every state.</p>
 {checked([ext("https://www.careeronestop.org/", "CareerOneStop (U.S. Department of Labor)"), ext("https://www.apprenticeship.gov/", "Apprenticeship.gov"),
           ext("https://www.jobcorps.gov/", "Job Corps"), ext("https://www.va.gov/careers-employment/vocational-rehabilitation/", "VA VR&amp;E"),
           ext("https://ohiomeansjobs.ohio.gov/", "OhioMeansJobs"), ext("https://ood.ohio.gov/", "OOD")])}
@@ -276,6 +282,7 @@ def build(page, ic, ext, checklist, checked, tiles, URLS):
  ("medical", "<strong>Medicaid rides:</strong> call the member number on your card at least two days ahead. Your county Job and Family Services office can also help."),
  ("phone", "Dial <a href=\"tel:211\">211</a> for local ride programs."),
 ]))}
+<p class="note">Living with a disability? <a href="https://mobilitytalk.org/local-help.html">Mobility Talk's disability programs near you</a> include ride programs by state and county, and its <a href="https://mobilitytalk.org/accessible-vehicles.html">guide to accessible vans</a> covers who helps pay for a wheelchair van, hand controls or a lift.</p>
 {checked([ext("https://www.transit.dot.gov/are-transit-providers-required-offer-reduced-transit-fares-seniors-people-disabilities-or-medicare", "FTA: reduced fares for seniors, people with disabilities and Medicare cardholders"),
           ext("https://www.ecfr.gov/current/title-49/subtitle-A/part-37/subpart-F", "49 CFR Part 37, Subpart F: ADA paratransit"),
           ext("https://eldercare.acl.gov/", "Eldercare Locator"),

@@ -408,6 +408,10 @@ oh = f"""
  ("phone", "Dial <a href=\"tel:211\">211</a> for local help anywhere in Ohio."),
  ("shield", "Arrested, jailed or dealing with a court in Ohio? <a href=\"https://abuseofoffice.org/rights.html\">Your rights when arrested or jailed in Ohio</a>, from Abuse of Office."),
  ("peer_support", "Bingo games and senior centers near you: <a href=\"https://www.findbingo.org/ohio/\">Find Bingo in Ohio</a>."),
+ ("veterans", "Veterans and their families: <a href=\"https://guide.vethomeguard.org/?state=OH\">Veteran Resource Guide: Ohio</a>."),
+ ("service_dog", "Living with a disability: <a href=\"https://mobilitytalk.org/states/ohio.html\">Mobility Talk: Ohio</a>."),
+ ("children", "Moms and parents: <a href=\"https://www.yogamomtalk.com/states/oh.html\">Yoga Mom Talk: Ohio</a>, with help in every county."),
+ ("map_pin", "Native American or Indigenous: <a href=\"https://ninas-map.com/states/ohio.html\">Nina's Map: Ohio</a> lists Nations with ties to Ohio, clinics and community."),
 ])}</section>
 {checked([ext("https://codes.ohio.gov/ohio-revised-code/section-4507.09", "Ohio Revised Code 4507.09"), ext("https://bmv.ohio.gov/", "Ohio BMV"), ext("https://tax.ohio.gov/", "Ohio Department of Taxation"), ext("https://www.ohiosos.gov/", "Ohio Secretary of State")])}
 """

@@ -82,6 +82,12 @@ def tiles_for(cont, prefix=""):
     return out
 
 
+# Countries Nina's Map has a guide for (ninas-map.com/world/<slug>.html, checked to exist November 30, 2026).
+NINA = {s: s for s in ("argentina", "australia", "brazil", "canada", "chile", "colombia", "india", "indonesia",
+                       "japan", "kenya", "mexico", "peru", "philippines", "south-africa")}
+NINA["new-zealand"] = "aotearoa-new-zealand"
+
+
 def build(page, ic, ext, checked, tiles, URLS, continent_names):
     for slug, c in sorted(CARDS.items()):
         if slug == "united-states":
@@ -93,6 +99,9 @@ def build(page, ic, ext, checked, tiles, URLS, continent_names):
         else:
             hl = ""
         hl += (f'<p>{ext("https://findahelpline.com/", "Find A Helpline")} lists free, checked help lines here and in more than 150 other countries.</p>')
+        if slug in NINA:
+            hl += (f'<p>Indigenous in {name}? <a href="https://ninas-map.com/world/{NINA[slug]}.html">Nina\'s Map: {name}</a> '
+                   'lists help and community for Indigenous peoples there.</p>')
         note = f'<p class="lead2">{c["note"]}</p>' if c["note"] else ""
         cont = c["continent"]
         body = f"""{note}{card(slug, ic, ext)}

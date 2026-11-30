@@ -184,6 +184,7 @@ def build(page, ic, ext, checklist, checked, URLS):
        "Your rights as a renter.", "A lease is a deal between two sides. These are yours no matter what it says.",
        where(ten_fed, ten_oh) +
        '<p class="note">Housing discrimination: report to ' + ext("https://www.hud.gov/reporthousingdiscrimination", "HUD") + ' within one year, or to the ' + ext("https://civ.ohio.gov/", "Ohio Civil Rights Commission") + '. If you get an eviction notice, go to every court date: that\'s where you have the right to be heard.</p>' +
+       '<p class="note">Living with a disability? <a href="https://mobilitytalk.org/disability-housing.html">Mobility Talk\'s disability housing guide</a> covers housing vouchers, asking for a reasonable accommodation and fair housing complaints.</p>' +
        enforce_note + checked([usc(42, 3604), usc(50, 3955), orc("5321.02"), orc("5321.04"), orc("5321.07"), orc("5321.15"), orc("5321.16"), orc("1923.04"), orc("4112.02")]))
 
     # ================= Workers =================
@@ -215,6 +216,7 @@ def build(page, ic, ext, checklist, checked, URLS):
        "Your rights at work.", "You trade your time for pay. The terms have a floor, and these rights are it.",
        where(work_fed, work_oh) +
        '<p class="note">Unpaid wages: ' + ext("https://www.dol.gov/agencies/whd/contact/complaints", "Wage and Hour Division") + ', free and confidential. Discrimination: ' + ext("https://www.eeoc.gov/how-file-charge-employment-discrimination", "EEOC") + ' within 300 days in Ohio, or the ' + ext("https://civ.ohio.gov/", "Ohio Civil Rights Commission") + '. Deadlines are short, so act soon.</p>' +
+       '<p class="note">Pregnant or a new mom? <a href="https://www.yogamomtalk.com/help.html#pregnancy-baby">Yoga Mom Talk\'s help for pregnancy and a new baby</a> gathers WIC, health coverage and more. Living with a disability? <a href="https://mobilitytalk.org/disability-jobs.html">Mobility Talk\'s guide to jobs with a disability</a> covers accommodations and keeping your benefits.</p>' +
        enforce_note + checked([usc(29, 206), usc(29, 207), usc(42, "2000e-2"), case("Bostock v. Clayton County", 590, 644, 2020), usc(29, 2612), usc(29, 157), usc(38, 4312),
                                ext("https://codes.ohio.gov/ohio-constitution/section-2.34a", "Ohio Constitution, Article II, Section 34a"), orc("4112.02"), orc("3599.06")]))
 
@@ -259,6 +261,7 @@ def build(page, ic, ext, checklist, checked, URLS):
        "Your rights as a voter.", "Your vote is your voice in what the government does next.",
        where(vote_fed, vote_oh) +
        '<p class="note">Turned away or intimidated? Ask for a provisional ballot, then report it to the ' + ext("https://www.ohiosos.gov/", "Ohio Secretary of State") + ' or ' + ext("https://civilrights.justice.gov/", "the Justice Department") + '.</p>' +
+       '<p class="note">In Ohio, Abuse of Office keeps a record of <a href="https://abuseofoffice.org/topics/elections-and-campaigns.html">officials and election cases on the record</a>, with sources.</p>' +
        enforce_note + checked([amend(15), amend(19), amend(24), amend(26), usc(52, 10508), usc(52, 21082), orc("3501.32"), orc("3599.06"), orc("3505.18"), orc("2961.01")]))
 
     # ================= Students =================
