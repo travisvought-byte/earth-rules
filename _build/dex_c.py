@@ -45,7 +45,8 @@ ENTRIES = [
         ],
         "everywhere": '''<p>Insurance works by pooling. Many people each pay a small amount, and the money pays for the few who have a big loss. The basic ideas of premium, deductible and coverage limits are the same in most countries.</p>''',
         "us": '''<p>Every state has an insurance department that licenses companies and agents and takes complaints. The <a href="https://content.naic.org/consumer/auto-insurance.htm">National Association of Insurance Commissioners</a> has free consumer guides and links to every state's department.</p>
-<p>Most states require car insurance to drive legally. The amounts are different in each state.</p>''',
+<p>Most states require car insurance to drive legally. The amounts are different in each state.</p>
+<p>Living with a disability that keeps you from working? Social Security disability (SSDI and SSI) can replace part of your income. Mobility Talk explains <a href="https://mobilitytalk.org/social-security-disability.html">how to apply for SSDI and SSI</a>.</p>''',
         "ohio": '''<p>Ohio law says you must carry insurance to drive. The minimums are:</p>
 <ul>
 <li>$25,000 for injury or death of one person</li>

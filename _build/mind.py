@@ -186,7 +186,7 @@ def build(page, ic, ext, checklist, checked, tiles, URLS):
 </ol></section>
 <section aria-labelledby="wd1"><h2 id="wd1">{ic("document")} The weeks after</h2>{checklist([
  ("phone", "<strong>Social Security:</strong> call " + tel("800-772-1213") + ". Family members may be owed survivor benefits."),
- ("veterans", "<strong>Veterans:</strong> " + ext("https://www.va.gov/burials-memorials/", "VA burial benefits") + ", including a free burial in a national cemetery and a headstone."),
+ ("veterans", "<strong>Veterans:</strong> " + ext("https://www.va.gov/burials-memorials/", "VA burial benefits") + ", including a free burial in a national cemetery and a headstone. The Veteran Resource Guide explains <a href=\"https://guide.vethomeguard.org/end-of-life-burial.html\">hospice, end-of-life care and burial benefits for veterans</a>."),
  ("dollar", "<strong>Banks, insurers, employer, pension:</strong> call each one. Ask about life insurance and final paychecks."),
  ("lock", "<strong>Credit bureaus:</strong> ask them to flag the credit file as deceased to stop identity theft."),
  ("rights_legal", "<strong>Probate:</strong> the court process that settles what they owned and owed. In Ohio it's the county probate court, and small estates can use a shorter process."),

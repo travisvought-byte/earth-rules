@@ -38,7 +38,8 @@ ENTRIES = [
 <li><strong>New law (initiated statute):</strong> 3% of that vote, with at least 1.5% from each of 44 counties.</li>
 <li><strong>Referendum to stop a new law:</strong> 6% of that vote, with at least 3% from each of 44 counties.</li>
 </ul>
-<p><strong>Local meetings are open.</strong> Ohio law says meetings of public bodies, like city councils, county commissioners and school boards, are open to the public at all times.</p>''',
+<p><strong>Local meetings are open.</strong> Ohio law says meetings of public bodies, like city councils, county commissioners and school boards, are open to the public at all times.</p>
+<p>In Ohio, Abuse of Office explains <a href="https://abuseofoffice.org/offices/">what each public office must do, and who holds it to it</a>, with the law behind every line.</p>''',
         "sources": [
             ("https://bensguide.gpo.gov/how-laws-are-made", "US Government Publishing Office (Ben's Guide): How laws are made"),
             ("https://ohiosenate.gov/about/how-a-bill-becomes-a-law", "Ohio Senate: How a bill becomes a law"),
@@ -83,7 +84,8 @@ ENTRIES = [
 <li><strong>Vote early in person.</strong> Early voting starts the day after registration closes and ends at 5 p.m. on the Sunday before Election Day, at your county board of elections or the place it picks.</li>
 <li><strong>Vote by mail.</strong> Any registered Ohio voter can vote absentee. No reason needed. Your request must include ID, like your Ohio driver's license number or the last four digits of your Social Security number. Your county board must get your request by close of business seven days before Election Day. Your ballot must reach the board by the time polls close on Election Day.</li>
 </ul>
-<p>Call the Ohio Secretary of State at <a href="tel:18777676446">1-877-767-6446</a> or your county board of elections with questions.</p>''',
+<p>Call the Ohio Secretary of State at <a href="tel:18777676446">1-877-767-6446</a> or your county board of elections with questions.</p>
+<p>In Ohio, Abuse of Office keeps a record of <a href="https://abuseofoffice.org/topics/elections-and-campaigns.html">officials and election cases on the record</a>, with sources.</p>''',
         "sources": [
             ("https://vote.gov/register/ohio", "Vote.gov: Register to vote in Ohio"),
             ("https://www.usa.gov/find-polling-place", "USA.gov: Find your polling place"),
@@ -131,7 +133,8 @@ ENTRIES = [
 <li><strong>Job protection.</strong> Ohio law says an employer can't fire, threaten to fire, or discipline a permanent employee called for jury duty, as long as you gave reasonable notice before you served. Your employer also can't make you use vacation or sick time for jury duty.</li>
 <li><strong>One easy postponement.</strong> If you ask at least two business days before your first day, by phone, in writing, or by email, the court must give you one postponement. You agree on a new date, usually within six months. Later postponements are only for real emergencies, like a death in the family or sudden illness.</li>
 <li><strong>Small employers.</strong> If your employer has 25 or fewer full-time workers and another worker served on a jury in the last 30 days, the court must move your date.</li>
-</ul>''',
+</ul>
+<p>In Ohio, Abuse of Office explains <a href="https://abuseofoffice.org/offices/judge.html">what a judge must do, its limits and who checks the office</a>.</p>''',
         "sources": [
             ("https://www.uscourts.gov/court-programs/jury-service", "US Courts: Jury service"),
             ("https://www.uscourts.gov/court-programs/jury-service/juror-pay", "US Courts: Juror pay"),
@@ -181,7 +184,8 @@ ENTRIES = [
         "everywhere": '''<p>The Universal Declaration of Human Rights says everyone has the right to take part in the government of their country, directly or through representatives they freely choose. Most countries have a way to find and write to your local member of parliament.</p>''',
         "us": '''<p>The US Capitol switchboard at <a href="tel:12022243121">202-224-3121</a> can connect you to any senator's or representative's office in Washington. Your lawmaker's local office is often easier to reach and handles help with federal agencies. For any government question, USAGov answers for free at <a href="tel:18448724681">1-844-872-4681</a>.</p>''',
         "ohio": '''<p>The Ohio House and Ohio Senate websites each have a "Who Represents Me?" tool. Type your home address to find your state representative at <a href="https://ohiohouse.gov/">ohiohouse.gov</a> and your state senator at <a href="https://ohiosenate.gov/">ohiosenate.gov</a>.</p>
-<p>Ohio law says meetings of public bodies, like city councils, county commissioners and school boards, are open to the public at all times. Check their website for the schedule and agenda.</p>''',
+<p>Ohio law says meetings of public bodies, like city councils, county commissioners and school boards, are open to the public at all times. Check their website for the schedule and agenda.</p>
+<p>In Ohio, Abuse of Office lists <a href="https://abuseofoffice.org/lawmakers/">every current member of the Ohio House and Senate by district</a>, linked to their official pages.</p>''',
         "sources": [
             ("https://www.house.gov/representatives/find-your-representative", "US House of Representatives: Find your representative"),
             ("https://www.senate.gov/senators/How_to_correspond_senators.htm", "US Senate: How to contact senators"),
