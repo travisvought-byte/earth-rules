@@ -1,0 +1,31 @@
+name: Check Institutional Literacy sources (temporary)
+on:
+  push:
+    branches: [claude/project-thread-6eqp5s]
+    paths: [_build/il_sources.json, .github/workflows/il-sources.yml]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch each source and look for its key phrase
+        run: |
+          python3 - <<'PY'
+          import json, re, html, urllib.request
+          rows = json.load(open("_build/il_sources.json"))
+          for url, phrase in rows:
+              try:
+                  req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (EarthRules source check)"})
+                  raw = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
+                  text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", raw)))
+                  t = re.search(r"<title[^>]*>(.*?)</title>", raw, re.S | re.I)
+                  title = re.sub(r"\s+", " ", t.group(1)).strip()[:90] if t else ""
+                  i = text.lower().find(phrase.lower())
+                  ctx = text[max(0, i - 120): i + 160] if i >= 0 else ""
+                  print(f"{'OK  ' if i >= 0 else 'MISS'} {url} | {title}\n      ...{ctx}...")
+              except Exception as e:
+                  print(f"FAIL {url} | {e}")
+          PY
