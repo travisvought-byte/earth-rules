@@ -40,7 +40,7 @@ REGIONS = [
         ("attention.html", "Attention traps", "Your feed is built to hook you"), "passwords-privacy"]),
     ("civic", "Civic", "ballot", "#2b3f8c", "How the rules get made, and how to push back on them.", [
         ("rights/index.html", "Your rights", "Federal and Ohio"), "voting", ("rights/police.html", "Talking to police", "Your rights in a stop"),
-        "how-laws-are-made", "contact-representative", "jury-duty"]),
+        ("institutional-literacy/index.html", "Institutional Literacy 101", "How power really works"), "how-laws-are-made", "contact-representative", "jury-duty"]),
     ("time", "Your timeline", "calendar", "#5b4a1f", "What's expected of you at each age, and each month of the year.", [
         ("turning-18.html", "Turning 18", "What changes"), ("my-year/index.html", "My year", "Printable checklists by age"),
         ("stages.html", "Life stages", "Age by age"), ("whats-normal.html", "What's normal", "Real numbers on real life"),
