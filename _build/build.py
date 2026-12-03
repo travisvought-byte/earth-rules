@@ -8,12 +8,12 @@ SITE = "https://earthrules.org"
 NAME = "Earth Rules"
 CHECKED = "November 25, 2026"
 
-NAV = [("index.html", "Home"), ("help.html", "Get help"), ("explore.html", "Explore"), ("rights/index.html", "Rights"),
+NAV = [("index.html", "Home"), ("tardy-school/index.html", "Tardy School"), ("help.html", "Get help"), ("explore.html", "Explore"), ("rights/index.html", "Rights"),
        ("calendar.html", "Calendar"), ("places/index.html", "Places"), ("about.html", "About")]
 
 # One big picture at the top of every page, so the page can be recognized without reading.
 PAGE_ICONS = {
-    "index.html": "globe", "help.html": "phone", "calendar.html": "calendar", "stages.html": "children",
+    "index.html": "globe", "tardy-school/index.html": "school", "help.html": "phone", "calendar.html": "calendar", "stages.html": "children",
     "whats-normal.html": "chart", "taxes.html": "document", "credit.html": "dollar", "moving.html": "housing",
     "friends.html": "heart", "checkups.html": "medical", "turning-18.html": "idcard", "about.html": "book",
     "privacy.html": "lock", "404.html": "search", "states/index.html": "map_pin", "states/ohio.html": "map_pin",
@@ -37,6 +37,7 @@ PAGE_ICONS.update(dex.region_icons())
 import factcards as _fc
 import beliefs
 PAGE_ICONS.update(beliefs.page_icons())
+import tardy
 PAGE_ICONS.update({_fc.page_path(s): "map_pin" for s in _fc.CARDS if s != "united-states"})
 
 def ic(name):
@@ -160,6 +161,7 @@ def tiles(items):
 
 
 home = summit_promo.card("Community event · Columbus, Ohio", "Two days of plain-language cannabis education for veterans, people with disabilities, moms and families, patients and the cannabis community: learning, record sealing and expungement, cooking and healing.", track="earthrules:summit") + f"""
+{tardy.front_door(ic)}
 <p class="lead2">Tap a picture.</p>
 {"".join(f'<section aria-labelledby="tg{n}"><h2 id="tg{n}">{g}</h2>{tiles(t)}</section>' for n, (g, t) in enumerate(TILE_GROUPS))}
 {made_for_you("mfy-h")}
@@ -445,6 +447,7 @@ life.build(page, ic, ext, checklist, checked, tiles, URLS)
 import mind
 mind.build(page, ic, ext, checklist, checked, tiles, URLS)
 dex.build(page, ic, ext, checklist, checked, tiles, URLS, PAGE_ICONS)
+tardy.build(page, ic, checklist, tiles, URLS, [t for _, t in dex.all_topics(PAGE_ICONS)])
 import places
 places.build(page, ic, ext, checklist, checked, tiles, URLS)
 import factcards
