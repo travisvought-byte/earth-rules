@@ -4,6 +4,7 @@ and the closing line are the owner's own words (Travis Vought, December 3, 2026)
 Imported by build.py."""
 
 import literacy
+import phone
 
 PATH = "tardy-school/index.html"
 
@@ -22,6 +23,7 @@ CLOSING = "No deadlines. No judgment. No compulsory conformity."
 # Earth Rules pages that fit each principle, as (path, short hint). Titles and icons come from the explore map.
 GROUPS = [
     ("The unwritten rules, written down", [
+        ("phone-calls.html", "What to say, with scripts"),
         ("greetings-manners.html", "Handshakes, gifts, tips"),
         ("friends.html", "Making and keeping them"),
         ("apologize.html", "Saying sorry, letting go"),
@@ -89,6 +91,7 @@ def build(page, ic, checklist, tiles, URLS, all_topics):
 <section aria-labelledby="ts-b"><h2 id="ts-b">Our philosophy</h2>{checklist(PRINCIPLES)}
 <div class="panel"><p class="lead2" style="margin:0">{CLOSING}</p></div></section>
 <section aria-labelledby="ts-e" class="panel"><h2 id="ts-e">Institutional Literacy 101</h2><p class="lead2">{literacy.PRINCIPLE}</p><p>Nine lessons on how power really works: who has it, what limits it, how to read the rules for yourself, and how to push back when an institution gets it wrong.</p><div class="finder"><a href="{{P}}{literacy.HUB}">{ic("rights_legal")}<span>Start Institutional Literacy 101</span></a></div></section>
+<section aria-labelledby="ts-f" class="panel"><h2 id="ts-f">Phone calls without the freeze</h2><p class="lead2">Pick it up. Say who you are. Say what you're calling about.</p><p>What a phone is for, a short history from Bell to the cell phone, and fill-in-the-blank scripts for appointments, questions, voicemail and answering.</p><div class="finder"><a href="{{P}}{phone.PATH}">{ic("phone")}<span>Open the phone guide</span></a></div></section>
 <section aria-labelledby="ts-c"><h2 id="ts-c">Start anywhere</h2><p class="lead2">Tap a picture. Any order, any speed.</p>{groups}
 <p>Or <a href="{{P}}explore.html">explore the whole manual</a>: {len(all_topics)} topics, learned in any order.</p></section>
 <section aria-labelledby="ts-d"><h2 id="ts-d">Help made for you</h2><p>Free guides with help for neurodivergent kids, adults and families.</p>{ext_tiles(MADE_FOR_YOU)}</section>

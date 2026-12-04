@@ -217,3 +217,15 @@ header .hero-art .ic{width:100%;height:100%;color:#fff}
 .topic table{border-radius:10px;overflow:hidden}
 .topic th{background:color-mix(in srgb,var(--rg) 12%,#fff)}
 @media print{header .hero-art{display:none}.topic main>section{border:0;padding:0}}
+/* Phone calls page: call scripts as speech bubbles, with blanks to fill in */
+ul.scripts{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:16px}
+li.script{background:var(--sand);border:2px solid var(--line);border-radius:14px;padding:16px 18px}
+li.script h3{display:flex;align-items:center;gap:10px;margin:0 0 10px}
+li.script h3 .ic{color:var(--rg,var(--leaf))}
+ul.lines{list-style:none;padding:0;margin:0}
+ul.lines li{background:#fff;border:1px solid var(--line);border-radius:16px 16px 16px 4px;padding:8px 14px;font-weight:600;width:fit-content;max-width:100%}
+li.script .tip{margin:10px 0 0;font-size:16px}
+.blank{display:inline-block;min-width:6em;border-bottom:2px dashed var(--ink);padding:0 4px;font-weight:400;font-style:italic;color:var(--muted)}
+.sayit{display:block;margin-top:6px;font-weight:600}
+ul.timeline strong{color:var(--deep)}
+@media print{li.script{break-inside:avoid;background:#fff}.blank{color:#000}}

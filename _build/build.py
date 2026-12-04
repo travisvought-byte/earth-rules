@@ -40,6 +40,8 @@ PAGE_ICONS.update(beliefs.page_icons())
 import tardy
 import literacy
 PAGE_ICONS.update(literacy.page_icons())
+import phone
+PAGE_ICONS.update(phone.page_icons())
 PAGE_ICONS.update({_fc.page_path(s): "map_pin" for s in _fc.CARDS if s != "united-states"})
 
 def ic(name):
@@ -451,6 +453,7 @@ mind.build(page, ic, ext, checklist, checked, tiles, URLS)
 dex.build(page, ic, ext, checklist, checked, tiles, URLS, PAGE_ICONS)
 tardy.build(page, ic, checklist, tiles, URLS, [t for _, t in dex.all_topics(PAGE_ICONS)])
 literacy.build(page, ic, ext, checklist, tiles, URLS)
+phone.build(page, ic, ext, checklist, tiles, URLS)
 import places
 places.build(page, ic, ext, checklist, checked, tiles, URLS)
 import factcards
