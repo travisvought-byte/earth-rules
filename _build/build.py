@@ -42,6 +42,8 @@ import literacy
 PAGE_ICONS.update(literacy.page_icons())
 import phone
 PAGE_ICONS.update(phone.page_icons())
+import whyfirst
+PAGE_ICONS.update(whyfirst.page_icons())
 PAGE_ICONS.update({_fc.page_path(s): "map_pin" for s in _fc.CARDS if s != "united-states"})
 
 def ic(name):
@@ -170,7 +172,7 @@ home = summit_promo.card("Community event · Columbus, Ohio", "Two days of plain
 {"".join(f'<section aria-labelledby="tg{n}"><h2 id="tg{n}">{g}</h2>{tiles(t)}</section>' for n, (g, t) in enumerate(TILE_GROUPS))}
 {made_for_you("mfy-h")}
 <section aria-labelledby="rg-h"><h2 id="rg-h">Explore your life</h2><p class="lead2">{len(dex.REGIONS)} regions. Learn them in any order and watch your progress fill up. <a href="explore.html">See the whole map</a>.</p>{dex.region_cards(ic, PAGE_ICONS)}</section>
-<section aria-labelledby="why-h" class="panel"><h2 id="why-h">Why this exists</h2><p>Nobody hands you a manual. School covers the quadratic formula and skips how to file a tax return, build credit, change your address or make a friend after college. Earth Rules puts those things in one place, in plain words, with a link to the official source for every rule and the date it was checked.</p><p>Where someone already explains a topic well, such as the IRS, USA.gov or Khan Academy, we link to them instead of rewriting it.</p></section>
+<section aria-labelledby="why-h" class="panel"><h2 id="why-h">Why this exists</h2><p>Nobody hands you a manual. School covers the quadratic formula and skips how to file a tax return, build credit, change your address or make a friend after college. It also tends to teach the steps before it says what they're for, which is backwards for most people (see <a href="learn-why-first.html">learn the why first</a>). Earth Rules puts those things in one place, in plain words, with a link to the official source for every rule and the date it was checked.</p><p>Where someone already explains a topic well, such as the IRS, USA.gov or Khan Academy, we link to them instead of rewriting it.</p></section>
 """
 URLS.append(page("index.html", "Earth Rules: the user manual for being a person",
                  "A free, plain guide to what everyone is expected to know and do: taxes, credit, moving, checkups, making friends, what's normal, and a yearly calendar of what comes due.",
@@ -454,6 +456,7 @@ dex.build(page, ic, ext, checklist, checked, tiles, URLS, PAGE_ICONS)
 tardy.build(page, ic, checklist, tiles, URLS, [t for _, t in dex.all_topics(PAGE_ICONS)])
 literacy.build(page, ic, ext, checklist, tiles, URLS)
 phone.build(page, ic, ext, checklist, tiles, URLS)
+whyfirst.build(page, ic, ext, checklist, tiles, URLS)
 import places
 places.build(page, ic, ext, checklist, checked, tiles, URLS)
 import factcards
