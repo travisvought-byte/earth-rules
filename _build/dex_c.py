@@ -258,6 +258,7 @@ ENTRIES = [
 </ul>
 <p><strong>Mixing</strong> topics or problem types in one session also helps. You learn to pick the right tool for each problem.</p>
 <p>Rereading, highlighting and summarizing feel productive, but research rates them low on their own.</p>'''),
+            ("Know what it's for first", '''<p>Before any of these habits, find out what the thing you're learning is for. A purpose gives each new piece somewhere to go, and you remember it better. See <a href="learn-why-first.html">learn the why first</a>.</p>'''),
             ("Sleep is part of studying", '''<p>Sleep before learning gets your brain ready to make memories. Sleep after learning helps lock them in. Losing sleep can cut learning ability by as much as 40%. The night after you study matters at least as much as the night before. See <a href="body-basics.html">body basics</a>.</p>'''),
             ("Free places to learn", '''<ul>
 <li><strong>Your public library.</strong> Books, audiobooks and help from librarians who are good at finding things.</li>

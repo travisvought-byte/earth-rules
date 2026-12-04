@@ -35,7 +35,7 @@ REGIONS = [
         ("fine-print.html", "Fine print", "Read before you sign"), ("rides.html", "Rides", "Getting around"),
         ("business.html", "Start a business", "Value proposition first")]),
     ("brain", "Brain", "chat_q", "#1d5a72", "Think clearly, learn fast, and don't get played.", [
-        "learn", "critical-thinking", ("manipulation.html", "Spot the trick", "Persuasion, propaganda, bias"),
+        "learn", ("learn-why-first.html", "Learn the why first", "Purpose before steps"), "critical-thinking", ("manipulation.html", "Spot the trick", "Persuasion, propaganda, bias"),
         ("scams.html", "Scams", "How they work, how to report"), "ai-fakes",
         ("attention.html", "Attention traps", "Your feed is built to hook you"), "passwords-privacy"]),
     ("civic", "Civic", "ballot", "#2b3f8c", "How the rules get made, and how to push back on them.", [
