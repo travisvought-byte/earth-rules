@@ -184,15 +184,17 @@ def credits_per_char(model):
 
 
 def usable_model(key, model):
-    """The model asked for if the account can use it for speech, else eleven_multilingual_v2."""
+    """The model asked for if the account can use it for speech, else eleven_multilingual_v2, with its credits per
+    character as ElevenLabs lists it (credits_per_char when the list doesn't say)."""
     try:
-        ids = {m['model_id'] for m in call('/models', key) if m.get('can_do_text_to_speech')}
-    except (urllib.error.HTTPError, urllib.error.URLError, KeyError, TypeError):
-        return model
-    if ids and model not in ids and 'eleven_multilingual_v2' in ids:
+        models = {m['model_id']: m for m in call('/models', key) if m.get('can_do_text_to_speech')}
+    except (urllib.error.URLError, TimeoutError, ConnectionError, KeyError, TypeError):
+        return model, credits_per_char(model)
+    if models and model not in models and 'eleven_multilingual_v2' in models:
         print(f'::notice title=ElevenLabs model::{model} is not available, using eleven_multilingual_v2')
-        return 'eleven_multilingual_v2'
-    return model
+        model = 'eleven_multilingual_v2'
+    rate = (models.get(model, {}).get('model_rates') or {}).get('character_cost_multiplier')
+    return model, float(rate) if isinstance(rate, (int, float)) and rate > 0 else credits_per_char(model)
 
 
 def chunks(text):
@@ -242,7 +244,7 @@ def main():
         voice, voice_name = manifest.get('voice_id', 'VOICE'), manifest.get('voice', 'planned')
     else:
         voice, voice_name = pick_voice(key, manifest)
-        model = usable_model(key, model)
+        model, rate = usable_model(key, model)
     if manifest.get('voice_id') not in (None, voice) or manifest.get('model') not in (None, model):
         manifest = {}  # a new voice or model: every clip is made again
     files = manifest.get('files', {})
@@ -270,7 +272,6 @@ def main():
         return
 
     left = left_this_period(key)
-    rate = credits_per_char(model)
     budget = None if left is None else int((left - reserve) / rate)
     if cap is not None:
         budget = cap if budget is None else min(budget, cap)
