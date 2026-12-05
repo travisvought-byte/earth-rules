@@ -48,6 +48,9 @@ PRIORITY = ['index.html', 'help.html', 'tardy-school/index.html', 'basics.html',
             'legal-ages.html', 'first-aid.html', 'go-bag.html', 'grief.html', 'friends.html', 'learn-why-first.html',
             'men/index.html', 'institutional-literacy/index.html', 'about.html']
 
+# A heading is followed by a short silence, so it doesn't run straight into the text under it (read.js leaves the same
+# pause in the browser voice). ElevenLabs' break tag works on Multilingual v2, Turbo and Flash.
+BREAK = {'h1': ' <break time="1.0s" />', 'h2': ' <break time="1.0s" />', 'h3': ' <break time="0.8s" />'}
 READ = {'h2', 'h3', 'p', 'li', 'caption', 'th', 'td'}
 NEST = {'li', 'p', 'td', 'th'}
 VOID = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr', 'use'}
@@ -59,7 +62,7 @@ class Page(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.stack = []      # dicts: tag, cls, id, drop (text not read), root (index of the reading item it belongs to)
-        self.items = []      # [kind, text] in page order; kind is 'h1', 'lead', 'h2' or 'text'
+        self.items = []      # [kind, text] in page order; kind is 'h1', 'lead', 'h2', 'h3' or 'text'
         self.h1 = None
         self.lead = None
         self.skip_sections = []  # stack positions of <section>s that hold the Sources heading
@@ -84,7 +87,7 @@ class Page(HTMLParser):
             self.lead = node['item'] = len(self.items) - 1
         elif (tag in READ and self._in('main') and not self._in('footer') and not node['hidden_section']
               and not any(s['tag'] in NEST for s in self.stack)):
-            self.items.append(['h2' if tag == 'h2' else 'text', ''])
+            self.items.append([tag if tag in ('h2', 'h3') else 'text', ''])
             node['item'] = len(self.items) - 1
             if a.get('id') == 'src-h':
                 self.items[-1][0] = 'sources'
@@ -127,7 +130,7 @@ def sections(html):
             cur = []
         if skipping or not text:
             continue
-        cur.append(sentence(text))
+        cur.append(sentence(text) + BREAK.get(kind, ''))
     if cur:
         out.append(cur)
     return out
