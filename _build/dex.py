@@ -22,9 +22,10 @@ REGIONS = [
         ("basics.html", "Basics", "Food, heat, phone, child care"), "cleaning",
         "home-emergencies", "renting-vs-buying", ("moving.html", "Moving", "The checklist"),
         ("rights/tenants.html", "Renter rights", "What your landlord owes you")]),
-    ("people", "People", "peer_support", "#6b3fa0", "Friends, getting along, fights and loss.", [
+    ("people", "People", "peer_support", "#6b3fa0", "Friends, getting along, fights, loss, and a section for men.", [
         ("friends.html", "Making friends", "And keeping them"), ("how-people-work.html", "How people work", "Why we do what we do"),
-        "apologize", ("disagree.html", "Disagree well", "Argue without wrecking it"), "grief", ("when-someone-dies.html", "When someone dies", "What to do, step by step")]),
+        "apologize", ("disagree.html", "Disagree well", "Argue without wrecking it"), "grief", ("when-someone-dies.html", "When someone dies", "What to do, step by step"),
+        ("men/index.html", "For men", "Training, mutual aid, allies")]),
     ("love", "Love and family", "heart", "#a3266b", "Dating, marriage, kids, and caring for the people you love.", [
         "dating-courtship", "dating-red-flags", "marriage", "weddings", "pregnancy-birth", "parenting",
         "adoption-fostering", "breakups-divorce", "aging-caregiving"]),
