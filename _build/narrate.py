@@ -19,13 +19,14 @@ does nothing.
 Settings from the environment: ELEVENLABS_API_KEY, ELEVENLABS_VOICE_ID (optional; otherwise the first of VOICE_NAMES on
 the account), ELEVENLABS_MODEL (default eleven_multilingual_v2; Turbo and Flash models cost half a credit a character),
 NARRATE_RESERVE (credits to leave unused; default 2000), NARRATE_MAX (most characters to voice in one run; default no
-limit) and NARRATE_AUDIO_DIR (where the clips and manifest go; default assets/audio).
+limit), NARRATE_MINUTES (start no new page after this many minutes; default no limit) and NARRATE_AUDIO_DIR (where the clips and manifest go; default assets/audio).
 """
 import hashlib
 import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.request
 from html.parser import HTMLParser
@@ -137,9 +138,18 @@ def call(path, key, body=None, raw=False):
     if body is not None:
         req.data = json.dumps(body).encode()
         req.add_header('Content-Type', 'application/json')
-    with urllib.request.urlopen(req, timeout=300) as resp:
-        data = resp.read()
-    return data if raw else json.loads(data)
+    for wait in (5, 20, 60, None):  # a few tries for a dropped connection, a timeout or a busy server
+        try:
+            with urllib.request.urlopen(req, timeout=300) as resp:
+                data = resp.read()
+            return data if raw else json.loads(data)
+        except urllib.error.HTTPError as err:
+            if wait is None or err.code not in (429, 500, 502, 503, 504):
+                raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            if wait is None:
+                raise
+        time.sleep(wait)
 
 
 def pick_voice(key, manifest):
@@ -270,7 +280,13 @@ def main():
               f'({plan_left} credits left on the plan, {reserve:,} kept back).')
     AUDIO.mkdir(parents=True, exist_ok=True)
     spent, made, stopped = 0, 0, None
+    minutes = float(os.environ.get('NARRATE_MINUTES') or 0)
+    deadline = time.monotonic() + 60 * minutes if minutes > 0 else None
     for rel, secs in plan:
+        if deadline and time.monotonic() > deadline:
+            stopped = stopped or rel
+            print('Time is up for this run; the rest waits for the next one.')
+            break
         need = missing(secs)
         cost = sum(len(t) for _, t in {h: t for h, t in need}.items())
         if not need:
@@ -285,6 +301,10 @@ def main():
                 audio = voice_text(t, key, voice, model)
             except urllib.error.HTTPError as err:
                 print(f'{rel}: ElevenLabs said {err.code}: {err.read().decode(errors="ignore")[:200]}')
+                stopped = rel
+                break
+            except (urllib.error.URLError, TimeoutError, ConnectionError) as err:
+                print(f'{rel}: could not reach ElevenLabs ({err}); the rest waits for the next run')
                 stopped = rel
                 break
             (AUDIO / f'{h}.mp3').write_bytes(audio)
