@@ -202,7 +202,7 @@ def main():
     plan_only = '--plan' in sys.argv
     key = os.environ.get('ELEVENLABS_API_KEY', '').strip()
     if not key and not plan_only:
-        print('No ELEVENLABS_API_KEY secret is set, so nothing was voiced.')
+        print('::notice title=ElevenLabs::No ELEVENLABS_API_KEY secret is set in this repository, so nothing was voiced.')
         return
     model = os.environ.get('ELEVENLABS_MODEL') or 'eleven_multilingual_v2'
     reserve = int(os.environ.get('NARRATE_RESERVE') or 2000)
