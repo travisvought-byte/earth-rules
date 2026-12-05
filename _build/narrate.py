@@ -1,6 +1,8 @@
 """Voices Earth Rules pages with ElevenLabs, so "Read aloud" plays a natural voice instead of the browser's own.
 
-The Narrate pages workflow (.github/workflows/narrate.yml) runs this. For each page with a Read aloud button it takes the
+The ElevenLabs key lives in travisvought-byte/vhg-veteran-resident-guide, so its Narrate Earth Rules workflow runs this
+script on a fresh copy of this repo and keeps the clips on that repo's voices/earth-rules branch; this repo's Copy voice
+clips workflow (.github/workflows/voices-copy.yml) brings them into assets/audio here. For each page with a Read aloud button it takes the
 text the button reads (assets/read.js: the title, the line under it, then the page's headings, paragraphs, list items and
 table cells, skipping the footer, the Sources section and the email sign-up) and cuts it at each section heading. Each
 section becomes one MP3 in assets/audio/, named by a hash of the voice, model and text, so a section that hasn't changed
@@ -15,8 +17,9 @@ does nothing.
     python3 _build/narrate.py --plan     # show what it would voice; no API calls
 
 Settings from the environment: ELEVENLABS_API_KEY, ELEVENLABS_VOICE_ID (optional; otherwise the first of VOICE_NAMES on
-the account), ELEVENLABS_MODEL (default eleven_multilingual_v2), NARRATE_RESERVE (characters to leave unused; default
-2000) and NARRATE_MAX (most characters to spend in one run; default no limit).
+the account), ELEVENLABS_MODEL (default eleven_multilingual_v2; Turbo and Flash models cost half a credit a character),
+NARRATE_RESERVE (credits to leave unused; default 2000), NARRATE_MAX (most characters to voice in one run; default no
+limit) and NARRATE_AUDIO_DIR (where the clips and manifest go; default assets/audio).
 """
 import hashlib
 import json
@@ -29,7 +32,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-AUDIO = ROOT / 'assets/audio'
+AUDIO = Path(os.environ.get('NARRATE_AUDIO_DIR') or ROOT / 'assets/audio')
 MANIFEST = AUDIO / 'manifest.json'
 API = 'https://api.elevenlabs.io/v1'
 FORMAT = 'mp3_44100_64'
@@ -165,6 +168,23 @@ def left_this_period(key):
         return None
 
 
+def credits_per_char(model):
+    """ElevenLabs bills Flash and Turbo models at half a credit a character, the others at one."""
+    return 0.5 if ('turbo' in model or 'flash' in model) else 1.0
+
+
+def usable_model(key, model):
+    """The model asked for if the account can use it for speech, else eleven_multilingual_v2."""
+    try:
+        ids = {m['model_id'] for m in call('/models', key) if m.get('can_do_text_to_speech')}
+    except (urllib.error.HTTPError, urllib.error.URLError, KeyError, TypeError):
+        return model
+    if ids and model not in ids and 'eleven_multilingual_v2' in ids:
+        print(f'::notice title=ElevenLabs model::{model} is not available, using eleven_multilingual_v2')
+        return 'eleven_multilingual_v2'
+    return model
+
+
 def chunks(text):
     parts, cur = [], ''
     for para in text.split('\n\n'):
@@ -212,6 +232,7 @@ def main():
         voice, voice_name = manifest.get('voice_id', 'VOICE'), manifest.get('voice', 'planned')
     else:
         voice, voice_name = pick_voice(key, manifest)
+        model = usable_model(key, model)
     if manifest.get('voice_id') not in (None, voice) or manifest.get('model') not in (None, model):
         manifest = {}  # a new voice or model: every clip is made again
     files = manifest.get('files', {})
@@ -239,12 +260,14 @@ def main():
         return
 
     left = left_this_period(key)
-    budget = None if left is None else left - reserve
+    rate = credits_per_char(model)
+    budget = None if left is None else int((left - reserve) / rate)
     if cap is not None:
         budget = cap if budget is None else min(budget, cap)
     if budget is not None:
         plan_left = 'unknown' if left is None else f'{left:,}'
-        print(f'Budget for this run: {max(budget, 0):,} characters ({plan_left} left on the plan, {reserve:,} kept back).')
+        print(f'Budget for this run: {max(budget, 0):,} characters on {model} at {rate:g} credit each '
+              f'({plan_left} credits left on the plan, {reserve:,} kept back).')
     AUDIO.mkdir(parents=True, exist_ok=True)
     spent, made, stopped = 0, 0, None
     for rel, secs in plan:
@@ -281,13 +304,15 @@ def main():
     MANIFEST.write_text(json.dumps({'voice': voice_name, 'voice_id': voice, 'model': model, 'format': FORMAT,
                                     'pages': pages_out, 'files': dict(sorted(files.items()))},
                                    indent=1, ensure_ascii=False) + '\n')
-    print(f'Voiced {made} sections, {spent:,} characters. {len(pages_out)} of {len(plan)} pages now play the new voice.')
+    print(f'::notice title=Earth Rules voice::Voiced {made} sections, {spent:,} characters; '
+          f'{len(pages_out)} of {len(plan)} pages now play the new voice.')
     if stopped:
         print(f'Some pages wait for more characters on the plan (first: {stopped}).')
     if spent:
         after = left_this_period(key)
         if after is not None:
-            print(f'::notice title=ElevenLabs characters::used {spent:,} this run; {after:,} left this period')
+            print(f'::notice title=ElevenLabs credits::used about {int(spent * rate):,} this run ({spent:,} characters); '
+                  f'{after:,} left this period')
     if old_pages and set(old_pages) - set(pages_out):
         print(f'{len(set(old_pages) - set(pages_out))} pages changed and wait to be voiced again.')
 
