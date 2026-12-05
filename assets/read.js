@@ -27,11 +27,13 @@ document.addEventListener('click', function (e) {
     c.querySelectorAll('.sr, .cite, svg').forEach(function (n) { n.remove(); });
     return c.textContent.replace(/\s+/g, ' ').trim();
   }
-  // The page's text in sections: the title and the line under it, then one section per h2.
+  // The page's text in sections: the title and the line under it, then one section per h2. Each item is
+  // {t: text, head: pause after it in ms}; a heading gets a pause so it doesn't run into the text under it.
+  var HEAD_PAUSE = {H1: 1000, H2: 1000, H3: 800}, SECTION_PAUSE = 500;
   function collect() {
     var out = [[]], h1 = document.querySelector('h1'), lead = document.querySelector('header p');
-    if (h1) out[0].push(clean(h1));
-    if (lead) out[0].push(clean(lead));
+    if (h1) out[0].push({ t: clean(h1), head: HEAD_PAUSE.H1 });
+    if (lead) out[0].push({ t: clean(lead), head: 0 });
     var main = document.getElementById('main');
     var els = main.querySelectorAll('h2, h3, p, li, caption, th, td');
     els.forEach(function (el) {
@@ -41,14 +43,20 @@ document.addEventListener('click', function (e) {
       if (el.parentElement.closest('li, p, td, th')) return; // avoid reading nested text twice
       if (el.tagName === 'H2' && out[out.length - 1].length) out.push([]);
       var t = clean(el);
-      if (t) out[out.length - 1].push(t);
+      if (t) out[out.length - 1].push({ t: t, head: HEAD_PAUSE[el.tagName] || 0 });
     });
     return out.filter(function (s) { return s.length; });
   }
-  function chunks(texts) {
+  // Sentences to speak one at a time, each with the pause to leave after it.
+  function chunks(secs) {
     var parts = [];
-    texts.forEach(function (t) {
-      (t.match(/[^.!?]+[.!?]*/g) || [t]).forEach(function (s) { s = s.trim(); if (s) parts.push(s); });
+    secs.forEach(function (sec) {
+      sec.forEach(function (item) {
+        var bits = [];
+        (item.t.match(/[^.!?]+[.!?]*/g) || [item.t]).forEach(function (s) { s = s.trim(); if (s) bits.push(s); });
+        bits.forEach(function (b, i) { parts.push({ t: b, gap: i === bits.length - 1 ? item.head : 0 }); });
+      });
+      if (parts.length) parts[parts.length - 1].gap = Math.max(parts[parts.length - 1].gap, SECTION_PAUSE);
     });
     return parts;
   }
@@ -56,24 +64,37 @@ document.addEventListener('click', function (e) {
     btn.setAttribute('aria-pressed', on ? 'true' : 'false');
     label.textContent = on ? 'Stop reading' : 'Read aloud';
   }
+  var stopWaits = [];
   function stop() {
     run += 1;
+    stopWaits.splice(0).forEach(function (f) { f(); });
     if (synth) synth.cancel();
     if (audio) { audio.pause(); audio.removeAttribute('src'); audio.load(); }
     set(false);
   }
   function speakSections(secs, id) {
     if (!synth) { set(false); return; }
-    var parts = chunks([].concat.apply([], secs));
+    var parts = chunks(secs), i = 0, wait = null;
     if (!parts.length) { set(false); return; }
-    parts.forEach(function (p, i) {
-      var u = new SpeechSynthesisUtterance(p);
+    // One sentence at a time, so a heading can be followed by a short silence before the text under it.
+    var say = function () {
+      if (id !== run) return;
+      if (i >= parts.length) { set(false); return; }
+      var part = parts[i];
+      var u = new SpeechSynthesisUtterance(part.t);
       u.lang = document.documentElement.lang || 'en';
       u.rate = 0.95;
-      if (i === parts.length - 1) { u.onend = function () { if (id === run) set(false); }; }
+      u.onend = function () {
+        if (id !== run) return;
+        i += 1;
+        if (part.gap) { wait = setTimeout(say, part.gap); } else { say(); }
+      };
       u.onerror = function () { if (id === run) set(false); };
+      speakSections.current = u; // keeps the utterance alive so its end event fires in every browser
       synth.speak(u);
-    });
+    };
+    stopWaits.push(function () { clearTimeout(wait); });
+    say();
   }
   function playClips(clips, secs, id) {
     audio = audio || new Audio();
@@ -91,7 +112,11 @@ document.addEventListener('click', function (e) {
       var p = audio.play();
       if (p && p.catch) p.catch(fallback);
     };
-    audio.onended = function () { i += 1; next(); };
+    audio.onended = function () {
+      i += 1;
+      var t = setTimeout(next, SECTION_PAUSE); // a beat between sections, as the browser voice leaves
+      stopWaits.push(function () { clearTimeout(t); });
+    };
     audio.onerror = fallback;
     next();
   }
