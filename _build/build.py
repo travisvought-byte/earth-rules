@@ -44,6 +44,8 @@ import phone
 PAGE_ICONS.update(phone.page_icons())
 import whyfirst
 PAGE_ICONS.update(whyfirst.page_icons())
+import men
+PAGE_ICONS.update(men.page_icons())
 PAGE_ICONS.update({_fc.page_path(s): "map_pin" for s in _fc.CARDS if s != "united-states"})
 
 def ic(name):
@@ -168,6 +170,7 @@ def tiles(items):
 
 home = summit_promo.card("Community event · Columbus, Ohio", "Two days of plain-language cannabis education for veterans, people with disabilities, moms and families, patients and the cannabis community: learning, record sealing and expungement, cooking and healing.", track="earthrules:summit") + f"""
 {tardy.front_door(ic)}
+{men.front_door(ic)}
 <p class="lead2">Tap a picture.</p>
 {"".join(f'<section aria-labelledby="tg{n}"><h2 id="tg{n}">{g}</h2>{tiles(t)}</section>' for n, (g, t) in enumerate(TILE_GROUPS))}
 {made_for_you("mfy-h")}
@@ -457,6 +460,7 @@ tardy.build(page, ic, checklist, tiles, URLS, [t for _, t in dex.all_topics(PAGE
 literacy.build(page, ic, ext, checklist, tiles, URLS)
 phone.build(page, ic, ext, checklist, tiles, URLS)
 whyfirst.build(page, ic, ext, checklist, tiles, URLS)
+men.build(page, ic, ext, checklist, tiles, URLS)
 import places
 places.build(page, ic, ext, checklist, checked, tiles, URLS)
 import factcards
