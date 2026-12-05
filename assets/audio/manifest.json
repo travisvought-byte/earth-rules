@@ -1,0 +1,32 @@
+{
+ "voice": "Brian",
+ "voice_id": "nPczCjzI2devNBz1zQrb",
+ "model": "eleven_turbo_v2_5",
+ "format": "mp3_44100_64",
+ "pages": {
+  "index.html": [
+   "a8a4236256f7919c64f2",
+   "9afa93f8b2b0d8baae34",
+   "49352bb91a5301b1b9b4",
+   "b6428a947f2be905da2e",
+   "8c71ed3193cd2e0d319e",
+   "f3aeb033c366f42963ad",
+   "4b6076acdc69b22d709e",
+   "cf4e77d5e7545def5181"
+  ],
+  "404.html": [
+   "94baad59c599653c53e4"
+  ]
+ },
+ "files": {
+  "49352bb91a5301b1b9b4": 239,
+  "4b6076acdc69b22d709e": 1063,
+  "8c71ed3193cd2e0d319e": 194,
+  "94baad59c599653c53e4": 85,
+  "9afa93f8b2b0d8baae34": 904,
+  "a8a4236256f7919c64f2": 175,
+  "b6428a947f2be905da2e": 209,
+  "cf4e77d5e7545def5181": 600,
+  "f3aeb033c366f42963ad": 459
+ }
+}
