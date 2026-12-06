@@ -1,0 +1,5604 @@
+{
+ "retrieved": "2026-12-06",
+ "states": {
+  "AL": {
+   "name": "Alabama",
+   "slug": "alabama",
+   "aa": [
+    {
+     "name": "District 11 - Alabama",
+     "url": "https://www.district11aa.com"
+    },
+    {
+     "name": "Baldwin County Answering Service",
+     "url": "http://www.gulfcoastaa.org"
+    },
+    {
+     "name": "Birmingham Intergroup",
+     "url": "http://www.birminghamaa.org"
+    },
+    {
+     "name": "Eastern Shore AA Hotline",
+     "url": "http://www.easternshoreaa.org"
+    },
+    {
+     "name": "North Central Dist 2 Intergroup",
+     "url": "http://www.the12traditions.com"
+    },
+    {
+     "name": "Huntsville Intergroup",
+     "url": "http://www.aahuntsvilleal.com"
+    },
+    {
+     "name": "District 01",
+     "url": "http://www.shoalsaa.org"
+    },
+    {
+     "name": "Area 1 District 9 24 Hour Phone Line",
+     "url": "http://www.aaauburn.org"
+    },
+    {
+     "name": "Montgomery Area Intergroup",
+     "url": "http://www.centralalaa.org"
+    },
+    {
+     "name": "District 12",
+     "url": "https://mobileaa.org/"
+    }
+   ],
+   "na": [
+    {
+     "name": "Alabama Northwest Florida Region of Narcotics Anonymous",
+     "url": "https://www.alnwfl.org"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Northwest Florida/Alabama Al-Anon Family Groups (area)",
+     "url": "http://www.alnwfl-al-anon.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Alabama",
+     "url": "https://namialabama.org/"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "Alabama Council on Problem Gambling and Gaming",
+     "url": "http://www.alccg.org/"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Alabama",
+     "https://guide.vethomeguard.org/al.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Alabama",
+     "https://mobilitytalk.org/states/alabama.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Alabama",
+     "https://www.yogamomtalk.com/states/al.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Alabama",
+     "https://ninas-map.com/states/alabama.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Alabama",
+     "https://afromaps.org/states/alabama.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Alabama",
+     "https://the-reefer.com/national/alabama.html"
+    ]
+   ]
+  },
+  "AK": {
+   "name": "Alaska",
+   "slug": "alaska",
+   "aa": [
+    {
+     "name": "Anchorage Intergroup Office",
+     "url": "http://www.anchorageaa.org"
+    },
+    {
+     "name": "Fairbanks Intergroup Office",
+     "url": "http://www.fairbanksaa.org"
+    },
+    {
+     "name": "District 9 Area 02 Alaska",
+     "url": "https://d9area2ak.org/meetings"
+    },
+    {
+     "name": "Kenai Peninsula Intergroup",
+     "url": "http://www.aakenaipeninsula.org"
+    },
+    {
+     "name": "Mat-Su Intergroup Office",
+     "url": "https://www.alaskamatsuaa.org/"
+    }
+   ],
+   "na": [
+    {
+     "name": "Alaska Region of Narcotics Anonymous",
+     "url": "https://akna.org"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Alaska Al-Anon Family Groups (Alaska Area)",
+     "url": "https://al-anon-ak.org/"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Alaska",
+     "url": "https://namialaska.org/"
+    }
+   ],
+   "gambling": [],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Alaska",
+     "https://guide.vethomeguard.org/ak.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Alaska",
+     "https://mobilitytalk.org/states/alaska.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Alaska",
+     "https://www.yogamomtalk.com/states/ak.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Alaska",
+     "https://ninas-map.com/states/alaska.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Alaska",
+     "https://afromaps.org/states/alaska.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Alaska",
+     "https://the-reefer.com/national/alaska.html"
+    ]
+   ]
+  },
+  "AZ": {
+   "name": "Arizona",
+   "slug": "arizona",
+   "aa": [
+    {
+     "name": "Central Mountain Intergroup",
+     "url": "http://www.centralmountain.org"
+    },
+    {
+     "name": "Flagstaff Intergroup Central Office",
+     "url": "http://www.flagstaffaa.org"
+    },
+    {
+     "name": "Kingman Intergroup",
+     "url": "http://www.kingmanaa.org"
+    },
+    {
+     "name": "Lake Havasu City Intergroup",
+     "url": "http://www.havasuaa.com"
+    },
+    {
+     "name": "Rim Country Intergroup",
+     "url": "http://www.aapayson.com/index.html"
+    },
+    {
+     "name": "Agua Fria Intergroup",
+     "url": "http://www.aawestphoenix.org"
+    },
+    {
+     "name": "Salt River Intergroup,Inc.",
+     "url": "http://www.aaphoenix.org"
+    },
+    {
+     "name": "Oficina Intergrupal Hispana",
+     "url": "https://oficinaintergrupal-az.org"
+    },
+    {
+     "name": "Prescott Area Intergroup Association",
+     "url": "http://www.prescottaa.org"
+    },
+    {
+     "name": "Cochise County Dist 02-200 Answering Svc",
+     "url": "http://www.aa-cochisecounty.org"
+    },
+    {
+     "name": "Tucson Area Intergroup Inc.",
+     "url": "http://www.aatucson.org"
+    },
+    {
+     "name": "Yuma Intergroup",
+     "url": "https://aayuma.com/"
+    },
+    {
+     "name": "East Valley Intergroup Inc",
+     "url": "http://www.aamesaaz.org"
+    },
+    {
+     "name": "River Cities Central Office Alcoholics Anonymous",
+     "url": "http://www.rcco-aa.org"
+    },
+    {
+     "name": "Alcoholics Anonymous - District 12-121",
+     "url": "http://aapinalcounty.org/"
+    },
+    {
+     "name": "Oficina Intergrupal Hispana Sur de Arizona",
+     "url": "https://www.oisadetucsonaa.org"
+    }
+   ],
+   "na": [
+    {
+     "name": "Arizona Region of Narcotics Anonymous",
+     "url": "https://arizona-na.org"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Arizona Al-Anon/Alateen Family Groups (area)",
+     "url": "https://al-anon-az.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Arizona",
+     "url": "https://namiarizona.org/"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "Arizona Council on Compulsive Gambling, Inc.",
+     "url": "http://www.azccg.org/"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Arizona",
+     "https://guide.vethomeguard.org/az.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Arizona",
+     "https://mobilitytalk.org/states/arizona.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Arizona",
+     "https://www.yogamomtalk.com/states/az.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Arizona",
+     "https://ninas-map.com/states/arizona.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Arizona",
+     "https://afromaps.org/states/arizona.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Arizona",
+     "https://the-reefer.com/national/arizona.html"
+    ]
+   ]
+  },
+  "AR": {
+   "name": "Arkansas",
+   "slug": "arkansas",
+   "aa": [
+    {
+     "name": "Ft. Smith Area Intergroup/Central Office",
+     "url": "http://www.aafsig.org"
+    },
+    {
+     "name": "Intergroup Council of West-Central",
+     "url": "http://www.aawcar.org"
+    },
+    {
+     "name": "Arkansas Central Office",
+     "url": "http://www.arkansascentraloffice.org"
+    },
+    {
+     "name": "Northwest Arkansas AA - AA Area 4",
+     "url": "http://www.nwarkaa.org"
+    }
+   ],
+   "na": [
+    {
+     "name": "Arkansas Region of Narcotics Anonymous",
+     "url": "http://www.arscna.org/"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Arkansas Al-Anon Family Groups (area)",
+     "url": "http://www.arkansasalanon.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Arkansas",
+     "url": "https://namiarkansas.org/"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "Arkansas Problem Gambling Council",
+     "url": "http://www.arpgcouncil.org/"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Arkansas",
+     "https://guide.vethomeguard.org/ar.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Arkansas",
+     "https://mobilitytalk.org/states/arkansas.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Arkansas",
+     "https://www.yogamomtalk.com/states/ar.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Arkansas",
+     "https://ninas-map.com/states/arkansas.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Arkansas",
+     "https://afromaps.org/states/arkansas.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Arkansas",
+     "https://the-reefer.com/national/arkansas.html"
+    ]
+   ]
+  },
+  "CA": {
+   "name": "California",
+   "slug": "california",
+   "aa": [
+    {
+     "name": "Victor Valley Intergroup Central Office Inc.",
+     "url": "http://www.victorvalleyaa.org"
+    },
+    {
+     "name": "CNIA District 21, Representing Placer County",
+     "url": "https://aaplacer.org"
+    },
+    {
+     "name": "So. Solano County Central Office",
+     "url": "http://www.aasolanosouth.org"
+    },
+    {
+     "name": "Ventura County Central Service Office",
+     "url": "http://www.aaventuracounty.org"
+    },
+    {
+     "name": "Central Intergroup Office of the Desert",
+     "url": "http://www.aainthedesert.org"
+    },
+    {
+     "name": "North Valley Central Office",
+     "url": "http://www.aabutte-glenn.org"
+    },
+    {
+     "name": "Inland Empire 12th Step Service Board",
+     "url": "http://www.callaa.org"
+    },
+    {
+     "name": "Del Norte Intergroup",
+     "url": "http://www.aahumboldtdelnorte.net"
+    },
+    {
+     "name": "24 Hour Answering Service",
+     "url": "http://www.aadavis.org"
+    },
+    {
+     "name": "Yolo County",
+     "url": "https://www.district17cnia.org/meetings"
+    },
+    {
+     "name": "East County Intergroup",
+     "url": "http://www.eastcountyaa.org"
+    },
+    {
+     "name": "Tulare County Central Office",
+     "url": "http://www.aa-tulareco.org"
+    },
+    {
+     "name": "North Orange County Central Office",
+     "url": "https://www.aanoc.org"
+    },
+    {
+     "name": "San Gabriel/Pomona Valley Central Office",
+     "url": "http://www.aasgvco.org"
+    },
+    {
+     "name": "Oficina Intergrupal Hispana Del Valle De Coachella",
+     "url": "http://www.aaintcoachella.org"
+    },
+    {
+     "name": "Lake County Intergroup",
+     "url": "http://lakecountycaaa.com/"
+    },
+    {
+     "name": "Harbor Area Central Office",
+     "url": "http://www.hacoaa.org"
+    },
+    {
+     "name": "Oficina Intergrupal Hispana Su",
+     "url": "http://aasurdelabahia.org/"
+    },
+    {
+     "name": "LOS ANGELES CENTRAL OFFICE",
+     "url": "http://www.LACOAA.org"
+    },
+    {
+     "name": "Oficina Intergrupal del Este de L.A. de A.A.",
+     "url": "http://www.oiela.org"
+    },
+    {
+     "name": "Mariposa A.A. Answering Service",
+     "url": "http://aamariposafellowship.org"
+    },
+    {
+     "name": "Monterey Bay Area Intergroup",
+     "url": "http://www.aamonterey.org"
+    },
+    {
+     "name": "Napa County Intergroup",
+     "url": "http://www.aanapa.org"
+    },
+    {
+     "name": "Eastbay Intergroup Central Office",
+     "url": "http://www.eastbayaa.org"
+    },
+    {
+     "name": "Oficina Intergrupal Condado Ve",
+     "url": "http://www.aacondadodeventura.org"
+    },
+    {
+     "name": "Western Slope Intergroup",
+     "url": "http://www.westernsloped22.org"
+    },
+    {
+     "name": "Valley Service Center",
+     "url": "https://trivalleyaa.org/"
+    },
+    {
+     "name": "Northern California Intergroup",
+     "url": "http://www.aanorcal.org"
+    },
+    {
+     "name": "Oficina Intergrupal Del Este De La Bahia",
+     "url": "http://www.alcoholicosanonimos-estedelabahia.com"
+    },
+    {
+     "name": "Central California Fellowship",
+     "url": "http://www.aasacramento.org"
+    },
+    {
+     "name": "Salinas Valley Area Intergroup",
+     "url": "http://www.aasalinas.org"
+    },
+    {
+     "name": "San Diego Central Office",
+     "url": "http://www.aasandiego.org"
+    },
+    {
+     "name": "San Francisco and Marin Intergroup",
+     "url": "http://www.aasfmarin.org/"
+    },
+    {
+     "name": "Oficina Intergrupal Hispana De Alcoholicos Anonimos Del Area de Santa Clara",
+     "url": "http://aasanjosecaintergrupal.org/home"
+    },
+    {
+     "name": "Santa Clara County Intergroup C.O.",
+     "url": "http://www.aasanjose.org"
+    },
+    {
+     "name": "Central Coast Central Office Intergroup",
+     "url": "http://www.sloaa.org"
+    },
+    {
+     "name": "San Mateo CO Fellowship Of A.A.",
+     "url": "http://www.aa-san-mateo.org"
+    },
+    {
+     "name": "Oficina Intergrupal De Orange",
+     "url": "http://oc-intsuraa.org"
+    },
+    {
+     "name": "Santa Barbara Central Office",
+     "url": "http://www.santabarbaraaa.com"
+    },
+    {
+     "name": "SCV Central Office Of A.A.",
+     "url": "http://www.aascv.org"
+    },
+    {
+     "name": "52nd District Alcoholics Anonymous Central Office",
+     "url": "http://www.aa52centraloffice.org"
+    },
+    {
+     "name": "Sonoma County Intergroup",
+     "url": "http://www.sonomacountyaa.org"
+    },
+    {
+     "name": "Santa Cruz County Intergroup Inc.",
+     "url": "http://www.aasantacruz.org"
+    },
+    {
+     "name": "Temecula Valley Central Office",
+     "url": "http://www.temeculacentraloffice.org"
+    },
+    {
+     "name": "All South Bay Central Office",
+     "url": "http://www.southbayaa.org"
+    },
+    {
+     "name": "Mendocino Inland Intergroup",
+     "url": "http://www.aaukiah.org"
+    },
+    {
+     "name": "North Solano Intergroup",
+     "url": "http://www.aasolanonorth.org"
+    },
+    {
+     "name": "A.A. San Fernando Valley C.O.",
+     "url": "http://www.sfvaa.org"
+    },
+    {
+     "name": "North County (San Diego) Central Office",
+     "url": "http://www.ncsandiegoaa.org"
+    },
+    {
+     "name": "Contra Costa Service Center",
+     "url": "http://www.contracostaaa.org"
+    },
+    {
+     "name": "Dist. 20-Grass Valley, Nevada City, Penn Valley and Surrounding Areas",
+     "url": "http://www.dist20aa.org"
+    },
+    {
+     "name": "AV Intergroup of AA, Inc",
+     "url": "http://www.avcentraloffice.org"
+    },
+    {
+     "name": "Orange County Central Office",
+     "url": "http://www.oc-aa.org"
+    },
+    {
+     "name": "Inland Empire Central Office Of Alcoholics Anonymous",
+     "url": "https://aainlandempire.org/"
+    },
+    {
+     "name": "Delta Central Office",
+     "url": "https://aadelta.org/"
+    },
+    {
+     "name": "Alcoholics Anonymous - District 30",
+     "url": "https://cnia30.org/"
+    },
+    {
+     "name": "Oficina Central del Valle de San Gabriel de AA",
+     "url": "http://www.aaoficinasangabriel.org"
+    },
+    {
+     "name": "District 56",
+     "url": "http://alcoholicosanonimosdelvallecentral.com/"
+    },
+    {
+     "name": "District 33",
+     "url": "https://aasonora.org/"
+    }
+   ],
+   "na": [
+    {
+     "name": "Southern California Region of Narcotics Anonymous",
+     "url": "https://todayna.org"
+    },
+    {
+     "name": "Northern California Region of Narcotics Anonymous",
+     "url": "https://www.norcalna.org"
+    },
+    {
+     "name": "California Inland Region of Narcotics Anonymous",
+     "url": "https://www.cirna.org"
+    },
+    {
+     "name": "California Mid-State Region of Narcotics Anonymous",
+     "url": "http://www.calmidstatena.org"
+    },
+    {
+     "name": "Central California Region of Narcotics Anonymous",
+     "url": "https://ccrna.net/"
+    },
+    {
+     "name": "San Diego Imperial Counties Region of Narcotics Anonymous",
+     "url": "https://www.sandiegona.org"
+    },
+    {
+     "name": "Sierra Sage Region of Narcotics Anonymous",
+     "url": "https://www.sierrasagena.org"
+    },
+    {
+     "name": "Pacific Cascade Region of Narcotics Anonymous",
+     "url": "https://www.pcrna.org/"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Northern California World Service Area of Al-Anon Family Groups",
+     "url": "https://northerncaliforniaal-anon.org/"
+    },
+    {
+     "name": "Southern California World Service Area of Al-Anon Family Groups",
+     "url": "https://scws-al-anon.org/"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI California",
+     "url": "https://namica.org/"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "California Council on Problem Gambling",
+     "url": "http://www.calpg.org/"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: California",
+     "https://guide.vethomeguard.org/ca.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: California",
+     "https://mobilitytalk.org/states/california.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: California",
+     "https://www.yogamomtalk.com/states/ca.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: California",
+     "https://ninas-map.com/states/california.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: California",
+     "https://afromaps.org/states/california.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: California",
+     "https://the-reefer.com/national/california.html"
+    ]
+   ]
+  },
+  "CO": {
+   "name": "Colorado",
+   "slug": "colorado",
+   "aa": [
+    {
+     "name": "AA Boulder County Central Office",
+     "url": "https://bouldercountyaa.com/"
+    },
+    {
+     "name": "Denver Area Central Office",
+     "url": "http://www.daccaa.org"
+    },
+    {
+     "name": "Northern Colorado Intergroup Inc.",
+     "url": "https://nocoaa.org/"
+    },
+    {
+     "name": "Central Office Of Western Colorado Answering Service",
+     "url": "http://www.coaadistrict14.org"
+    },
+    {
+     "name": "Central Office Of Western Colorado",
+     "url": "http://www.aa-westerncolorado.com"
+    },
+    {
+     "name": "Central Service Office Of South Colorado",
+     "url": "http://www.puebloaa.org"
+    },
+    {
+     "name": "Colorado District 29 AA",
+     "url": "https://aa-colorado-district29.org/"
+    },
+    {
+     "name": "Colorado Springs Area Service Office",
+     "url": "http://www.coloradospringsaa.org"
+    }
+   ],
+   "na": [
+    {
+     "name": "Colorado Region of Narcotics Anonymous",
+     "url": "http://www.nacolorado.org"
+    },
+    {
+     "name": "Rio Grande Region of Narcotics Anonymous",
+     "url": "https://riograndena.org"
+    },
+    {
+     "name": "Mid-America Region of Narcotics Anonymous",
+     "url": "https://www.marscna.net"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Colorado Al-Anon Family Groups (area)",
+     "url": "http://www.al-anon-co.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Colorado",
+     "url": "https://namicolorado.org/"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "Problem Gambling Coalition of Colorado",
+     "url": "http://cogamblerhelp.org"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Colorado",
+     "https://guide.vethomeguard.org/co.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Colorado",
+     "https://mobilitytalk.org/states/colorado.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Colorado",
+     "https://www.yogamomtalk.com/states/co.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Colorado",
+     "https://ninas-map.com/states/colorado.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Colorado",
+     "https://afromaps.org/states/colorado.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Colorado",
+     "https://the-reefer.com/national/colorado.html"
+    ]
+   ]
+  },
+  "CT": {
+   "name": "Connecticut",
+   "slug": "connecticut",
+   "aa": [
+    {
+     "name": "Central Connecticut Intergroup",
+     "url": "http://CCTI-AA.ORG"
+    }
+   ],
+   "na": [
+    {
+     "name": "Connecticut Region of Narcotics Anonymous",
+     "url": "https://www.ctna.org/"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Connecticut Al-Anon Family Groups (area)",
+     "url": "http://www.ctalanon.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Connecticut",
+     "url": "https://namict.org/",
+     "phone": "860-882-0236"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "Connecticut Council on Problem Gambling",
+     "url": "http://www.ccpg.org/"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Connecticut",
+     "https://guide.vethomeguard.org/ct.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Connecticut",
+     "https://mobilitytalk.org/states/connecticut.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Connecticut",
+     "https://www.yogamomtalk.com/states/ct.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Connecticut",
+     "https://ninas-map.com/states/connecticut.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Connecticut",
+     "https://afromaps.org/states/connecticut.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Connecticut",
+     "https://the-reefer.com/national/connecticut.html"
+    ]
+   ]
+  },
+  "DE": {
+   "name": "Delaware",
+   "slug": "delaware",
+   "aa": [
+    {
+     "name": "Central Delaware Intergroup",
+     "url": "http://www.cdiaa-de.org/html/home.html"
+    },
+    {
+     "name": "Southern Delaware Intergroup",
+     "url": "https://sussexaa.org"
+    },
+    {
+     "name": "Northern Delaware Intergroup",
+     "url": "http://www.ndiaa.org"
+    }
+   ],
+   "na": [
+    {
+     "name": "Free State Region of Narcotics Anonymous",
+     "url": "https://freestatena.org"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Delaware Al-Anon (Area 8)",
+     "url": "http://www.delawarealanon.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Delaware",
+     "url": "https://www.namidelaware.org/",
+     "phone": "888-427-2643 option 1"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "Delaware Council on Gambling Problems",
+     "url": "http://www.deproblemgambling.org/"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Delaware",
+     "https://guide.vethomeguard.org/de.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Delaware",
+     "https://mobilitytalk.org/states/delaware.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Delaware",
+     "https://www.yogamomtalk.com/states/de.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Delaware",
+     "https://ninas-map.com/states/delaware.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Delaware",
+     "https://afromaps.org/states/delaware.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Delaware",
+     "https://the-reefer.com/national/delaware.html"
+    ]
+   ]
+  },
+  "DC": {
+   "name": "District of Columbia",
+   "slug": "district-of-columbia",
+   "aa": [
+    {
+     "name": "Washington Area Intergroup Association",
+     "url": "http://www.aa-dc.org"
+    }
+   ],
+   "na": [
+    {
+     "name": "Chesapeake & Potomac Region of Narcotics Anonymous",
+     "url": "https://cprna.org"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Maryland/DC Al-Anon Family Groups (area)",
+     "url": "http://www.marylanddc-alanon.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI DC",
+     "url": "https://www.namidc.org/"
+    }
+   ],
+   "gambling": [],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: District of Columbia",
+     "https://guide.vethomeguard.org/dc.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: District of Columbia",
+     "https://mobilitytalk.org/states/district-of-columbia.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: District of Columbia",
+     "https://www.yogamomtalk.com/states/dc.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: District of Columbia",
+     "https://ninas-map.com/states/district-of-columbia.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: District of Columbia",
+     "https://afromaps.org/states/district-of-columbia.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: District of Columbia",
+     "https://the-reefer.com/national/district-of-columbia.html"
+    ]
+   ]
+  },
+  "FL": {
+   "name": "Florida",
+   "slug": "florida",
+   "aa": [
+    {
+     "name": "Central Florida Intergroup Service (Orlando Area)",
+     "url": "http://www.cflintergroup.org"
+    },
+    {
+     "name": "Nature Coast Intergroup",
+     "url": "http://www.ncintergroup.com"
+    },
+    {
+     "name": "So. Palm Beach County Intergroup Inc.",
+     "url": "http://www.aainpalmbeach.org"
+    },
+    {
+     "name": "Broward County Intergroup",
+     "url": "http://www.aabroward.org"
+    },
+    {
+     "name": "Lee County Area Intergroup",
+     "url": "http://www.leecountyaa.org"
+    },
+    {
+     "name": "Intergroup Comm Of District 14",
+     "url": "https://www.fortwaltonbeachaa.org/"
+    },
+    {
+     "name": "North Central Florida Intergroup",
+     "url": "http://www.aagainesville.org"
+    },
+    {
+     "name": "Intergroupe Francais En Floride (French)",
+     "url": "http://www.aa-floride.org"
+    },
+    {
+     "name": "Northeast Florida Intergroup",
+     "url": "http://www.neflaa.org"
+    },
+    {
+     "name": "Upper Keys FL Intergroup",
+     "url": "http://www.upperflkeysaa.org"
+    },
+    {
+     "name": "Key West Intergroup",
+     "url": "http://www.aafloridakeys.org"
+    },
+    {
+     "name": "Osceola County Intergroup",
+     "url": "http://osceolacountyintergroup.org"
+    },
+    {
+     "name": "District 16 Area 14",
+     "url": "https://district16area14aa.org/"
+    },
+    {
+     "name": "Heartland Intergroup A.A. Inc",
+     "url": "http://www.heartlandintergroup.org"
+    },
+    {
+     "name": "District 3 Polk, Highlands & Hardee Counties",
+     "url": "https://area15district3aa.org"
+    },
+    {
+     "name": "Lake Sumter Central Office",
+     "url": "http://www.aalakesumter.org"
+    },
+    {
+     "name": "District 27 Answering Service for Levy, Gilchrist and Dixie Counties",
+     "url": "http://district27aa.org"
+    },
+    {
+     "name": "Brevard Intergroup",
+     "url": "http://www.aaspacecoast.org"
+    },
+    {
+     "name": "Oficina Intergrupal Hispana Del Sur",
+     "url": "http://www.miamialcoholicosanonimos.org"
+    },
+    {
+     "name": "Central Miami Intergroup",
+     "url": "http://www.miamiaa.org"
+    },
+    {
+     "name": "Naples Area Intergroup",
+     "url": "http://www.aanaples.org"
+    },
+    {
+     "name": "West Pasco Tarpon Springs Intergroup",
+     "url": "https://www.aapasco.org/"
+    },
+    {
+     "name": "Intergroup Service Comm Of The 5th Dist Inc.",
+     "url": "https://aanorthport.org/"
+    },
+    {
+     "name": "Intergroup 17",
+     "url": "http://www.aaocalamarion.org"
+    },
+    {
+     "name": "Oficina Intergrupal de Orlando",
+     "url": "http://aaintergrupalhispana.com"
+    },
+    {
+     "name": "Flagler County Intergroup",
+     "url": "http://www.aaflagler.org"
+    },
+    {
+     "name": "District 15 Intergroup",
+     "url": "http://www.panamacityaa.org"
+    },
+    {
+     "name": "Tri-District Intergroup,Inc.",
+     "url": "http://www.aapensacola.org"
+    },
+    {
+     "name": "St. Lucie County Intergroup Association",
+     "url": "http://www.aastlucieintergroup.com"
+    },
+    {
+     "name": "Volusia County Intergroup",
+     "url": "http://www.aadaytona.org"
+    },
+    {
+     "name": "Hernando County Intergroup",
+     "url": "http://www.aahernando.org"
+    },
+    {
+     "name": "Intergroup Of Martin County",
+     "url": "http://www.martincountyaa.org"
+    },
+    {
+     "name": "Oficina Intergrupal Hispana de A.A. Broward",
+     "url": "https://www.aabuscandohumildad.org/"
+    },
+    {
+     "name": "Intergroup 5 Inc.",
+     "url": "http://www.intergroup5.org"
+    },
+    {
+     "name": "Tri-County Central Office, Inc",
+     "url": "http://www.aatampa-area.org"
+    },
+    {
+     "name": "Indian River Central Office",
+     "url": "http://www.indianriveraa.org"
+    },
+    {
+     "name": "Palm Beach County Intergroup Association",
+     "url": "http://www.aa-palmbeachcounty.org"
+    },
+    {
+     "name": "Pinellas County Intergroup Inc",
+     "url": "http://www.aapinellas.org"
+    },
+    {
+     "name": "Miami Dade Intergroup",
+     "url": "http://www.aamiamidade.org"
+    },
+    {
+     "name": "Area 1 District 16",
+     "url": "https://aa-area1dist16.org/"
+    },
+    {
+     "name": "St. Augustine District 6",
+     "url": "https://www.staugustineaa.org"
+    }
+   ],
+   "na": [
+    {
+     "name": "Florida Region of Narcotics Anonymous",
+     "url": "https://naflorida.org"
+    },
+    {
+     "name": "South Florida Region of Narcotics Anonymous",
+     "url": "https://sfrna.net"
+    },
+    {
+     "name": "Alabama Northwest Florida Region of Narcotics Anonymous",
+     "url": "https://www.alnwfl.org"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Florida North Al-Anon Family Groups (area)",
+     "url": "http://www.afgarea9.org"
+    },
+    {
+     "name": "Florida South Al-Anon Family Groups (area)",
+     "url": "http://www.southfloridaal-anon.org"
+    },
+    {
+     "name": "Northwest Florida/Alabama Al-Anon Family Groups (area)",
+     "url": "http://www.alnwfl-al-anon.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Florida",
+     "url": "https://namiflorida.org/",
+     "phone": "850-671-4445"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "Florida Council on Compulsive Gambling",
+     "url": "http://www.gamblinghelp.org/"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Florida",
+     "https://guide.vethomeguard.org/fl.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Florida",
+     "https://mobilitytalk.org/states/florida.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Florida",
+     "https://www.yogamomtalk.com/states/fl.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Florida",
+     "https://ninas-map.com/states/florida.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Florida",
+     "https://afromaps.org/states/florida.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Florida",
+     "https://the-reefer.com/national/florida.html"
+    ]
+   ]
+  },
+  "GA": {
+   "name": "Georgia",
+   "slug": "georgia",
+   "aa": [
+    {
+     "name": "Athens GA Area 16 District 16B 24 hourHotline",
+     "url": "https://athensaa.org"
+    },
+    {
+     "name": "Central Office",
+     "url": "http://www.atlantaaa.org"
+    },
+    {
+     "name": "12th District Central Office",
+     "url": "http://www.augustaaa.org"
+    },
+    {
+     "name": "Southeast Georgia AA Intergroup",
+     "url": "http://www.aasega.org"
+    },
+    {
+     "name": "Georgia Service Assembly",
+     "url": "http://www.aageorgia.org"
+    },
+    {
+     "name": "Savannah Intergroup Association Inc.",
+     "url": "http://www.savannahaa.com"
+    }
+   ],
+   "na": [
+    {
+     "name": "Georgia Region of Narcotics Anonymous",
+     "url": "https://www.grscna.com"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Georgia Al-Anon Family Groups (area)",
+     "url": "http://www.ga-al-anon.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Georgia",
+     "url": "https://namiga.org/",
+     "phone": "770-408-0625"
+    }
+   ],
+   "gambling": [],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Georgia",
+     "https://guide.vethomeguard.org/ga.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Georgia",
+     "https://mobilitytalk.org/states/georgia.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Georgia",
+     "https://www.yogamomtalk.com/states/ga.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Georgia",
+     "https://ninas-map.com/states/georgia.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Georgia",
+     "https://afromaps.org/states/georgia.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Georgia",
+     "https://the-reefer.com/national/georgia.html"
+    ]
+   ]
+  },
+  "HI": {
+   "name": "Hawaii",
+   "slug": "hawaii",
+   "aa": [
+    {
+     "name": "East Hawaii Intergroup",
+     "url": "http://www.easthawaiiaa.org"
+    },
+    {
+     "name": "West Hawaii Central Office",
+     "url": "http://www.westhawaiiaa.org"
+    },
+    {
+     "name": "Kauai Intergroup",
+     "url": "http://www.kauaiaa.org"
+    },
+    {
+     "name": "Maui Central Office",
+     "url": "http://www.aamaui.org"
+    },
+    {
+     "name": "Oahu Intergroup Of Hawaii",
+     "url": "http://www.oahucentraloffice.com"
+    }
+   ],
+   "na": [
+    {
+     "name": "Narcotics Anonymous Hawai'i (Hawaii Regional Service Committee)",
+     "url": "https://na-hawaii.org"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Hawaii Al-Anon Family Groups (area)",
+     "url": "http://al-anonhawaii.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Hawaii State",
+     "url": "https://namihawaii.org/",
+     "phone": "808-591-1297"
+    }
+   ],
+   "gambling": [],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Hawaii",
+     "https://guide.vethomeguard.org/hi.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Hawaii",
+     "https://mobilitytalk.org/states/hawaii.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Hawaii",
+     "https://www.yogamomtalk.com/states/hi.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Hawaii",
+     "https://ninas-map.com/states/hawaii.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Hawaii",
+     "https://afromaps.org/states/hawaii.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Hawaii",
+     "https://the-reefer.com/national/hawaii.html"
+    ]
+   ]
+  },
+  "ID": {
+   "name": "Idaho",
+   "slug": "idaho",
+   "aa": [
+    {
+     "name": "Treasure Valley Central Office",
+     "url": "http://www.tvico.net"
+    },
+    {
+     "name": "Area 92 District 14 (North Idaho,Northwest Montana and Northeast Washington)",
+     "url": "http://district14-aa.org"
+    }
+   ],
+   "na": [
+    {
+     "name": "Southern Idaho Region of Narcotics Anonymous",
+     "url": "http://www.sirna.org/"
+    },
+    {
+     "name": "Washington Northern Idaho Region of Narcotics Anonymous",
+     "url": "https://wnirna.org"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Idaho Al-Anon Family Groups (area)",
+     "url": "http://www.al-anon-idaho.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Idaho",
+     "url": "https://namiidaho.org/"
+    }
+   ],
+   "gambling": [],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Idaho",
+     "https://guide.vethomeguard.org/id.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Idaho",
+     "https://mobilitytalk.org/states/idaho.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Idaho",
+     "https://www.yogamomtalk.com/states/id.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Idaho",
+     "https://ninas-map.com/states/idaho.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Idaho",
+     "https://afromaps.org/states/idaho.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Idaho",
+     "https://the-reefer.com/national/idaho.html"
+    ]
+   ]
+  },
+  "IL": {
+   "name": "Illinois",
+   "slug": "illinois",
+   "aa": [
+    {
+     "name": "Aurora District 64",
+     "url": "https://www.district64.com"
+    },
+    {
+     "name": "Carbondale Helpline",
+     "url": "http://www.southernillinoisaa.org"
+    },
+    {
+     "name": "Dist 12 Answering Service",
+     "url": "http://www.aa-eci.org"
+    },
+    {
+     "name": "Chicago Area Service Office",
+     "url": "http://www.chicagoaa.org"
+    },
+    {
+     "name": "Southern Illinois District 13 Answering Service",
+     "url": "http://www.ildistrict13aa.org"
+    },
+    {
+     "name": "Dist. 41 Answering Service",
+     "url": "https://www.dupage41aa.org"
+    },
+    {
+     "name": "Illinois District 16 Hotline",
+     "url": "http://www.aa-district16.org"
+    },
+    {
+     "name": "Dist. 51 Answering Service",
+     "url": "http://www.aadistrict51.org"
+    },
+    {
+     "name": "Antioch/Gumee/RoundLake/Libertyville Area",
+     "url": "http://www.district10nia.org"
+    },
+    {
+     "name": "S.I.A. 21 District 20",
+     "url": "http://www.aad20.org"
+    },
+    {
+     "name": "Dist. 43 Answering Service",
+     "url": "https://aa-nia-dist43.org/"
+    },
+    {
+     "name": "Peoria Area Intergroup Association",
+     "url": "http://www.aapeoria.org"
+    },
+    {
+     "name": "Illinois District 5: Quincy/Pleasant Hill/Pittsfield/Mt. Sterling",
+     "url": "https://www.aad5.org"
+    },
+    {
+     "name": "Rockford Area Intergroup",
+     "url": "http://www.rockfordaa.org"
+    },
+    {
+     "name": "A.A. District 19 Hotline",
+     "url": "http://www.aaspringfield.org"
+    },
+    {
+     "name": "District 18",
+     "url": "http://aa-district18.org/"
+    },
+    {
+     "name": "NIA District 12",
+     "url": "http://www.aadistrict12.com/"
+    },
+    {
+     "name": "District 07",
+     "url": "http://district7aa.com/"
+    },
+    {
+     "name": "AA Central Illinois District 11",
+     "url": "http://aaci11.org/"
+    },
+    {
+     "name": "District 14",
+     "url": "http://www.aa-district14.org"
+    },
+    {
+     "name": "District 10",
+     "url": "http://area21district10aa.org"
+    },
+    {
+     "name": "District 15",
+     "url": "http://jacksonvilleaa.org/wp/"
+    },
+    {
+     "name": "IL District 80 AA",
+     "url": "http://ildistrict80aa.org"
+    }
+   ],
+   "na": [
+    {
+     "name": "Chicagoland Region of Narcotics Anonymous",
+     "url": "https://chicagona.org"
+    },
+    {
+     "name": "Kentuckiana Region of Narcotics Anonymous",
+     "url": "https://kentuckianana.org/"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Illinois North Al-Anon Family Groups (area)",
+     "url": "http://www.niafg.org"
+    },
+    {
+     "name": "Illinois South Al-Anon Family Groups (area)",
+     "url": "http://www.siafg.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Illinois",
+     "url": "http://www.namiillinois.org"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "Illinois Council on Problem Gambling",
+     "url": "http://www.icpg.org"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Illinois",
+     "https://guide.vethomeguard.org/il.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Illinois",
+     "https://mobilitytalk.org/states/illinois.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Illinois",
+     "https://www.yogamomtalk.com/states/il.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Illinois",
+     "https://ninas-map.com/states/illinois.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Illinois",
+     "https://afromaps.org/states/illinois.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Illinois",
+     "https://the-reefer.com/national/illinois.html"
+    ]
+   ]
+  },
+  "IN": {
+   "name": "Indiana",
+   "slug": "indiana",
+   "aa": [
+    {
+     "name": "Madison County Intergroup",
+     "url": "http://www.madcoaa.org"
+    },
+    {
+     "name": "Central Service Office",
+     "url": "http://www.aaelkhart.org"
+    },
+    {
+     "name": "Fort Wayne Area Intergroup",
+     "url": "http://www.aaftwayne.org"
+    },
+    {
+     "name": "Calumet Area Intergroup",
+     "url": "http://www.aanwi.org"
+    },
+    {
+     "name": "Indianapolis Intergroup Inc.",
+     "url": "http://www.indyaa.org"
+    },
+    {
+     "name": "Muncie Tri-District 85,87,89, Intergroup",
+     "url": "http://www.aamuncie.org"
+    },
+    {
+     "name": "Michiana Central Service Office",
+     "url": "https://www.michianasober.com/"
+    },
+    {
+     "name": "Wabash Valley Intergroup",
+     "url": "http://www.terrehauteaa.com"
+    },
+    {
+     "name": "Lafayette Area Districts 49 & 51",
+     "url": "http://www.aalafayette.org"
+    }
+   ],
+   "na": [
+    {
+     "name": "Indiana Region of Narcotics Anonymous",
+     "url": "https://naindiana.org"
+    },
+    {
+     "name": "Kentuckiana Region of Narcotics Anonymous",
+     "url": "https://kentuckianana.org/"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Indiana Al-Anon Family Groups (area)",
+     "url": "http://www.indiana-al-anon.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Indiana",
+     "url": "https://www.namiindiana.org/",
+     "phone": "1-800-677-6442"
+    }
+   ],
+   "gambling": [],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Indiana",
+     "https://guide.vethomeguard.org/in.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Indiana",
+     "https://mobilitytalk.org/states/indiana.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Indiana",
+     "https://www.yogamomtalk.com/states/in.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Indiana",
+     "https://ninas-map.com/states/indiana.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Indiana",
+     "https://afromaps.org/states/indiana.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Indiana",
+     "https://the-reefer.com/national/indiana.html"
+    ]
+   ]
+  },
+  "IA": {
+   "name": "Iowa",
+   "slug": "iowa",
+   "aa": [
+    {
+     "name": "Ames Intergroup",
+     "url": "http://www.amesaa.org"
+    },
+    {
+     "name": "Answer Plus Answering Service",
+     "url": "http://www.aa-cedarrapids.org"
+    },
+    {
+     "name": "Des Moines Central Office/ Intergroup",
+     "url": "http://www.aadsmintergroup.org"
+    },
+    {
+     "name": "Dubuque Area Intergroup",
+     "url": "http://www.dubuqueaa.org"
+    },
+    {
+     "name": "Dist. 13 Intergroup",
+     "url": "https://aaiowacity.org/"
+    },
+    {
+     "name": "Siouxland Intergroup",
+     "url": "http://www.aasiouxcity.org"
+    },
+    {
+     "name": "Waterloo/Cedar Falls IA AA",
+     "url": "https://www.aa-waterloo.org"
+    },
+    {
+     "name": "IIIowa Intergroup",
+     "url": "http://www.aaquadcities.org"
+    },
+    {
+     "name": "District 13",
+     "url": "http://iadistrict13aa.org/"
+    },
+    {
+     "name": "District 12",
+     "url": "https://www.iowadistrict12.org"
+    },
+    {
+     "name": "District 10",
+     "url": "http://aaseiowa.org"
+    }
+   ],
+   "na": [
+    {
+     "name": "Iowa Region of Narcotics Anonymous",
+     "url": "http://iowa-na.org"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Iowa Al-Anon Family Groups (area)",
+     "url": "http://iowa-al-anon.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Iowa",
+     "url": "https://namiiowa.org/",
+     "phone": "855-622-4692"
+    }
+   ],
+   "gambling": [],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Iowa",
+     "https://guide.vethomeguard.org/ia.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Iowa",
+     "https://mobilitytalk.org/states/iowa.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Iowa",
+     "https://www.yogamomtalk.com/states/ia.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Iowa",
+     "https://ninas-map.com/states/iowa.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Iowa",
+     "https://afromaps.org/states/iowa.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Iowa",
+     "https://the-reefer.com/national/iowa.html"
+    ]
+   ]
+  },
+  "KS": {
+   "name": "Kansas",
+   "slug": "kansas",
+   "aa": [
+    {
+     "name": "Alcoholics Anonymous Kansas District 23",
+     "url": "http://www.aa-ksdist23.org"
+    },
+    {
+     "name": "Western Kansas Hispanic District",
+     "url": "https://www.aadistrito27kc.org/"
+    },
+    {
+     "name": "Topeka Area Answering Service",
+     "url": "http://www.aatopeka.org"
+    },
+    {
+     "name": "Wichita Area Central Office",
+     "url": "http://www.aawichita.org"
+    }
+   ],
+   "na": [
+    {
+     "name": "Mid-America Region of Narcotics Anonymous",
+     "url": "https://www.marscna.net"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Kansas Al-Anon Family Groups (area)",
+     "url": "http://www.kansas-al-anon.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Kansas",
+     "url": "https://namikansas.org",
+     "phone": "785-214-4496"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "Kansas Coalition on Problem Gambling",
+     "url": "http://ksgamblinghelp.com/"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Kansas",
+     "https://guide.vethomeguard.org/ks.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Kansas",
+     "https://mobilitytalk.org/states/kansas.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Kansas",
+     "https://www.yogamomtalk.com/states/ks.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Kansas",
+     "https://ninas-map.com/states/kansas.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Kansas",
+     "https://afromaps.org/states/kansas.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Kansas",
+     "https://the-reefer.com/national/kansas.html"
+    ]
+   ]
+  },
+  "KY": {
+   "name": "Kentucky",
+   "slug": "kentucky",
+   "aa": [
+    {
+     "name": "No. Kentucky Central Office",
+     "url": "http://www.nkyaa.info"
+    },
+    {
+     "name": "Bluegrass Intergroup",
+     "url": "http://www.bluegrassintergroup.org"
+    },
+    {
+     "name": "Western Kentucky Intergroup",
+     "url": "http://www.wkintergroup.org"
+    },
+    {
+     "name": "Greater Louisville Intergroup of AA",
+     "url": "https://loukyaa.org/"
+    }
+   ],
+   "na": [
+    {
+     "name": "Kentuckiana Region of Narcotics Anonymous",
+     "url": "https://kentuckianana.org/"
+    },
+    {
+     "name": "Bluegrass Appalachian Region of Narcotics Anonymous",
+     "url": "https://barcna.com"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Kentucky Al-Anon Family Groups (area)",
+     "url": "http://www.kyal-anon.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Kentucky",
+     "url": "https://namiky.org/"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "Kentucky Council on Problem Gambling",
+     "url": "http://www.kycpg.org/"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Kentucky",
+     "https://guide.vethomeguard.org/ky.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Kentucky",
+     "https://mobilitytalk.org/states/kentucky.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Kentucky",
+     "https://www.yogamomtalk.com/states/ky.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Kentucky",
+     "https://ninas-map.com/states/kentucky.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Kentucky",
+     "https://afromaps.org/states/kentucky.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Kentucky",
+     "https://the-reefer.com/national/kentucky.html"
+    ]
+   ]
+  },
+  "LA": {
+   "name": "Louisiana",
+   "slug": "louisiana",
+   "aa": [
+    {
+     "name": "Greater Baton Rouge AA Central Office",
+     "url": "http://www.aabatonrouge.org"
+    },
+    {
+     "name": "17th District Intergroup",
+     "url": "http://www.bayouaa.org"
+    },
+    {
+     "name": "Acadiana Area Central Office",
+     "url": "http://www.aa-acadiana.org"
+    },
+    {
+     "name": "Northeast Louisiana District 4",
+     "url": "http://www.ladistrict4.wordpress.com"
+    },
+    {
+     "name": "Area 27 District 6 Hotline",
+     "url": "http://www.aanatchitoches-district6.org"
+    },
+    {
+     "name": "Central Office",
+     "url": "http://www.aa-shreveport.org"
+    },
+    {
+     "name": "Greater New Orleans Service Board",
+     "url": "http://www.aaneworleans.org"
+    },
+    {
+     "name": "District 8 Hotline",
+     "url": "http://aa-swla.org"
+    },
+    {
+     "name": "District 3-Louisiana",
+     "url": "https://district3aa.com/"
+    }
+   ],
+   "na": [
+    {
+     "name": "Louisiana Region of Narcotics Anonymous",
+     "url": "https://larna.org"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Louisiana Al-Anon Family Groups (area)",
+     "url": "http://www.la-al-anon.org"
+    }
+   ],
+   "nami": [],
+   "gambling": [
+    {
+     "name": "Louisiana Association on Compulsive Gambling",
+     "url": "http://www.helpforgambling.org/"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Louisiana",
+     "https://guide.vethomeguard.org/la.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Louisiana",
+     "https://mobilitytalk.org/states/louisiana.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Louisiana",
+     "https://www.yogamomtalk.com/states/la.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Louisiana",
+     "https://ninas-map.com/states/louisiana.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Louisiana",
+     "https://afromaps.org/states/louisiana.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Louisiana",
+     "https://the-reefer.com/national/louisiana.html"
+    ]
+   ]
+  },
+  "ME": {
+   "name": "Maine",
+   "slug": "maine",
+   "aa": [
+    {
+     "name": "Down East Intergroup",
+     "url": "http://www.downeastintergroup.org"
+    },
+    {
+     "name": "Central Service Office",
+     "url": "http://www.csoaamaine.org"
+    },
+    {
+     "name": "Midcoast ME District 15 AA",
+     "url": "http://midcoastaad15.org"
+    }
+   ],
+   "na": [
+    {
+     "name": "Northern New England Region of Narcotics Anonymous",
+     "url": "http://nnerna.org/"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Maine Al-Anon Family Groups (area)",
+     "url": "http://www.maineafg.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Maine",
+     "url": "https://www.namimaine.org"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "Maine Council on Problem Gambling, Inc.",
+     "url": "http://www.maineproblemgambling.org/"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Maine",
+     "https://guide.vethomeguard.org/me.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Maine",
+     "https://mobilitytalk.org/states/maine.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Maine",
+     "https://www.yogamomtalk.com/states/me.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Maine",
+     "https://ninas-map.com/states/maine.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Maine",
+     "https://afromaps.org/states/maine.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Maine",
+     "https://the-reefer.com/national/maine.html"
+    ]
+   ]
+  },
+  "MD": {
+   "name": "Maryland",
+   "slug": "maryland",
+   "aa": [
+    {
+     "name": "Northeastern Maryland Intergroup",
+     "url": "http://www.nemdaa.org"
+    },
+    {
+     "name": "Annapolis Area Intergroup Inc.",
+     "url": "http://www.annapolisareaintergroup.org"
+    },
+    {
+     "name": "Southern Maryland Intergroup",
+     "url": "http://www.somdintergroup.org"
+    },
+    {
+     "name": "Western Maryland Intergroup",
+     "url": "https://westernmarylandaa.wixsite.com/website"
+    },
+    {
+     "name": "Midshore Intergroup",
+     "url": "http://www.midshoreintergroup.org"
+    },
+    {
+     "name": "West/Central Intergroup Of Maryland",
+     "url": "http://www.westcentralaa.org"
+    },
+    {
+     "name": "Hagerstown Area Intergroup",
+     "url": "http://www.hagerstownaa.org"
+    },
+    {
+     "name": "Ocean City Fellowship Intergroup",
+     "url": "http://www.ocaa.org"
+    },
+    {
+     "name": "Lower Shore Intergroup",
+     "url": "http://www.lsiaa.org"
+    },
+    {
+     "name": "District 9",
+     "url": "http://www.d9mdaa.org"
+    },
+    {
+     "name": "Oficina Intergrupal del Area 29 Baltimore",
+     "url": "http://aahispanomaryland.org"
+    }
+   ],
+   "na": [
+    {
+     "name": "Free State Region of Narcotics Anonymous",
+     "url": "https://freestatena.org"
+    },
+    {
+     "name": "Chesapeake & Potomac Region of Narcotics Anonymous",
+     "url": "https://cprna.org"
+    },
+    {
+     "name": "Central Atlantic Region of Narcotics Anonymous",
+     "url": "https://www.car-na.org/"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Maryland/DC Al-Anon Family Groups (area)",
+     "url": "http://www.marylanddc-alanon.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Maryland",
+     "url": "https://namimd.org/"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "Maryland Council on Problem Gambling",
+     "url": "http://Marylandproblemgambling.org"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Maryland",
+     "https://guide.vethomeguard.org/md.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Maryland",
+     "https://mobilitytalk.org/states/maryland.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Maryland",
+     "https://www.yogamomtalk.com/states/md.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Maryland",
+     "https://ninas-map.com/states/maryland.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Maryland",
+     "https://afromaps.org/states/maryland.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Maryland",
+     "https://the-reefer.com/national/maryland.html"
+    ]
+   ]
+  },
+  "MA": {
+   "name": "Massachusetts",
+   "slug": "massachusetts",
+   "aa": [
+    {
+     "name": "Boston Central Service",
+     "url": "http://www.aaboston.org"
+    },
+    {
+     "name": "Cape Cod Intergroup",
+     "url": "http://www.capecodaa.net"
+    },
+    {
+     "name": "Lowell Dist. 21 Answering Service",
+     "url": "http://www.aaemassd21.org"
+    },
+    {
+     "name": "Martha's Vineyard Answering Service",
+     "url": "http://www.aaonmv.org"
+    },
+    {
+     "name": "Berkshire Intergroup Office",
+     "url": "https://www.berkshireaaintergroup.org/"
+    },
+    {
+     "name": "Worcester Area Intergroup Inc.",
+     "url": "http://www.aaworcester.org"
+    },
+    {
+     "name": "Western Mass Intergroup",
+     "url": "http://www.westernmassaa.org"
+    },
+    {
+     "name": "Oficina Intergrupal Hispana de A.A. de Massachusetts",
+     "url": "http://www.oficinaintergrupaldema.com"
+    }
+   ],
+   "na": [
+    {
+     "name": "New England Region of Narcotics Anonymous",
+     "url": "http://nerna.org/"
+    },
+    {
+     "name": "ABCD Region of Narcotics Anonymous",
+     "url": "https://abcdrna.org"
+    },
+    {
+     "name": "Northern New England Region of Narcotics Anonymous",
+     "url": "http://nnerna.org/"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Massachusetts Al-Anon Family Groups (area)",
+     "url": "http://alanonma.org/"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Massachusetts",
+     "url": "https://namimass.org/"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "Massachusetts Council on Gaming and Health",
+     "url": "https://macgh.org/"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Massachusetts",
+     "https://guide.vethomeguard.org/ma.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Massachusetts",
+     "https://mobilitytalk.org/states/massachusetts.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Massachusetts",
+     "https://www.yogamomtalk.com/states/ma.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Massachusetts",
+     "https://ninas-map.com/states/massachusetts.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Massachusetts",
+     "https://afromaps.org/states/massachusetts.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Massachusetts",
+     "https://the-reefer.com/national/massachusetts.html"
+    ]
+   ]
+  },
+  "MI": {
+   "name": "Michigan",
+   "slug": "michigan",
+   "aa": [
+    {
+     "name": "District 28 Unity Council Answering Service",
+     "url": "http://www.cmia32.org"
+    },
+    {
+     "name": "24 Hour Hotline",
+     "url": "http://www.westmidistrict5aa.org"
+    },
+    {
+     "name": "Bay County Unity Intergroup",
+     "url": "http://www.baycountyaa.org"
+    },
+    {
+     "name": "Area 34 District 9 West Michigan Answering Service",
+     "url": "http://area34district9.org/"
+    },
+    {
+     "name": "A.A. Of Greater Detroit",
+     "url": "https://www.aaferndale.org"
+    },
+    {
+     "name": "Flint Area Unity Council 24",
+     "url": "http://geneseecountyaa.org"
+    },
+    {
+     "name": "Dist.12-Area 34 Answering Service",
+     "url": "http://www.area34district12.org"
+    },
+    {
+     "name": "Kent County Central Office",
+     "url": "http://www.grandrapidsaa.org"
+    },
+    {
+     "name": "WMD3 A.A. Ansr Serv - Lake MI Shoreline Area, Holland, So. Haven & Covert",
+     "url": "http://www.wmd3aa.org"
+    },
+    {
+     "name": "District 26 Unity Council Answering Service",
+     "url": "http://www.dist26aa.org"
+    },
+    {
+     "name": "District 8 Livingston County Answering Service",
+     "url": "https://www.d8aa.org/"
+    },
+    {
+     "name": "Greater Kalamazoo Michigan",
+     "url": "https://www.wmaa4.org"
+    },
+    {
+     "name": "Lansing Central Office",
+     "url": "http://www.aalansingmi.org"
+    },
+    {
+     "name": "Dist. 18 Answering Service",
+     "url": "http://www.aa-marquettecounty.org"
+    },
+    {
+     "name": "District 20 Midland County",
+     "url": "http://www.midlandaa.org"
+    },
+    {
+     "name": "Monroe Intergroup",
+     "url": "http://www.monroeaa.org"
+    },
+    {
+     "name": "A.A. Of Oakland County",
+     "url": "http://www.aaoaklandcountymi.org"
+    },
+    {
+     "name": "Kalamazoo Area Intergroup",
+     "url": "http://www.aakalamazoo.org"
+    },
+    {
+     "name": "Dist. 16 Answering Service",
+     "url": "http://www.eupaa.org/"
+    },
+    {
+     "name": "Saginaw Valley Answering Service",
+     "url": "http://www.saginawaa.org"
+    },
+    {
+     "name": "Dist. 10 Intergroup",
+     "url": "http://www.shiacoaa.org"
+    },
+    {
+     "name": "Sanilac County Hotline",
+     "url": "http://aa-semi.org"
+    },
+    {
+     "name": "Southwest Michigan Local Helpline - Berrien & Cass County MI",
+     "url": "http://southwestmichiganaa.org"
+    },
+    {
+     "name": "Northern Michigan Central Office",
+     "url": "https://nmcentraloffice.org/"
+    },
+    {
+     "name": "Huron Valley Intergroup Inc.",
+     "url": "http://www.hvai.org"
+    },
+    {
+     "name": "District 02",
+     "url": "https://www.aameetingsdistrict2.com/"
+    },
+    {
+     "name": "District 15",
+     "url": "http://www.aadistrict15mi.com/"
+    },
+    {
+     "name": "District 24",
+     "url": "https://tauc.ws/"
+    },
+    {
+     "name": "Gratiot Isabella County AA",
+     "url": "https://gratiotisabellacounty-aa.com/"
+    }
+   ],
+   "na": [
+    {
+     "name": "Michigan-NA.org (Michigan Region and Metro Detroit Region of Narcotics Anonymous)",
+     "url": "https://michigan-na.org"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Michigan Al-Anon Family Groups (area)",
+     "url": "http://www.miafg.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Michigan",
+     "url": "https://namimi.org/",
+     "phone": "517-485-4049"
+    }
+   ],
+   "gambling": [],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Michigan",
+     "https://guide.vethomeguard.org/mi.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Michigan",
+     "https://mobilitytalk.org/states/michigan.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Michigan",
+     "https://www.yogamomtalk.com/states/mi.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Michigan",
+     "https://ninas-map.com/states/michigan.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Michigan",
+     "https://afromaps.org/states/michigan.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Michigan",
+     "https://the-reefer.com/national/michigan.html"
+    ]
+   ]
+  },
+  "MN": {
+   "name": "Minnesota",
+   "slug": "minnesota",
+   "aa": [
+    {
+     "name": "Greater Minneapolis Intergroup",
+     "url": "http://www.aaminneapolis.org"
+    },
+    {
+     "name": "Alcoholics Anonymous Information Dist 1 Of Area 36",
+     "url": "http://www.aadistrict1.org"
+    },
+    {
+     "name": "St. Cloud Intergroup",
+     "url": "http://aasaintcloud.org/"
+    },
+    {
+     "name": "St. Paul & Suburban Area Intergroup",
+     "url": "http://www.aastpaul.org"
+    },
+    {
+     "name": "District 13 of Area 35",
+     "url": "http://aastcloud.org"
+    },
+    {
+     "name": "District 14, Area 36 AA",
+     "url": "https://district14area36aa.org/"
+    },
+    {
+     "name": "District 4 of Area 35 Northern Minnesota",
+     "url": "http://District4online.org"
+    }
+   ],
+   "na": [
+    {
+     "name": "Minnesota Region of Narcotics Anonymous",
+     "url": "https://www.naminnesota.org"
+    },
+    {
+     "name": "Upper Midwest Region of Narcotics Anonymous",
+     "url": "http://www.umrna.org/"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Minnesota North Al-Anon Family Groups (area)",
+     "url": "http://www.minnesotanorth-al-anon.org"
+    },
+    {
+     "name": "Minnesota South Al-Anon Family Groups (area)",
+     "url": "http://www.minnesotasouth-al-anon.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Minnesota",
+     "url": "https://www.namimn.org/",
+     "phone": "651-645-2948"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "Minnesota Alliance on Problem Gambling",
+     "url": "https://www.mnapg.org"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Minnesota",
+     "https://guide.vethomeguard.org/mn.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Minnesota",
+     "https://mobilitytalk.org/states/minnesota.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Minnesota",
+     "https://www.yogamomtalk.com/states/mn.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Minnesota",
+     "https://ninas-map.com/states/minnesota.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Minnesota",
+     "https://afromaps.org/states/minnesota.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Minnesota",
+     "https://the-reefer.com/national/minnesota.html"
+    ]
+   ]
+  },
+  "MS": {
+   "name": "Mississippi",
+   "slug": "mississippi",
+   "aa": [
+    {
+     "name": "South Mississippi Intergroup",
+     "url": "http://www.aagulfcoast.org"
+    },
+    {
+     "name": "Jackson Area Intergroup",
+     "url": "http://www.midmissintergroup.org"
+    }
+   ],
+   "na": [
+    {
+     "name": "Mississippi Region of Narcotics Anonymous",
+     "url": "http://www.mrscna.net/"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Mississippi Al-Anon Family Groups (area)",
+     "url": "http://www.msafg.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Mississippi",
+     "url": "https://namims.org/"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "Mississippi Council on Problem and Compulsive Gambling",
+     "url": "http://www.msgambler.org/"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Mississippi",
+     "https://guide.vethomeguard.org/ms.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Mississippi",
+     "https://mobilitytalk.org/states/mississippi.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Mississippi",
+     "https://www.yogamomtalk.com/states/ms.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Mississippi",
+     "https://ninas-map.com/states/mississippi.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Mississippi",
+     "https://afromaps.org/states/mississippi.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Mississippi",
+     "https://the-reefer.com/national/mississippi.html"
+    ]
+   ]
+  },
+  "MO": {
+   "name": "Missouri",
+   "slug": "missouri",
+   "aa": [
+    {
+     "name": "Dist. 12 Office 24 Hr. Answering Service",
+     "url": "http://www.d12aa.org"
+    },
+    {
+     "name": "North County Intergroup Office (NCO)",
+     "url": "https://nco-aa.org/"
+    },
+    {
+     "name": "Kansas City Area Central Office",
+     "url": "http://www.kc-aa.org"
+    },
+    {
+     "name": "Tri County Intergroup",
+     "url": "http://tricountyaa.org"
+    },
+    {
+     "name": "District 8 AA Answering Service",
+     "url": "http://www.district8aa.org"
+    },
+    {
+     "name": "Central Services Of A.A.(St. Louis Central Service Office)",
+     "url": "http://www.aastl.org"
+    },
+    {
+     "name": "District 9 - Eastern Missouri",
+     "url": "https://www.aadistrict9mo.com/"
+    },
+    {
+     "name": "Central Office of Southwest Missouri",
+     "url": "http://www.aaswmo.org"
+    },
+    {
+     "name": "Central Office Of Mid-Missouri (C.O.M.M.)",
+     "url": "http://www.aacomm.org"
+    },
+    {
+     "name": "District 8 of Area 39",
+     "url": "http://district8.wamo-aa.org/files/meetings/listallmeetings2.cfm"
+    }
+   ],
+   "na": [
+    {
+     "name": "Show Me Region of Narcotics Anonymous (Missouri)",
+     "url": "https://missourina.org/"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Missouri Al-Anon Family Groups (area)",
+     "url": "http://www.missouri-al-anon.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Missouri",
+     "url": "https://namimissouri.org/",
+     "phone": "1-800-374-2138"
+    }
+   ],
+   "gambling": [],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Missouri",
+     "https://guide.vethomeguard.org/mo.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Missouri",
+     "https://mobilitytalk.org/states/missouri.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Missouri",
+     "https://www.yogamomtalk.com/states/mo.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Missouri",
+     "https://ninas-map.com/states/missouri.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Missouri",
+     "https://afromaps.org/states/missouri.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Missouri",
+     "https://the-reefer.com/national/missouri.html"
+    ]
+   ]
+  },
+  "MT": {
+   "name": "Montana",
+   "slug": "montana",
+   "aa": [
+    {
+     "name": "Flathead Valley Intergroup",
+     "url": "http://www.aanwmt.org"
+    }
+   ],
+   "na": [
+    {
+     "name": "Montana Region of Narcotics Anonymous",
+     "url": "http://www.namontana.com/"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Montana Al-Anon Family Groups (area)",
+     "url": "https://www.al-anon-montana.org/"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Montana",
+     "url": "https://www.namimt.org"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "Montana Council on Problem Gambling",
+     "url": "http://www.mtproblemgambling.org/"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Montana",
+     "https://guide.vethomeguard.org/mt.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Montana",
+     "https://mobilitytalk.org/states/montana.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Montana",
+     "https://www.yogamomtalk.com/states/mt.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Montana",
+     "https://ninas-map.com/states/montana.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Montana",
+     "https://afromaps.org/states/montana.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Montana",
+     "https://the-reefer.com/national/montana.html"
+    ]
+   ]
+  },
+  "NE": {
+   "name": "Nebraska",
+   "slug": "nebraska",
+   "aa": [
+    {
+     "name": "Lincoln Central Office",
+     "url": "https://lincolncsoffice.org/"
+    },
+    {
+     "name": "Omaha Central Office",
+     "url": "http://www.omahaaa.org"
+    }
+   ],
+   "na": [
+    {
+     "name": "Nebraska Region of Narcotics Anonymous",
+     "url": "https://www.nebraskana.org"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Nebraska Al-Anon/Alateen Family Groups (area)",
+     "url": "http://nebr-al-anon-alateen.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Nebraska",
+     "url": "https://naminebraska.org/",
+     "phone": "402-345-8101"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "Nebraska Council on Problem Gambling",
+     "url": "http://www.necpg.org/"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Nebraska",
+     "https://guide.vethomeguard.org/ne.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Nebraska",
+     "https://mobilitytalk.org/states/nebraska.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Nebraska",
+     "https://www.yogamomtalk.com/states/ne.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Nebraska",
+     "https://ninas-map.com/states/nebraska.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Nebraska",
+     "https://afromaps.org/states/nebraska.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Nebraska",
+     "https://the-reefer.com/national/nebraska.html"
+    ]
+   ]
+  },
+  "NV": {
+   "name": "Nevada",
+   "slug": "nevada",
+   "aa": [
+    {
+     "name": "Las Vegas Intergroup",
+     "url": "http://www.lvcentraloffice.org"
+    },
+    {
+     "name": "Pahrump Nv District 17",
+     "url": "https://aameetingspahrump.org/"
+    },
+    {
+     "name": "Northern Nevada Intergroup",
+     "url": "http://www.nnig.org"
+    },
+    {
+     "name": "District 19",
+     "url": "http://www.elyaa.org"
+    }
+   ],
+   "na": [
+    {
+     "name": "Region 51 of Narcotics Anonymous",
+     "url": "https://region51na.org"
+    },
+    {
+     "name": "Sierra Sage Region of Narcotics Anonymous",
+     "url": "https://www.sierrasagena.org"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Nevada Al-Anon Family Groups (area)",
+     "url": "http://www.nevadaal-anon.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Nevada",
+     "url": "https://naminevada.org/"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "Nevada Council on Problem Gambling",
+     "url": "https://www.nevadacouncil.org/who-we-are"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Nevada",
+     "https://guide.vethomeguard.org/nv.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Nevada",
+     "https://mobilitytalk.org/states/nevada.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Nevada",
+     "https://www.yogamomtalk.com/states/nv.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Nevada",
+     "https://ninas-map.com/states/nevada.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Nevada",
+     "https://afromaps.org/states/nevada.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Nevada",
+     "https://the-reefer.com/national/nevada.html"
+    ]
+   ]
+  },
+  "NH": {
+   "name": "New Hampshire",
+   "slug": "new-hampshire",
+   "aa": [
+    {
+     "name": "New Hampshire Area Service Office",
+     "url": "http://www.nhaa.net"
+    }
+   ],
+   "na": [
+    {
+     "name": "Northern New England Region of Narcotics Anonymous",
+     "url": "http://nnerna.org/"
+    },
+    {
+     "name": "ABCD Region of Narcotics Anonymous",
+     "url": "https://abcdrna.org"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "New Hampshire Al-Anon Family Groups (area)",
+     "url": "http://www.nhal-anon.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI New Hampshire",
+     "url": "https://www.naminh.org/"
+    }
+   ],
+   "gambling": [],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: New Hampshire",
+     "https://guide.vethomeguard.org/nh.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: New Hampshire",
+     "https://mobilitytalk.org/states/new-hampshire.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: New Hampshire",
+     "https://www.yogamomtalk.com/states/nh.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: New Hampshire",
+     "https://ninas-map.com/states/new-hampshire.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: New Hampshire",
+     "https://afromaps.org/states/new-hampshire.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: New Hampshire",
+     "https://the-reefer.com/national/new-hampshire.html"
+    ]
+   ]
+  },
+  "NJ": {
+   "name": "New Jersey",
+   "slug": "new-jersey",
+   "aa": [
+    {
+     "name": "Central Jersey Intergroup",
+     "url": "http://www.centraljerseyintergroup.org"
+    },
+    {
+     "name": "South Jersey Intergroup Assc.",
+     "url": "http://www.aasj.org"
+    },
+    {
+     "name": "Polska Intergrupa Polish Intergroup",
+     "url": "http://www.polskaintergrupa.org"
+    },
+    {
+     "name": "Oficina Intergrupal Hispana New Jersey",
+     "url": "http://www.alcoholicosanonimosnj.org"
+    },
+    {
+     "name": "Intergroup Of Northern N.J.",
+     "url": "http://www.nnjaa.org"
+    },
+    {
+     "name": "Oficina Integrupal Hispana, Area Sur NJ",
+     "url": "https://www.aaintergruposurnj.com/"
+    },
+    {
+     "name": "Distrito 42 NJ AA",
+     "url": "https://www.distrito42njaa.com/"
+    },
+    {
+     "name": "Cape Atlantic Intergroup",
+     "url": "http://www.capeatlanticaa.org"
+    }
+   ],
+   "na": [
+    {
+     "name": "Narcotics Anonymous of New Jersey (New Jersey Region and Northern New Jersey Region)",
+     "url": "http://www.nanj.org"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "New Jersey Al-Anon Family Groups (area)",
+     "url": "http://www.nj-al-anon.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI New Jersey",
+     "url": "https://naminj.org/",
+     "phone": "1-866-626-4664"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "Council on Compulsive Gambling of New Jersey",
+     "url": "https://800gambler.org"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: New Jersey",
+     "https://guide.vethomeguard.org/nj.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: New Jersey",
+     "https://mobilitytalk.org/states/new-jersey.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: New Jersey",
+     "https://www.yogamomtalk.com/states/nj.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: New Jersey",
+     "https://ninas-map.com/states/new-jersey.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: New Jersey",
+     "https://afromaps.org/states/new-jersey.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: New Jersey",
+     "https://the-reefer.com/national/new-jersey.html"
+    ]
+   ]
+  },
+  "NM": {
+   "name": "New Mexico",
+   "slug": "new-mexico",
+   "aa": [
+    {
+     "name": "Central Office Albuquerque Inc.",
+     "url": "http://www.albuquerqueaa.org"
+    },
+    {
+     "name": "Oficina Intergrupal Hispana",
+     "url": "http://www.aaoficinahispanadealbuquerque.org"
+    },
+    {
+     "name": "Telstar Answering Service",
+     "url": "http://www.nmdistrict4aa.com"
+    },
+    {
+     "name": "Answering Service",
+     "url": "http://nm-aa.org/districts/district-7"
+    },
+    {
+     "name": "Central Office of Santa Fe Intergroup",
+     "url": "http://www.santafeaa.org"
+    }
+   ],
+   "na": [
+    {
+     "name": "Rio Grande Region of Narcotics Anonymous",
+     "url": "https://riograndena.org"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "New Mexico / El Paso Al-Anon (Area 38)",
+     "url": "http://www.nmal-anon.com"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI New Mexico",
+     "url": "https://naminewmexico.org/"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "New Mexico Council on Problem Gambling",
+     "url": "http://councilonproblemgambling.com/"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: New Mexico",
+     "https://guide.vethomeguard.org/nm.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: New Mexico",
+     "https://mobilitytalk.org/states/new-mexico.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: New Mexico",
+     "https://www.yogamomtalk.com/states/nm.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: New Mexico",
+     "https://ninas-map.com/states/new-mexico.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: New Mexico",
+     "https://afromaps.org/states/new-mexico.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: New Mexico",
+     "https://the-reefer.com/national/new-mexico.html"
+    ]
+   ]
+  },
+  "NY": {
+   "name": "New York",
+   "slug": "new-york",
+   "aa": [
+    {
+     "name": "Triple Cities Intergroup",
+     "url": "http://www.aabinghamton.org"
+    },
+    {
+     "name": "Brooklyn Intergroup",
+     "url": "http://bigaa.org/"
+    },
+    {
+     "name": "Elmira Intergroup",
+     "url": "http://aaelmira.org"
+    },
+    {
+     "name": "Queens Intergroup Of A.A.",
+     "url": "http://www.queensaa.org"
+    },
+    {
+     "name": "Livingston Area Intergroup",
+     "url": "http://www.livingstonareaintergroup.org"
+    },
+    {
+     "name": "Central Service Intergroup Of Orange County",
+     "url": "http://www.orangenyaa.org"
+    },
+    {
+     "name": "Cortland Homer Intergroup",
+     "url": "https://www.aacortland-homer.org/"
+    },
+    {
+     "name": "Ithaca Area Intergroup",
+     "url": "https://aaithaca.org/"
+    },
+    {
+     "name": "Sullivan County Intergroup Assoc.",
+     "url": "https://scia-aa.com/"
+    },
+    {
+     "name": "Oficina Central Hispana De A.A",
+     "url": "http://www.oficinacentralhispanany.org"
+    },
+    {
+     "name": "Niagara Intergroup",
+     "url": "http://www.niagarafallsnyaameetings.com"
+    },
+    {
+     "name": "NY-Penn Intergroup",
+     "url": "https://nypennintergroup.org/"
+    },
+    {
+     "name": "Suffolk Intergroup Association",
+     "url": "http://www.suffolkny-aa.org"
+    },
+    {
+     "name": "District 42, St. Lawrence County Answering Service",
+     "url": "http://aa-stlawrenceny.org"
+    },
+    {
+     "name": "Dutchess County Dist. 11 Central Office",
+     "url": "http://www.dutchessaa.org"
+    },
+    {
+     "name": "Genesee Wyoming Intergroup",
+     "url": "http://www.genesee-wyomingcountyaa.org"
+    },
+    {
+     "name": "Jefferson County Intergroup",
+     "url": "http://www.aajci.org"
+    },
+    {
+     "name": "Rockland County Intergroup",
+     "url": "http://www.rocklandnyaa.org"
+    },
+    {
+     "name": "Rochester Area Intergroup Inc.",
+     "url": "https://www.rochesteraa.org/"
+    },
+    {
+     "name": "Inter-Group Association of A.A. of New York,Inc.",
+     "url": "http://www.nyintergroup.org"
+    },
+    {
+     "name": "Buffalo Central Office",
+     "url": "http://www.buffaloaany.org"
+    },
+    {
+     "name": "Capital District Central Office, Inc",
+     "url": "http://www.aaalbanyny.org"
+    },
+    {
+     "name": "District 614",
+     "url": "https://aacdhseny49.org/"
+    },
+    {
+     "name": "District 814",
+     "url": "http://aawestchesterny.org"
+    },
+    {
+     "name": "Nassau Intergroup",
+     "url": "http://www.nassauny-aa.org"
+    },
+    {
+     "name": "Syracuse Intergroup, Inc",
+     "url": "http://www.aasyracuse.org"
+    },
+    {
+     "name": "District 0660",
+     "url": "http://district0660.org"
+    }
+   ],
+   "na": [
+    {
+     "name": "Greater New York Region of Narcotics Anonymous",
+     "url": "https://newyorkna.org/"
+    },
+    {
+     "name": "Eastern New York Region of Narcotics Anonymous",
+     "url": "http://www.nanewyork.org/"
+    },
+    {
+     "name": "ABCD Region of Narcotics Anonymous",
+     "url": "https://abcdrna.org"
+    },
+    {
+     "name": "Northern New York Region of Narcotics Anonymous",
+     "url": "https://nny-na.org"
+    },
+    {
+     "name": "Western New York Region of Narcotics Anonymous",
+     "url": "https://www.nawny.org"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "New York North Al-Anon Family Groups (area)",
+     "url": "http://www.nynafg.com"
+    },
+    {
+     "name": "New York South Al-Anon Family Groups (area)",
+     "url": "http://www.al-anonny.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI New York State",
+     "url": "https://naminys.org/",
+     "phone": "518-462-2000"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "New York Council on Problem Gambling",
+     "url": "http://www.nyproblemgambling.org/"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: New York",
+     "https://guide.vethomeguard.org/ny.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: New York",
+     "https://mobilitytalk.org/states/new-york.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: New York",
+     "https://www.yogamomtalk.com/states/ny.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: New York",
+     "https://ninas-map.com/states/new-york.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: New York",
+     "https://afromaps.org/states/new-york.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: New York",
+     "https://the-reefer.com/national/new-york.html"
+    ]
+   ]
+  },
+  "NC": {
+   "name": "North Carolina",
+   "slug": "north-carolina",
+   "aa": [
+    {
+     "name": "Sandhills Intergroup",
+     "url": "http://www.moorecountyaa.org"
+    },
+    {
+     "name": "AA Randolph County",
+     "url": "https://www.aanc24.org/meetings-by-location/"
+    },
+    {
+     "name": "NC Mountain Central Office",
+     "url": "http://www.aaNCMCO.org"
+    },
+    {
+     "name": "Boone Intergroup",
+     "url": "http://www.booneaa.org"
+    },
+    {
+     "name": "Boone, NC",
+     "url": "https://ncdistrict11.org"
+    },
+    {
+     "name": "Dist. 33 Answering Service-Alamance,Caswell,Chatham, Orange Counties",
+     "url": "http://www.aanc33.org"
+    },
+    {
+     "name": "Metrolina Intergroup",
+     "url": "http://www.charlotteaa.org"
+    },
+    {
+     "name": "Durham County Answering Service",
+     "url": "http://www.aanc32.org"
+    },
+    {
+     "name": "AA for District 92 in Northeastern North Carolina Serving Elizabeth City, NC, and surrounding cities",
+     "url": "https://www.aanortheasternnc.org/"
+    },
+    {
+     "name": "Bladen, Cumberland, Robeson Central Office",
+     "url": "http://www.fayaa.org"
+    },
+    {
+     "name": "Greensboro Intergroup",
+     "url": "http://www.aagreensboronc.com"
+    },
+    {
+     "name": "District 23 - Greensboro",
+     "url": "https://www.nc23.org/meetings"
+    },
+    {
+     "name": "High Point Intergroup",
+     "url": "http://www.highpointaa.org"
+    },
+    {
+     "name": "AA Jacksonville NC",
+     "url": "https://aajacksonvillenc.org"
+    },
+    {
+     "name": "Dist 93 Intergroup Covering Outer Banks",
+     "url": "http://www.aaobx.com"
+    },
+    {
+     "name": "Carteret County",
+     "url": "https://www.carteretcountyaa.org/meetings"
+    },
+    {
+     "name": "Outer Banks, NC (District 93)",
+     "url": "https://www.aaobx.com/meetings/"
+    },
+    {
+     "name": "AA Eastern North Carolina: Beaufort, Craven, Lenoir, Pamlico, Pitt and Wayne counties",
+     "url": "https://aaeasternnc.org/"
+    },
+    {
+     "name": "District 52 Moore Lee Scotland Hoke & Richmond Countries",
+     "url": "http://www.aanc52.org"
+    },
+    {
+     "name": "Tri-County Intergroup",
+     "url": "http://www.raleighaa.com"
+    },
+    {
+     "name": "District 91 in Eastern NC",
+     "url": "http://www.aa91nc.org"
+    },
+    {
+     "name": "AA Rockingham County",
+     "url": "https://www.nc22.org"
+    },
+    {
+     "name": "Wilmington Intergroup Association",
+     "url": "http://www.wilmingtonaa.org"
+    },
+    {
+     "name": "Northwest Piedmont Intergroup",
+     "url": "http://nwpi.net/"
+    },
+    {
+     "name": "District 21 - Rowan, Iredell, Davie Counties",
+     "url": "https://district-21-aa.com/"
+    }
+   ],
+   "na": [
+    {
+     "name": "North Carolina Region of Narcotics Anonymous",
+     "url": "https://ncregion-na.org"
+    },
+    {
+     "name": "Carolina Region of Narcotics Anonymous",
+     "url": "https://www.crna.org"
+    },
+    {
+     "name": "Central Atlantic Region of Narcotics Anonymous",
+     "url": "https://www.car-na.org/"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "North Carolina/Bermuda Al-Anon Family Groups (area)",
+     "url": "http://www.ncbermudaafg.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI North Carolina",
+     "url": "https://naminc.org/",
+     "phone": "800-451-9682"
+    }
+   ],
+   "gambling": [],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: North Carolina",
+     "https://guide.vethomeguard.org/nc.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: North Carolina",
+     "https://mobilitytalk.org/states/north-carolina.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: North Carolina",
+     "https://www.yogamomtalk.com/states/nc.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: North Carolina",
+     "https://ninas-map.com/states/north-carolina.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: North Carolina",
+     "https://afromaps.org/states/north-carolina.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: North Carolina",
+     "https://the-reefer.com/national/north-carolina.html"
+    ]
+   ]
+  },
+  "ND": {
+   "name": "North Dakota",
+   "slug": "north-dakota",
+   "aa": [
+    {
+     "name": "Fargo-Moorhead Intergroup",
+     "url": "http://www.fmmeetinglist.org"
+    },
+    {
+     "name": "Grand Forks A.A. Answering Service",
+     "url": "http://grandforksaa.org"
+    }
+   ],
+   "na": [
+    {
+     "name": "Upper Midwest Region of Narcotics Anonymous",
+     "url": "http://www.umrna.org/"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "North Dakota Al-Anon Family Groups (area)",
+     "url": "http://www.ndalanon.com"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI North Dakota",
+     "url": "https://naminorthdakota.org/"
+    }
+   ],
+   "gambling": [],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: North Dakota",
+     "https://guide.vethomeguard.org/nd.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: North Dakota",
+     "https://mobilitytalk.org/states/north-dakota.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: North Dakota",
+     "https://www.yogamomtalk.com/states/nd.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: North Dakota",
+     "https://ninas-map.com/states/north-dakota.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: North Dakota",
+     "https://afromaps.org/states/north-dakota.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: North Dakota",
+     "https://the-reefer.com/national/north-dakota.html"
+    ]
+   ]
+  },
+  "OH": {
+   "name": "Ohio",
+   "slug": "ohio",
+   "aa": [
+    {
+     "name": "Akron Intergroup Council",
+     "url": "http://www.akronaa.org"
+    },
+    {
+     "name": "Ashtabula Area Intergroup",
+     "url": "http://www.aaigo.net"
+    },
+    {
+     "name": "Canton Area Intergroup Council",
+     "url": "http://cantonaa.com/"
+    },
+    {
+     "name": "Appalachian Ohio Intergroup Office",
+     "url": "http://www.aoio.org"
+    },
+    {
+     "name": "Cleveland District Office",
+     "url": "https://www.aacle.org"
+    },
+    {
+     "name": "Central Ohio Group Fellowship Intergroup",
+     "url": "http://www.aacentralohio.org"
+    },
+    {
+     "name": "Central Office Of Dayton, Inc.",
+     "url": "http://www.aadaytononline.org"
+    },
+    {
+     "name": "Lancaster Area Intergroup",
+     "url": "http://www.lancasterareaintergroup.org"
+    },
+    {
+     "name": "Lorain Intergroup of A.A., Inc.",
+     "url": "https://aalorain.org/"
+    },
+    {
+     "name": "Mansfield Area Intergroup",
+     "url": "http://www.mansfieldaa.org"
+    },
+    {
+     "name": "Dist 11 Answering Service",
+     "url": "http://www.aad11a56.org"
+    },
+    {
+     "name": "NW Ohio & SE Michigan Central Office",
+     "url": "http://www.toledoaa.com"
+    },
+    {
+     "name": "Youngstown Area Intergroup",
+     "url": "http://www.aayaig.org"
+    },
+    {
+     "name": "Cincinnati Intergroup Office",
+     "url": "http://www.aacincinnati.org"
+    },
+    {
+     "name": "North Central Ohio Alcoholics Anonymous Intergroup",
+     "url": "http://www.ncoaai.com"
+    },
+    {
+     "name": "Central Ohio Online Alcoholics Anonymous Intergroup",
+     "url": "https://www.coolaa.org"
+    },
+    {
+     "name": "District 12",
+     "url": "https://www.aadistrict12and13.org/"
+    }
+   ],
+   "na": [
+    {
+     "name": "Ohio Region of Narcotics Anonymous",
+     "url": "http://www.naohio.org"
+    },
+    {
+     "name": "Buckeye Region of Narcotics Anonymous",
+     "url": "https://brscna.com"
+    },
+    {
+     "name": "Tri-State Region of Narcotics Anonymous",
+     "url": "http://www.tristate-na.org/"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Ohio Al-Anon Family Groups (area)",
+     "url": "http://www.ohioal-anon.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Ohio",
+     "url": "https://namiohio.org/",
+     "phone": "1-800-686-2646"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "The Problem Gambling Network of Ohio",
+     "url": "http://www.pgnohio.org/"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Ohio",
+     "https://guide.vethomeguard.org/?state=OH"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Ohio",
+     "https://mobilitytalk.org/states/ohio.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Ohio",
+     "https://www.yogamomtalk.com/states/oh.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Ohio",
+     "https://ninas-map.com/states/ohio.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Ohio",
+     "https://afromaps.org/ohio.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Ohio",
+     "https://the-reefer.com/national/ohio.html"
+    ],
+    [
+     "shield",
+     "Arrested, jailed or in court",
+     "Abuse of Office: your rights in Ohio",
+     "https://abuseofoffice.org/rights.html"
+    ]
+   ]
+  },
+  "OK": {
+   "name": "Oklahoma",
+   "slug": "oklahoma",
+   "aa": [
+    {
+     "name": "Oklahoma State A.A. Office Area 57",
+     "url": "http://www.aaoklahoma.org"
+    },
+    {
+     "name": "Intergroup Service Office Inc.",
+     "url": "http://www.okcintergroup.org"
+    },
+    {
+     "name": "Northeast Central Service Office",
+     "url": "http://www.aaneok.org"
+    }
+   ],
+   "na": [
+    {
+     "name": "OK Region of Narcotics Anonymous",
+     "url": "https://okna.org"
+    },
+    {
+     "name": "Red River Region of Narcotics Anonymous",
+     "url": "https://redriverna.org/"
+    },
+    {
+     "name": "Mid-America Region of Narcotics Anonymous",
+     "url": "https://www.marscna.net"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Oklahoma Al-Anon Area (Area World Service Committee)",
+     "url": "https://www.oklahomaal-anon.org/"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Oklahoma",
+     "url": "https://namioklahoma.org/",
+     "phone": "800-583-1264"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "Oklahoma Association on Problem Gambling and Gaming",
+     "url": "https://www.oapgg.org"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Oklahoma",
+     "https://guide.vethomeguard.org/ok.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Oklahoma",
+     "https://mobilitytalk.org/states/oklahoma.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Oklahoma",
+     "https://www.yogamomtalk.com/states/ok.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Oklahoma",
+     "https://ninas-map.com/states/oklahoma.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Oklahoma",
+     "https://afromaps.org/states/oklahoma.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Oklahoma",
+     "https://the-reefer.com/national/oklahoma.html"
+    ]
+   ]
+  },
+  "OR": {
+   "name": "Oregon",
+   "slug": "oregon",
+   "aa": [
+    {
+     "name": "Alcoholics Anonymous District 29 Hotline",
+     "url": "http://oregonaadistrict29.org"
+    },
+    {
+     "name": "Oficina Intergrupal Hispana",
+     "url": "http://www.aaoregon.com"
+    },
+    {
+     "name": "AA Oregon District 21 Mid-Willamette Valley",
+     "url": "https://aaoregon-district21.org"
+    },
+    {
+     "name": "District 3 A.A. Hotline Answering Service",
+     "url": "http://www.district3aa.org"
+    },
+    {
+     "name": "Klamath Lake Intergroup",
+     "url": "http://www.klciaa.org"
+    },
+    {
+     "name": "Northeast Oregon District 29",
+     "url": "https://www.oregonaadistrict29.org/about.html"
+    },
+    {
+     "name": "Central Oregon Intergroup",
+     "url": "http://www.coigaa.org"
+    },
+    {
+     "name": "Willamette Valley Intergroup, Inc.",
+     "url": "http://www.aa-salem.com"
+    },
+    {
+     "name": "Emerald Valley Intergroup",
+     "url": "http://www.eviaa.org"
+    },
+    {
+     "name": "Portland Area Intergroup Inc",
+     "url": "http://www.pdxaa.com"
+    },
+    {
+     "name": "Josephine County Intergroup",
+     "url": "http://www.grantspassaa.com"
+    },
+    {
+     "name": "A.A. Jackson County Central Office",
+     "url": "http://www.jccoaa.org"
+    },
+    {
+     "name": "District 13",
+     "url": "http://roseburgaa.org/"
+    },
+    {
+     "name": "Westside Central Office",
+     "url": "http://westsidecentraloffice.com"
+    },
+    {
+     "name": "Southern Oregon Coast AA - District 30",
+     "url": "http://aa-district30-area58.org"
+    },
+    {
+     "name": "Central Oregon Coast District 8 - Florence to Coos Bay",
+     "url": "https://www.aaoregondistrict8.com/"
+    },
+    {
+     "name": "AA Oregon-District 14: Columbia Gorge",
+     "url": "http://gorgeaa.org/"
+    }
+   ],
+   "na": [
+    {
+     "name": "Pacific Cascade Region of Narcotics Anonymous",
+     "url": "https://www.pcrna.org/"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Oregon Al-Anon Family Groups (area)",
+     "url": "http://www.oregonal-anon.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Oregon",
+     "url": "https://namior.org/",
+     "phone": "503-230-8009"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "Oregon Problem Gambling Resource (OPGR)",
+     "url": "https://www.opgr.org/"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Oregon",
+     "https://guide.vethomeguard.org/or.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Oregon",
+     "https://mobilitytalk.org/states/oregon.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Oregon",
+     "https://www.yogamomtalk.com/states/or.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Oregon",
+     "https://ninas-map.com/states/oregon.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Oregon",
+     "https://afromaps.org/states/oregon.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Oregon",
+     "https://the-reefer.com/national/oregon.html"
+    ]
+   ]
+  },
+  "PA": {
+   "name": "Pennsylvania",
+   "slug": "pennsylvania",
+   "aa": [
+    {
+     "name": "A B E Intergroup",
+     "url": "http://www.aalv.org"
+    },
+    {
+     "name": "AA 24-Hour Hotline for Columbia/Montour Counties,PA",
+     "url": "http://www.district5959aa.org"
+    },
+    {
+     "name": "District 35/Area 59-So. Central P.A. Answering Service",
+     "url": "http://www.d35pa-aa.org"
+    },
+    {
+     "name": "Hanover Intergroup",
+     "url": "http://www.hanoverintergroup.org"
+    },
+    {
+     "name": "Harrisburg Area Intergroup",
+     "url": "http://www.aaharrisburg.org"
+    },
+    {
+     "name": "Lancaster A.A. Central Service Office,Inc.",
+     "url": "https://lancasteraa.org/"
+    },
+    {
+     "name": "AATASCMercerCty: Sharon,Hermitage,Farrel,Greenville,Mercer,W.Middlesex,Sharpesville",
+     "url": "http://www.wpadistrict52aa.org"
+    },
+    {
+     "name": "South Eastern PA Intergroup Association",
+     "url": "http://www.aasepia.org"
+    },
+    {
+     "name": "Pittsburgh Area Central Office",
+     "url": "http://www.pghaa.org"
+    },
+    {
+     "name": "Dist. 58 Hotline",
+     "url": "http://www.district58area59aa.org"
+    },
+    {
+     "name": "Pocono Intergroup (Answering Service)",
+     "url": "http://www.poconointergroupaa.org"
+    },
+    {
+     "name": "District 40 NEPA",
+     "url": "https://www.nepaaadistrict40.org"
+    },
+    {
+     "name": "Oficina Intergrupal Hispana De PA",
+     "url": "http://www.alcoholicosanonimospa.org"
+    },
+    {
+     "name": "Dist. 46 24 Hour Helpline",
+     "url": "http://www.aa46.org"
+    },
+    {
+     "name": "Williamsport Answering Service",
+     "url": "http://www.district48aa.org"
+    },
+    {
+     "name": "York Area Intergroup",
+     "url": "http://www.york-pa-aa.org"
+    },
+    {
+     "name": "Reading-Berks Intergroup",
+     "url": "http://www.readingberksintergroup.org"
+    },
+    {
+     "name": "District 43",
+     "url": "http://www.district43.com"
+    },
+    {
+     "name": "Northeast Pennsylvania Intergroup",
+     "url": "http://www.aaintergroupnepa.org"
+    }
+   ],
+   "na": [
+    {
+     "name": "Mid-Atlantic Region of Narcotics Anonymous",
+     "url": "https://www.marscna.org/"
+    },
+    {
+     "name": "Greater Philadelphia Region of Narcotics Anonymous",
+     "url": "https://naworks.org/"
+    },
+    {
+     "name": "Tri-State Region of Narcotics Anonymous",
+     "url": "http://www.tristate-na.org/"
+    },
+    {
+     "name": "Western New York Region of Narcotics Anonymous",
+     "url": "https://www.nawny.org"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Pennsylvania Area Al-Anon",
+     "url": "http://www.pa-al-anon.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Keystone Pennsylvania",
+     "url": "https://www.namikeystonepa.org/"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "Council on Compulsive Gambling of Pennsylvania, Inc.",
+     "url": "http://www.pacouncil.com/"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Pennsylvania",
+     "https://guide.vethomeguard.org/pa.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Pennsylvania",
+     "https://mobilitytalk.org/states/pennsylvania.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Pennsylvania",
+     "https://www.yogamomtalk.com/states/pa.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Pennsylvania",
+     "https://ninas-map.com/states/pennsylvania.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Pennsylvania",
+     "https://afromaps.org/states/pennsylvania.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Pennsylvania",
+     "https://the-reefer.com/national/pennsylvania.html"
+    ]
+   ]
+  },
+  "RI": {
+   "name": "Rhode Island",
+   "slug": "rhode-island",
+   "aa": [
+    {
+     "name": "R.I. Central Service Office",
+     "url": "http://www.rhodeisland-aa.org"
+    }
+   ],
+   "na": [
+    {
+     "name": "New England Region of Narcotics Anonymous",
+     "url": "http://nerna.org/"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Rhode Island Al-Anon Family Groups (area)",
+     "url": "http://www.riafg.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Rhode Island",
+     "url": "https://www.namirhodeisland.org"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "Rhode Island Council on Problem Gambling",
+     "url": "http://www.ricpg.com/"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Rhode Island",
+     "https://guide.vethomeguard.org/ri.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Rhode Island",
+     "https://mobilitytalk.org/states/rhode-island.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Rhode Island",
+     "https://www.yogamomtalk.com/states/ri.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Rhode Island",
+     "https://ninas-map.com/states/rhode-island.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Rhode Island",
+     "https://afromaps.org/states/rhode-island.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Rhode Island",
+     "https://the-reefer.com/national/rhode-island.html"
+    ]
+   ]
+  },
+  "SC": {
+   "name": "South Carolina",
+   "slug": "south-carolina",
+   "aa": [
+    {
+     "name": "Greater Columbia Intergroup",
+     "url": "http://www.area62.org/intergroups/index.php?id=3"
+    },
+    {
+     "name": "Upstate Intergroup",
+     "url": "http://www.upstateintergroup.org"
+    },
+    {
+     "name": "Grand Strand Intergroup",
+     "url": "http://www.aamyrtlebeach.org"
+    },
+    {
+     "name": "Tri-County Intergroup",
+     "url": "http://tcio.org"
+    },
+    {
+     "name": "Lowcountry AA Districts 60 & 61 of Area 62",
+     "url": "http://lowcountryaa.org"
+    }
+   ],
+   "na": [
+    {
+     "name": "Carolina Region of Narcotics Anonymous",
+     "url": "https://www.crna.org"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "South Carolina Al-Anon Family Groups (area)",
+     "url": "http://www.al-anon-sc.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI South Carolina",
+     "url": "https://namisc.org/",
+     "phone": "800-788-5131"
+    }
+   ],
+   "gambling": [],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: South Carolina",
+     "https://guide.vethomeguard.org/sc.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: South Carolina",
+     "https://mobilitytalk.org/states/south-carolina.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: South Carolina",
+     "https://www.yogamomtalk.com/states/sc.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: South Carolina",
+     "https://ninas-map.com/states/south-carolina.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: South Carolina",
+     "https://afromaps.org/states/south-carolina.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: South Carolina",
+     "https://the-reefer.com/national/south-carolina.html"
+    ]
+   ]
+  },
+  "SD": {
+   "name": "South Dakota",
+   "slug": "south-dakota",
+   "aa": [
+    {
+     "name": "Sioux Falls AA Intergroup",
+     "url": "http://siouxfallsaa.org"
+    }
+   ],
+   "na": [
+    {
+     "name": "South Dakota Region of Narcotics Anonymous",
+     "url": "http://sdrna.com"
+    }
+   ],
+   "alanon": [],
+   "nami": [],
+   "gambling": [],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: South Dakota",
+     "https://guide.vethomeguard.org/sd.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: South Dakota",
+     "https://mobilitytalk.org/states/south-dakota.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: South Dakota",
+     "https://www.yogamomtalk.com/states/sd.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: South Dakota",
+     "https://ninas-map.com/states/south-dakota.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: South Dakota",
+     "https://afromaps.org/states/south-dakota.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: South Dakota",
+     "https://the-reefer.com/national/south-dakota.html"
+    ]
+   ]
+  },
+  "TN": {
+   "name": "Tennessee",
+   "slug": "tennessee",
+   "aa": [
+    {
+     "name": "Tri-Cities TN Hotline (Bristol and Kingsport)",
+     "url": "http://www.aatricitiestn.org"
+    },
+    {
+     "name": "Chattanooga Area Central Office",
+     "url": "http://www.chattanooga-aa.com"
+    },
+    {
+     "name": "Jackson / West Tennessee Intergroup",
+     "url": "http://www.aawesttn.org"
+    },
+    {
+     "name": "Memphis Area Intergroup",
+     "url": "http://www.memphis-aa.org"
+    },
+    {
+     "name": "Middle Tennessee Central Office",
+     "url": "http://www.aanashville.org"
+    },
+    {
+     "name": "East Tennessee Intergroup",
+     "url": "http://www.etiaa.org"
+    }
+   ],
+   "na": [
+    {
+     "name": "Volunteer Region of Narcotics Anonymous (Tennessee)",
+     "url": "http://www.natennessee.org/"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Tennessee Al-Anon Family Groups (area)",
+     "url": "http://www.tn-al-anon.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Tennessee",
+     "url": "https://namitn.org/",
+     "phone": "800-467-3589"
+    }
+   ],
+   "gambling": [],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Tennessee",
+     "https://guide.vethomeguard.org/tn.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Tennessee",
+     "https://mobilitytalk.org/states/tennessee.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Tennessee",
+     "https://www.yogamomtalk.com/states/tn.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Tennessee",
+     "https://ninas-map.com/states/tennessee.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Tennessee",
+     "https://afromaps.org/states/tennessee.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Tennessee",
+     "https://the-reefer.com/national/tennessee.html"
+    ]
+   ]
+  },
+  "TX": {
+   "name": "Texas",
+   "slug": "texas",
+   "aa": [
+    {
+     "name": "Hill Country Intergroup",
+     "url": "http://www.austinaa.org"
+    },
+    {
+     "name": "Oficina Intergrupal Hispana A.A.",
+     "url": "http://www.aaaustinhispano.org"
+    },
+    {
+     "name": "Ninth District Intergroup",
+     "url": "http://aabeaumont.org/new/"
+    },
+    {
+     "name": "Brazos Valley Intergroup",
+     "url": "http://www.bvig.org"
+    },
+    {
+     "name": "Coastal Bend Intergroup Association",
+     "url": "http://www.cbiaa.org"
+    },
+    {
+     "name": "Oficina Intergrupal Hispana Of A.A",
+     "url": "http://www.aadallasgroup.com"
+    },
+    {
+     "name": "Dallas Intergroup Association",
+     "url": "http://www.aadallas.org"
+    },
+    {
+     "name": "Alcoholicos Anonimos Distrito 7",
+     "url": "http://www.aadistrito7.com"
+    },
+    {
+     "name": "Intergroup Central Office",
+     "url": "http://aaelpaso.org"
+    },
+    {
+     "name": "Distrito 12",
+     "url": "https://www.nwta66.org/districts/distrito12"
+    },
+    {
+     "name": "Oficina Intergrupal Hispana De Houston Texas",
+     "url": "https://www.aaoficinaintergrupalhouston.org/"
+    },
+    {
+     "name": "Intergrupo Hispano",
+     "url": "http://www.aahoustontexas.org"
+    },
+    {
+     "name": "Lubbock AA Hotline",
+     "url": "http://www.aalubbockarea.org"
+    },
+    {
+     "name": "District 10 AA",
+     "url": "http://www.aargvdist10.org"
+    },
+    {
+     "name": "Lower Rio Grande Valley Alcoholics Anonymous District 27",
+     "url": "http://www.aadistrict27.org"
+    },
+    {
+     "name": "Southwest Texas District 7 AA Hotline",
+     "url": "http://www.swtadistrict7aa.org"
+    },
+    {
+     "name": "Central Texas Intergroup",
+     "url": "http://www.centexintergroup.com"
+    },
+    {
+     "name": "Central Service Office in Tyle",
+     "url": "http://www.tyleraa.org"
+    },
+    {
+     "name": "Central Office Of Ft. Worth/ Inside delivery please",
+     "url": "http://www.fortworthaa.org"
+    },
+    {
+     "name": "Intergroup Association Inc.",
+     "url": "https://aahouston.org/"
+    },
+    {
+     "name": "Central Service Office",
+     "url": "http://www.aasanantonio.org"
+    }
+   ],
+   "na": [
+    {
+     "name": "Lone Star Region of Narcotics Anonymous",
+     "url": "https://lsrna.org/"
+    },
+    {
+     "name": "Tejas Bluebonnet Region of Narcotics Anonymous",
+     "url": "https://tbrna.org"
+    },
+    {
+     "name": "Red River Region of Narcotics Anonymous",
+     "url": "https://redriverna.org/"
+    },
+    {
+     "name": "Rio Grande Region of Narcotics Anonymous",
+     "url": "https://riograndena.org"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Texas Al-Anon and Alateen",
+     "url": "http://www.texas-al-anon.org"
+    },
+    {
+     "name": "New Mexico / El Paso Al-Anon (Area 38) - covers El Paso",
+     "url": "http://www.nmal-anon.com"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Texas",
+     "url": "https://namitexas.org/",
+     "phone": "512-693-2000"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "Texas Coalition on Problem Gambling",
+     "url": "http://www.txcpg.org"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Texas",
+     "https://guide.vethomeguard.org/tx.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Texas",
+     "https://mobilitytalk.org/states/texas.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Texas",
+     "https://www.yogamomtalk.com/states/tx.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Texas",
+     "https://ninas-map.com/states/texas.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Texas",
+     "https://afromaps.org/states/texas.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Texas",
+     "https://the-reefer.com/national/texas.html"
+    ]
+   ]
+  },
+  "UT": {
+   "name": "Utah",
+   "slug": "utah",
+   "aa": [
+    {
+     "name": "Cache Valley Intergroup Of A.A.",
+     "url": "https://cachevalleyaa.org/"
+    },
+    {
+     "name": "Central Office Of Northern Utah",
+     "url": "http://www.utahaa.org"
+    },
+    {
+     "name": "Utah Valley Central Office",
+     "url": "http://www.utahvalleyaa.org"
+    },
+    {
+     "name": "Dixie Central Office",
+     "url": "https://dixieaaoffice.com"
+    },
+    {
+     "name": "Central Office Of Salt Lake City Inc.",
+     "url": "http://www.saltlakeaa.org"
+    }
+   ],
+   "na": [
+    {
+     "name": "Utah Region of Narcotics Anonymous",
+     "url": "http://www.nautah.org/"
+    },
+    {
+     "name": "Region 51 of Narcotics Anonymous",
+     "url": "https://region51na.org"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Utah Al-Anon Family Groups (area)",
+     "url": "http://www.utah-alanon.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Utah",
+     "url": "https://www.namiut.org",
+     "phone": "801-323-9900"
+    }
+   ],
+   "gambling": [],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Utah",
+     "https://guide.vethomeguard.org/ut.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Utah",
+     "https://mobilitytalk.org/states/utah.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Utah",
+     "https://www.yogamomtalk.com/states/ut.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Utah",
+     "https://ninas-map.com/states/utah.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Utah",
+     "https://afromaps.org/states/utah.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Utah",
+     "https://the-reefer.com/national/utah.html"
+    ]
+   ]
+  },
+  "VT": {
+   "name": "Vermont",
+   "slug": "vermont",
+   "aa": [
+    {
+     "name": "AA Vermont Districts 2 & 11",
+     "url": "http://burlingtonaa.org/"
+    }
+   ],
+   "na": [
+    {
+     "name": "Northern New England Region of Narcotics Anonymous",
+     "url": "http://nnerna.org/"
+    },
+    {
+     "name": "ABCD Region of Narcotics Anonymous",
+     "url": "https://abcdrna.org"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Vermont Al-Anon/Alateen Family Groups (area)",
+     "url": "http://www.vermontalanonalateen.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Vermont",
+     "url": "https://namivt.org/",
+     "phone": "802-876-7949"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "Vermont Council on Gaming and Health",
+     "url": "https://thevtcouncil.org/"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Vermont",
+     "https://guide.vethomeguard.org/vt.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Vermont",
+     "https://mobilitytalk.org/states/vermont.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Vermont",
+     "https://www.yogamomtalk.com/states/vt.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Vermont",
+     "https://ninas-map.com/states/vermont.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Vermont",
+     "https://afromaps.org/states/vermont.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Vermont",
+     "https://the-reefer.com/national/vermont.html"
+    ]
+   ]
+  },
+  "VA": {
+   "name": "Virginia",
+   "slug": "virginia",
+   "aa": [
+    {
+     "name": "Northern Virginia Intergroup",
+     "url": "http://www.nvintergroup.org"
+    },
+    {
+     "name": "AA Hampton Virginia",
+     "url": "https://www.aahamptonva.org"
+    },
+    {
+     "name": "District 16 Intergroup",
+     "url": "http://www.vasouthcentralaa.org"
+    },
+    {
+     "name": "North Piedmont Central Office",
+     "url": "http://www.aacentralva.org"
+    },
+    {
+     "name": "New River District 13 24-Hr. Phone Line",
+     "url": "http://www.aasouthwestva.org"
+    },
+    {
+     "name": "Richmond Intergroup Inc.",
+     "url": "http://www.aarichmond.org"
+    },
+    {
+     "name": "Roanoke Intergroup",
+     "url": "http://www.aaroanoke.org"
+    },
+    {
+     "name": "Tidewater Intergroup Council",
+     "url": "http://www.tidewaterintergroup.org"
+    },
+    {
+     "name": "Williamsburg Area Intergroup",
+     "url": "http://www.aawilliamsburg.org"
+    },
+    {
+     "name": "Blue Ridge Area Intergroup",
+     "url": "https://blueridgeareaintergroup.org/"
+    },
+    {
+     "name": "Alcoholics Anonymous Virginia District 15",
+     "url": "http://vadist15aa.org"
+    },
+    {
+     "name": "Augusta County - District 47, Area 71",
+     "url": "http://aavadistrict47.com"
+    },
+    {
+     "name": "AA Heart of Virginia",
+     "url": "https://aaheartofva.org/"
+    }
+   ],
+   "na": [
+    {
+     "name": "Central Atlantic Region of Narcotics Anonymous",
+     "url": "https://www.car-na.org/"
+    },
+    {
+     "name": "Chesapeake & Potomac Region of Narcotics Anonymous",
+     "url": "https://cprna.org"
+    },
+    {
+     "name": "Free State Region of Narcotics Anonymous",
+     "url": "https://freestatena.org"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Virginia Al-Anon Family Groups (area)",
+     "url": "http://vaalanon.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Virginia",
+     "url": "https://namivirginia.org"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "Virginia Council on Problem Gambling",
+     "url": "http://www.vcpg.net"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Virginia",
+     "https://guide.vethomeguard.org/va.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Virginia",
+     "https://mobilitytalk.org/states/virginia.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Virginia",
+     "https://www.yogamomtalk.com/states/va.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Virginia",
+     "https://ninas-map.com/states/virginia.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Virginia",
+     "https://afromaps.org/states/virginia.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Virginia",
+     "https://the-reefer.com/national/virginia.html"
+    ]
+   ]
+  },
+  "WA": {
+   "name": "Washington",
+   "slug": "washington",
+   "aa": [
+    {
+     "name": "Eastside Intergroup",
+     "url": "http://www.eastsideaa.org"
+    },
+    {
+     "name": "NW Wa-Whatcom County Dist. 11 Answering Service",
+     "url": "http://www.whatcomaa.org"
+    },
+    {
+     "name": "Oficina Intergrupal Hispana De",
+     "url": "http://www.aaintergrupalarea72.org"
+    },
+    {
+     "name": "Central Office Of AA-Snohomish County",
+     "url": "http://www.snocoaa.org"
+    },
+    {
+     "name": "Greater Tri-City Central Office",
+     "url": "http://www.3citiesaa.org"
+    },
+    {
+     "name": "District 22 AA Answering Service",
+     "url": "http://district22aa.org"
+    },
+    {
+     "name": "Spokane Central Office",
+     "url": "http://www.aaspokane.org"
+    },
+    {
+     "name": "South Sound Service Center",
+     "url": "http://www.aadistrict8.org"
+    },
+    {
+     "name": "Vancouver Area Intergroup",
+     "url": "http://www.vancouveraa.org"
+    },
+    {
+     "name": "Greater Seattle Intergroup",
+     "url": "http://www.seattleaa.org"
+    }
+   ],
+   "na": [
+    {
+     "name": "Washington Northern Idaho Region of Narcotics Anonymous",
+     "url": "https://wnirna.org"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Washington Al-Anon Family Groups (area)",
+     "url": "http://www.wa-al-anon.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Washington",
+     "url": "https://www.namiwa.org/"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "Evergreen Council on Problem Gambling",
+     "url": "https://www.evergreencpg.org/"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Washington",
+     "https://guide.vethomeguard.org/wa.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Washington",
+     "https://mobilitytalk.org/states/washington.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Washington",
+     "https://www.yogamomtalk.com/states/wa.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Washington",
+     "https://ninas-map.com/states/washington.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Washington",
+     "https://afromaps.org/states/washington.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Washington",
+     "https://the-reefer.com/national/washington.html"
+    ]
+   ]
+  },
+  "WV": {
+   "name": "West Virginia",
+   "slug": "west-virginia",
+   "aa": [],
+   "na": [
+    {
+     "name": "Mountaineer Region of Narcotics Anonymous",
+     "url": "http://mrscna.org/"
+    },
+    {
+     "name": "Tri-State Region of Narcotics Anonymous",
+     "url": "http://www.tristate-na.org/"
+    },
+    {
+     "name": "Central Atlantic Region of Narcotics Anonymous",
+     "url": "https://www.car-na.org/"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "West Virginia Al-Anon/Alateen Family Groups (area)",
+     "url": "http://wv-alanon-alateen.com"
+    }
+   ],
+   "nami": [],
+   "gambling": [],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: West Virginia",
+     "https://guide.vethomeguard.org/wv.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: West Virginia",
+     "https://mobilitytalk.org/states/west-virginia.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: West Virginia",
+     "https://www.yogamomtalk.com/states/wv.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: West Virginia",
+     "https://ninas-map.com/states/west-virginia.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: West Virginia",
+     "https://afromaps.org/states/west-virginia.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: West Virginia",
+     "https://the-reefer.com/national/west-virginia.html"
+    ]
+   ]
+  },
+  "WI": {
+   "name": "Wisconsin",
+   "slug": "wisconsin",
+   "aa": [
+    {
+     "name": "District 6 Area 74",
+     "url": "https://district06area74.org/meetings/"
+    },
+    {
+     "name": "Chippewa Valley Intergroup",
+     "url": "http://www.chippewavalleyintergroup.org"
+    },
+    {
+     "name": "Winnebago Land Central Office",
+     "url": "https://www.fonddulacaa.org/"
+    },
+    {
+     "name": "District 12 Area 74 Northwest Wisconsin",
+     "url": "https://haywardwiareaaa.org"
+    },
+    {
+     "name": "La Crosse Area Intergroup",
+     "url": "http://www.aalacrosse.org"
+    },
+    {
+     "name": "Racine Area Central Office",
+     "url": "https://racinecentraloffice.org/"
+    },
+    {
+     "name": "Area 74 District 10 Hotline",
+     "url": "http://www.northwoodsaa.org"
+    },
+    {
+     "name": "District 04 Area 74",
+     "url": "https://aawidistrict04.org"
+    },
+    {
+     "name": "AA Answering Service",
+     "url": "http://www.doorcountyaa.org"
+    },
+    {
+     "name": "Greater Wausau Area",
+     "url": "https://www.aawausauwi.org"
+    },
+    {
+     "name": "Area 74 District 03 South Wood County Area",
+     "url": "https://wiaadistrict3.org/meetings"
+    },
+    {
+     "name": "Madison Area Intergroup Central Office, Inc.",
+     "url": "https://aamadisonwi.org"
+    },
+    {
+     "name": "Milwaukee Central Office",
+     "url": "http://www.aamilwaukee.com"
+    },
+    {
+     "name": "Fox Valley Central Office",
+     "url": "http://www.foxvalleyaa.org"
+    },
+    {
+     "name": "DISTRICT 05 OF AREA 74",
+     "url": "http://www.district05.org"
+    },
+    {
+     "name": "District 01 Area 74",
+     "url": "https://doorkewauneeaa.org/"
+    }
+   ],
+   "na": [
+    {
+     "name": "Wisconsin Region of Narcotics Anonymous",
+     "url": "https://wisconsinna.org"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Wisconsin Al-Anon Family Groups (Area 61)",
+     "url": "http://www.area61afg.org"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Wisconsin, Inc.",
+     "url": "https://namiwisconsin.org/",
+     "phone": "608-268-6000"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "Wisconsin Council on Problem Gambling",
+     "url": "http://www.wi-problemgamblers.org/"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Wisconsin",
+     "https://guide.vethomeguard.org/wi.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Wisconsin",
+     "https://mobilitytalk.org/states/wisconsin.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Wisconsin",
+     "https://www.yogamomtalk.com/states/wi.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Wisconsin",
+     "https://ninas-map.com/states/wisconsin.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Wisconsin",
+     "https://afromaps.org/states/wisconsin.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Wisconsin",
+     "https://the-reefer.com/national/wisconsin.html"
+    ]
+   ]
+  },
+  "WY": {
+   "name": "Wyoming",
+   "slug": "wyoming",
+   "aa": [],
+   "na": [
+    {
+     "name": "Upper Rocky Mountain Region of Narcotics Anonymous",
+     "url": "http://www.urmrna.org/"
+    }
+   ],
+   "alanon": [
+    {
+     "name": "Wyoming Al-Anon Family Groups (area)",
+     "url": "https://wyoming-al-anon.org/"
+    }
+   ],
+   "nami": [
+    {
+     "name": "NAMI Wyoming",
+     "url": "https://namiwyoming.com/"
+    }
+   ],
+   "gambling": [
+    {
+     "name": "Wyoming Council on Problem Gambling",
+     "url": "http://www.wyomingcpg.org/"
+    }
+   ],
+   "guides": [
+    [
+     "veterans",
+     "Veterans and families",
+     "Veteran Resource Guide: Wyoming",
+     "https://guide.vethomeguard.org/wy.html"
+    ],
+    [
+     "service_dog",
+     "Living with a disability",
+     "Mobility Talk: Wyoming",
+     "https://mobilitytalk.org/states/wyoming.html"
+    ],
+    [
+     "children",
+     "Moms and parents",
+     "Yoga Mom Talk: Wyoming",
+     "https://www.yogamomtalk.com/states/wy.html"
+    ],
+    [
+     "map_pin",
+     "Native American or Indigenous",
+     "Nina's Map: Wyoming",
+     "https://ninas-map.com/states/wyoming.html"
+    ],
+    [
+     "independent_living",
+     "Black communities",
+     "Afromaps: Wyoming",
+     "https://afromaps.org/states/wyoming.html"
+    ],
+    [
+     "medical",
+     "Medical cannabis patients",
+     "The Reefer: Wyoming",
+     "https://the-reefer.com/national/wyoming.html"
+    ]
+   ]
+  }
+ }
+}

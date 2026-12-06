@@ -84,45 +84,6 @@ def build(page, ic, ext, checklist, checked, tiles, URLS):
                      "Interest, compound interest, credit scores, debt traps and how the banking system works, in plain words, with free places to get help.",
                      "EARTH RULES · MONEY", "How money works.", "Interest, credit, debt and the system, in plain words. And where to get free help.", money))
 
-    # ================= Help groups =================
-    hg = f"""
-<section aria-labelledby="g0"><h2 id="g0">Call now, free and private</h2>{call_tiles([
- ("tel:18006624357", "phone", "1-800-662-4357", "Drugs or alcohol help, 24/7", "tile-blue"),
- ("tel:988", "crisis", "988", "Crisis or thoughts of suicide", "tile-calm"),
- ("tel:18005899966", "dollar", "1-800-589-9966", "Gambling help in Ohio", ""),
- ("tel:18007848669", "no", "1-800-784-8669", "Quit smoking or vaping", ""),
-])}</section>
-<section aria-labelledby="g1" class="panel"><h2 id="g1">Addictions you can't afford</h2>
-<p>An addiction is anything you keep doing after it starts costing you money, health, work or people. Alcohol, drugs, gambling, spending and nicotine are the common ones. It isn't a moral failing, and you don't have to hit bottom to get help.</p></section>
-<section aria-labelledby="g2"><h2 id="g2">{ic("peer_support")} Groups that meet everywhere, free</h2>{checklist([
- ("peer_support", "<strong>Alcohol:</strong> " + ext("https://www.aa.org/", "Alcoholics Anonymous") + " meets in most towns worldwide and online."),
- ("peer_support", "<strong>Drugs:</strong> " + ext("https://na.org/", "Narcotics Anonymous") + ", any drug, including alcohol."),
- ("peer_support", "<strong>A science-based option:</strong> " + ext("https://smartrecovery.org/", "SMART Recovery") + ", for any addiction, with no higher power required."),
- ("dollar", "<strong>Gambling:</strong> " + ext("https://gamblersanonymous.org/", "Gamblers Anonymous") + "."),
- ("funding", "<strong>Spending and debt:</strong> " + ext("https://debtorsanonymous.org/", "Debtors Anonymous") + "."),
- ("heart", "<strong>Family and friends of someone drinking:</strong> " + ext("https://al-anon.org/", "Al-Anon") + " and Alateen."),
-])}
-<p>Meetings are free. You can sit in the back and just listen. Try a few different groups; each one feels different.</p></section>
-{layers(checklist([
- ("search", "Treatment is real medicine. For opioids and alcohol, there are medicines that cut the risk of relapse and death. Ask a doctor."),
- ("clock", "Stopping heavy drinking or some drugs suddenly can be dangerous. Get medical help to stop safely."),
-]), checklist([
- ("search", ext("https://findtreatment.gov/", "FindTreatment.gov") + ": every licensed treatment place, searchable by insurance and cost."),
- ("phone", "SAMHSA's helpline: " + tel("1-800-662-4357") + ", free, confidential, 24/7, in English and Spanish."),
- ("no", "Quitline for tobacco and vaping: " + tel("1-800-784-8669", "1-800-QUIT-NOW") + "."),
-]), checklist([
- ("dollar", "Ohio's Problem Gambling Helpline: " + tel("1-800-589-9966") + ", 24/7."),
- ("medical", "Ohio Medicaid covers addiction treatment. See <a href=\"coverage.html\">health coverage</a>."),
- ("peer_support", "Dial <a href=\"tel:211\">211</a> for meetings and treatment near you."),
-]))}
-{checked([ext("https://www.samhsa.gov/find-help/helplines/national-helpline", "SAMHSA National Helpline"), ext("https://findtreatment.gov/", "FindTreatment.gov"),
-          ext("https://pausebeforeyouplay.org/get-help/", "Ohio Problem Gambling Helpline"), ext("https://www.aa.org/", "AA"), ext("https://na.org/", "NA"),
-          ext("https://smartrecovery.org/", "SMART Recovery"), ext("https://al-anon.org/", "Al-Anon"), ext("https://gamblersanonymous.org/", "GA"), ext("https://debtorsanonymous.org/", "DA")])}
-"""
-    URLS.append(page("help-groups.html", "Help groups for addiction: alcohol, drugs, gambling, spending | Earth Rules",
-                     "Free help for addictions you can't afford: AA, NA, SMART Recovery, Gamblers Anonymous, Al-Anon, the SAMHSA helpline and Ohio's gambling helpline.",
-                     "EARTH RULES · HELP GROUPS", "Help groups.", "Free, private help for drinking, drugs, gambling, spending and smoking.", hg))
-
     # ================= Health coverage =================
     cov = f"""
 <section aria-labelledby="c0"><h2 id="c0">Which one is yours?</h2>{call_tiles([
