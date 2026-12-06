@@ -1,0 +1,22 @@
+name: Check state business-filing links
+
+# The start-a-business guide (business/) links every state's business-filing office from
+# _build/business_states.json. This reports which addresses answer, monthly and whenever the list changes.
+# Read-only: it fails the run (so it shows red) when a state has no working address, and changes nothing.
+
+on:
+  push:
+    paths: ['_build/business_states.json', 'scripts/check_business_links.py']
+  schedule:
+    - cron: '17 13 3 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/check_business_links.py _build/business_states.json
