@@ -44,6 +44,8 @@ import phone
 PAGE_ICONS.update(phone.page_icons())
 import whyfirst
 PAGE_ICONS.update(whyfirst.page_icons())
+import karen
+PAGE_ICONS.update(karen.page_icons())
 import men
 PAGE_ICONS.update(men.page_icons())
 PAGE_ICONS.update({_fc.page_path(s): "map_pin" for s in _fc.CARDS if s != "united-states"})
@@ -460,6 +462,7 @@ tardy.build(page, ic, checklist, tiles, URLS, [t for _, t in dex.all_topics(PAGE
 literacy.build(page, ic, ext, checklist, tiles, URLS)
 phone.build(page, ic, ext, checklist, tiles, URLS)
 whyfirst.build(page, ic, ext, checklist, tiles, URLS)
+karen.build(page, ic, ext, checklist, tiles, URLS)
 men.build(page, ic, ext, checklist, tiles, URLS)
 import places
 places.build(page, ic, ext, checklist, checked, tiles, URLS)
