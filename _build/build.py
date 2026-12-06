@@ -47,7 +47,9 @@ PAGE_ICONS.update(whyfirst.page_icons())
 import karen
 PAGE_ICONS.update(karen.page_icons())
 import men
+import groups
 PAGE_ICONS.update(men.page_icons())
+PAGE_ICONS.update(groups.page_icons())
 PAGE_ICONS.update({_fc.page_path(s): "map_pin" for s in _fc.CARDS if s != "united-states"})
 
 def ic(name):
@@ -158,7 +160,7 @@ URLS = []
 TILE_GROUPS = [
     ("Start here", [("help.html", "phone", "Get help", "Call or text someone", ""),
                   ("basics.html", "food", "Food and bills", "Food, heat, phone", ""),
-                  ("help-groups.html", "peer_support", "Help groups", "Drinking, drugs, betting", ""),
+                  ("help-groups.html", "peer_support", "Help groups", "AA, NA, grief, more", ""),
                   ("rides.html", "transportation", "Rides", "Bus, Medicaid, seniors", ""),
                   ("rights/police.html", "shield", "Police", "Stopped or arrested", "")]),
 ]
@@ -370,6 +372,7 @@ hp = f"""
 <li><a class="tile" href="https://www.lsc.gov/about-lsc/what-legal-aid/get-legal-help" target="_blank" rel="noopener"><span class="pic">{ic("rights_legal")}</span><span class="tl">Free lawyer</span><span class="th">Legal aid near you</span><span class="sr"> (opens in a new tab)</span></a></li>
 <li><a class="tile" href="https://www.consumerfinance.gov/" target="_blank" rel="noopener"><span class="pic">{ic("dollar")}</span><span class="tl">Money trouble</span><span class="th">Debt, bills, scams</span><span class="sr"> (opens in a new tab)</span></a></li>
 <li><a class="tile" href="https://www.usa.gov/benefits" target="_blank" rel="noopener"><span class="pic">{ic("benefits")}</span><span class="tl">Benefits</span><span class="th">Government help</span><span class="sr"> (opens in a new tab)</span></a></li>
+<li><a class="tile" href="help-groups.html"><span class="pic">{ic("peer_support")}</span><span class="tl">Help groups</span><span class="th">AA, NA, grief, every state</span></a></li>
 </ul></section>
 {made_for_you("mfy-h")}
 <section aria-labelledby="h3x"><h2 id="h3x">What each one does</h2>{checklist([
@@ -404,7 +407,7 @@ URLS.append(page("stages.html", "Life stages: what to do and when | Earth Rules"
 URLS.append(page("states/index.html", "Rules by state | Earth Rules",
                  "The rules that change by state: licenses, registration, state taxes and voting. Ohio first, more states coming.",
                  "EARTH RULES · STATES", "Rules by state.", "Licenses, registration, state taxes and voting change from state to state.",
-                 '<section aria-labelledby="sx"><h2 id="sx">Choose a state</h2><div class="grid"><a class="card" href="ohio.html"><div class="iconrow">' + ic("map_pin") + '<h3>Ohio</h3></div><p>License, registration, state tax, voting and where to get help.</p></a></div><p>More states are being added one at a time, each checked against the state\'s own pages.</p></section>'))
+                 '<section aria-labelledby="sx"><h2 id="sx">Choose a state</h2><div class="grid"><a class="card" href="ohio.html"><div class="iconrow">' + ic("map_pin") + '<h3>Ohio</h3></div><p>License, registration, state tax, voting and where to get help.</p></a><a class="card" href="../help-groups.html#sg-states"><div class="iconrow">' + ic("peer_support") + '<h3>Help groups, every state</h3></div><p>AA offices, NA, Al-Anon, NAMI and gambling help in all 50 states and DC.</p></a></div><p>More states are being added one at a time, each checked against the state\'s own pages.</p></section>'))
 
 oh = f"""
 <section aria-labelledby="o1"><h2 id="o1">Driving and your car</h2>{checklist([
@@ -419,6 +422,7 @@ oh = f"""
  ("benefits", ext("https://benefits.ohio.gov/", "Ohio Benefits") + ": food, health coverage and cash assistance applications."),
  ("rights_legal", ext("https://www.ohiolegalhelp.org/", "Ohio Legal Help") + ": free legal information and help finding a lawyer."),
  ("phone", "Dial <a href=\"tel:211\">211</a> for local help anywhere in Ohio."),
+ ("peer_support", "AA, NA, Al-Anon, NAMI and gambling help near you: <a href=\"../help-groups/ohio.html\">help groups in Ohio</a>."),
  ("shield", "Arrested, jailed or dealing with a court in Ohio? <a href=\"https://abuseofoffice.org/rights.html\">Your rights when arrested or jailed in Ohio</a>, from Abuse of Office."),
  ("peer_support", "Bingo games and senior centers near you: <a href=\"https://www.findbingo.org/ohio/\">Find Bingo in Ohio</a>."),
  ("veterans", "Veterans and their families: <a href=\"https://guide.vethomeguard.org/?state=OH\">Veteran Resource Guide: Ohio</a>."),
@@ -455,6 +459,7 @@ import rights
 rights.build(page, ic, ext, checklist, checked, URLS)
 import life
 life.build(page, ic, ext, checklist, checked, tiles, URLS)
+groups.build(page, ic, ext, checklist, tiles, URLS)
 import mind
 mind.build(page, ic, ext, checklist, checked, tiles, URLS)
 dex.build(page, ic, ext, checklist, checked, tiles, URLS, PAGE_ICONS)
