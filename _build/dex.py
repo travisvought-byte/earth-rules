@@ -13,7 +13,7 @@ ALMANAC = importlib.import_module("dex_g").ALMANAC
 REGIONS = [
     ("survival", "Help now", "siren", "#a33a1a", "When things go wrong: who to call and what to do.", [
         ("help.html", "Get help", "Every hotline"), "homelessness", "leaving-abuse", "go-bag",
-        ("help-groups.html", "Help groups", "AA, NA, grief, every state"), "immigration-basics"]),
+        ("help-groups.html", "Help groups", "AA, NA, grief, every state"), ("free-counseling.html", "Counseling, no money", "Free and cheap options"), "immigration-basics"]),
     ("body", "Body", "medical", "#a8323e", "Keep yourself and the people around you alive and well.", [
         "first-aid", ("body-basics.html", "Sleep and food", "The basics that run everything"),
         ("checkups.html", "Checkups", "What to get and when"), "nutrition-labels", "mental-health-first-aid",

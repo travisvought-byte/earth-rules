@@ -4,7 +4,7 @@ Asked for by the owner (Travis Vought, December 5, 2026): "training for men, but
 teaching men how to be a part of those and how to be a proper ally for different groups", built inside Earth Rules.
 Plain and practical, not preachy. No crisis banner. Directories and registered organizations only, each read on CHECKED
 from its own site; no partners are listed. Every number rests on a source below.
-Imported by build.py. The hub sits in the People region; the three pages are its lessons."""
+Imported by build.py. The hub sits in the People region; the four pages are its lessons."""
 
 DIR = "men"
 HUB = f"{DIR}/index.html"
@@ -15,6 +15,7 @@ PAGES = [
     ("training", "chart", "Training", "Body, friends, skills and the hard stuff"),
     ("mutual-aid", "heart", "Mutual aid", "Neighbors helping neighbors, and how to join in"),
     ("allies", "shield", "Being a good ally", "Back up the people around you"),
+    ("struggling", "comfort", "When you're not okay", "Free counseling, recovery, someone to talk to"),
 ]
 
 S = {
@@ -27,6 +28,13 @@ S = {
     "sheds": ("https://usmenssheds.org/", "US Men's Shed Association"),
     "dads": ("https://www.fatherhood.gov/", "Fatherhood.gov"),
     "psi": ("https://www.postpartum.net/get-help/help-for-dads/", "Postpartum Support International: help for dads"),
+    "hug": ("https://headsupguys.org/", "HeadsUpGuys: men's mental health (registered charity)"),
+    "mt": ("https://mantherapy.org/", "Man Therapy"),
+    "vetc": ("https://www.va.gov/files/2025-06/vawelcomekit-qsg-vet-center-services.pdf", "VA: getting started with Vet Center services (2025)"),
+    "samhsa": ("https://www.samhsa.gov/find-help/helplines/national-helpline", "SAMHSA National Helpline"),
+    "eap": ("https://www.opm.gov/frequently-asked-questions/work-life-faq/employee-assistance-program-eap/what-is-an-employee-assistance-program-eap/",
+            "U.S. Office of Personnel Management: what is an Employee Assistance Program"),
+    "warm": ("https://www.warmline.org/about", "Warmline.org: what is a warmline"),
     "va-rep": ("https://www.va.gov/get-help-from-accredited-representative/",
                "VA: get help from an accredited representative or VSO"),
     "fmla": ("https://www.dol.gov/agencies/whd/fact-sheets/28q-taking-leave-for-birth-placement-child",
@@ -108,6 +116,33 @@ HEAVY = [
     ("phone", "Call or text <strong>988</strong> any time, day or night, if you're in a dark place or worried about someone. Veterans can press 1."),
     ("peer_support", 'Drinking, drugs or betting getting ahead of you: <a href="{P}help-groups.html">help groups</a> are free, and full of guys who get it.'),
     ("chat_q", "Tell one person the real answer to &ldquo;How are you?&rdquo; It's a skill, and it gets easier with practice."),
+    ("comfort", 'Counseling without money is possible: free through work, free at Vet Centers, cheap at health centers. <a href="{P}men/struggling.html">When you\'re not okay</a> has the list.'),
+]
+
+STRUG_RECOVERY = [
+    ("peer_support", "<strong>AA</strong> for drinking and <strong>NA</strong> for drugs meet in almost every town and online at every hour. Free. You can sit in the back and just listen."),
+    ("sliders", "<strong>SMART Recovery</strong> is the option for guys who don't want the 12 steps. Also free, also online."),
+    ("dollar", "Betting or debt getting away from you: Gamblers Anonymous and state gambling helplines are free too."),
+    ("search", 'Every one of them, by state: <a href="{P}help-groups.html">help groups near you</a>.'),
+]
+STRUG_COUNSEL = [
+    ("work_school", "<strong>Got a job?</strong> Check for an Employee Assistance Program. It's free, confidential short-term counseling, and you call it yourself. Ask HR or look in your benefits for &ldquo;EAP.&rdquo;"),
+    ("veterans", "<strong>Served?</strong> Vet Centers counsel veterans, service members and families for free. No VA enrollment or disability rating needed. Walk in and you're seen that day. <strong>877-927-8387</strong>."),
+    ("medical", "<strong>Low income?</strong> Community health centers see everyone, even if you can't pay, and charge by income."),
+    ("dollar", "<strong>No insurance?</strong> Open Path Collective therapists charge $40 to $70 a session."),
+    ("search", 'Every option, with costs: <a href="{P}free-counseling.html">counseling with no money</a>.'),
+]
+STRUG_TALK = [
+    ("phone", "<strong>SAMHSA Helpline, 1-800-662-4357.</strong> Free, any time. It finds treatment and groups near you, including sliding-scale and Medicaid places."),
+    ("peer_support", "<strong>Warmlines</strong> are free, run by people who've been there, and made for when you need to talk but it isn't a crisis."),
+    ("crisis", "<strong>988</strong>, call or text, any time, if it's darker than that. Veterans press 1."),
+]
+STRUG_HABITS = [
+    ("chart", "Move. A walk counts. It's the cheapest thing on this page."),
+    ("no", "Go easy on the drinking when you're low. It feels like it helps tonight and makes tomorrow worse."),
+    ("clock", "Guard your sleep. Everything gets heavier on four hours."),
+    ("medical", 'Get a <a href="{P}checkups.html">checkup</a>. Some low moods have a body cause a doctor can find.'),
+    ("chat_q", "Text one guy and tell him the truth. Most of the time he's been there too."),
 ]
 DADS = [
     ("search", 'Fatherhood.gov is a federal site with a {fatherhood} finder, plus tips and activities for dads.'),
@@ -260,9 +295,9 @@ def build(page, ic, ext, checklist, tiles, URLS):
 
     # ---------- hub ----------
     hub = f"""<section class="tensec rg-people" aria-labelledby="q-h"><h2 id="q-h">In 10 seconds</h2>
-<p><strong>What it is:</strong> A section for regular guys. Three parts: keep yourself in working order, plug into the people around you, and back up the people who need it.</p>
+<p><strong>What it is:</strong> A section for regular guys. Four parts: keep yourself in working order, plug into the people around you, back up the people who need it, and what to do when you're not okay.</p>
 <p><strong>What to do:</strong> Pick one part. Do one thing from it this week.</p></section>
-<section aria-labelledby="mp-h"><h2 id="mp-h">The three parts</h2><p class="lead2">Tap a picture. Any order.</p>{part_tiles}</section>
+<section aria-labelledby="mp-h"><h2 id="mp-h">The four parts</h2><p class="lead2">Tap a picture. Any order.</p>{part_tiles}</section>
 <section aria-labelledby="mw-h" class="panel"><h2 id="mw-h">Why a section for men</h2>
 <p>Most free help is built for a group: veterans, moms, people with disabilities. Plenty of men are in those groups too, and there are guides for them below. But the regular guy in the middle mostly gets jokes or lectures. This is neither. It's the practical stuff, and how to be useful.</p>
 <p>A lot of men are short on friends. In a 2021 survey by the Survey Center on American Life, 15 in 100 men said they had no close friends at all, a fivefold jump. Men with six or more close friends fell by half since 1990. Men also die by suicide at about four times the rate of women, says the CDC. Both get better the same way: more people in your corner, and you in theirs.</p></section>
@@ -374,3 +409,30 @@ def build(page, ic, ext, checklist, tiles, URLS):
                      "to show up for women, veterans, people with disabilities, moms, and Native, Black, Latino and Asian American neighbors.",
                      f"{KICKER} · PART 3 OF {len(PAGES)}", "Being a good ally.", "Back up the people around you, the way they ask to be backed up.",
                      body, crumbs=crumb0 + [("Being a good ally", f"https://earthrules.org/{DIR}/allies.html")]))
+
+    # ---------- when you're not okay ----------
+    body = f"""<section class="tensec rg-people" aria-labelledby="q-h"><h2 id="q-h">In 10 seconds</h2>
+<p><strong>What it is:</strong> Where a guy goes when he's not okay: recovery groups, counseling that doesn't cost a fortune, and someone to talk to tonight.</p>
+<p><strong>What to do:</strong> Pick one thing on this page and do it today. One call, one meeting or one honest text.</p></section>
+<section aria-labelledby="sw-h"><h2 id="sw-h">{ic("heart")} Why this page exists</h2>
+<p>Men die by suicide at about four times the rate of women, says the CDC: 22.3 per 100,000 in 2024, against 5.6. A lot of guys wait until it's bad, because help looks expensive, slow or soft. Most of what's here is free, and none of it requires you to explain yourself to anybody first.</p></section>
+<section aria-labelledby="sr-h"><h2 id="sr-h">{ic("peer_support")} Drinking, drugs or betting</h2>{checklist(STRUG_RECOVERY)}</section>
+<section aria-labelledby="sc-h"><h2 id="sc-h">{ic("chat_q")} Counseling you can afford</h2>{checklist(STRUG_COUNSEL)}</section>
+<section aria-labelledby="sm-h"><h2 id="sm-h">{ic("search")} Made for men</h2>
+<p>Built for guys who don't want the usual pamphlet.</p>{ext_tiles([
+        ("https://headsupguys.org/", "search", "HeadsUpGuys", "Depression check, free courses, real stories from men"),
+        ("https://mantherapy.org/", "wrench", "Man Therapy", "2-minute Head Inspection, plus a therapist finder"),
+        ("https://usmenssheds.org/find-a-shed/", "peer_support", "Men's sheds", "Build, fix and talk, shoulder to shoulder"),
+    ])}</section>
+<section aria-labelledby="st-h"><h2 id="st-h">{ic("phone")} Someone to talk to</h2>{checklist(STRUG_TALK)}</section>
+<section aria-labelledby="sh-h"><h2 id="sh-h">{ic("yes")} What helps while you get there</h2>{checklist(STRUG_HABITS)}</section>
+<section aria-labelledby="sb-h"><h2 id="sb-h">{ic("shield")} If it's your buddy</h2>
+<p>Ask him straight, listen, and stay. <a href="{{P}}mental-health-first-aid.html">Helping someone struggling</a> walks you through it.</p></section>
+{nextup(4)}
+{sources(["nchs", "cdc-sui", "hug", "mt", "sheds", "eap", "vetc", "samhsa", "warm"])}
+"""
+    URLS.append(page(f"{DIR}/struggling.html", "When you're not okay: help for men | Earth Rules",
+                     "For men going through it: free recovery groups (AA, NA, SMART), counseling you can afford (EAP, Vet Centers, "
+                     "health centers, Open Path), sites built for men, and someone to talk to tonight.",
+                     f"{KICKER} · PART 4 OF {len(PAGES)}", "When you're not okay.", "Free help that doesn't make you explain yourself first.",
+                     body, crumbs=crumb0 + [("When you're not okay", f"https://earthrules.org/{DIR}/struggling.html")]))

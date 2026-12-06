@@ -47,6 +47,8 @@ PAGE_ICONS.update(whyfirst.page_icons())
 import karen
 PAGE_ICONS.update(karen.page_icons())
 import men
+import counseling
+PAGE_ICONS.update(counseling.page_icons())
 import groups
 PAGE_ICONS.update(men.page_icons())
 PAGE_ICONS.update(groups.page_icons())
@@ -373,6 +375,8 @@ hp = f"""
 <li><a class="tile" href="https://www.consumerfinance.gov/" target="_blank" rel="noopener"><span class="pic">{ic("dollar")}</span><span class="tl">Money trouble</span><span class="th">Debt, bills, scams</span><span class="sr"> (opens in a new tab)</span></a></li>
 <li><a class="tile" href="https://www.usa.gov/benefits" target="_blank" rel="noopener"><span class="pic">{ic("benefits")}</span><span class="tl">Benefits</span><span class="th">Government help</span><span class="sr"> (opens in a new tab)</span></a></li>
 <li><a class="tile" href="help-groups.html"><span class="pic">{ic("peer_support")}</span><span class="tl">Help groups</span><span class="th">AA, NA, grief, every state</span></a></li>
+<li><a class="tile" href="free-counseling.html"><span class="pic">{ic("chat_q")}</span><span class="tl">Counseling, no money</span><span class="th">Free and cheap options</span></a></li>
+<li><a class="tile" href="men/struggling.html"><span class="pic">{ic("comfort")}</span><span class="tl">For men</span><span class="th">When you're not okay</span></a></li>
 </ul></section>
 {made_for_you("mfy-h")}
 <section aria-labelledby="h3x"><h2 id="h3x">What each one does</h2>{checklist([
@@ -469,6 +473,7 @@ phone.build(page, ic, ext, checklist, tiles, URLS)
 whyfirst.build(page, ic, ext, checklist, tiles, URLS)
 karen.build(page, ic, ext, checklist, tiles, URLS)
 men.build(page, ic, ext, checklist, tiles, URLS)
+counseling.build(page, ic, ext, checklist, tiles, URLS)
 import places
 places.build(page, ic, ext, checklist, checked, tiles, URLS)
 import factcards
