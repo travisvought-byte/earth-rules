@@ -351,7 +351,7 @@ ENTRIES = [
 <li>Do a <strong>reverse image search</strong>. Most big search engines let you search with a picture. It can show where the photo first appeared and if it came from a different event.</li>
 <li>Pause when a post makes you very angry or scared. That's when fakes work best. See <a href="critical-thinking.html">critical thinking</a>.</li>
 </ul>'''),
-            ("AI chatbots can be wrong", '''<p>AI chat tools can state false things with total confidence. Experts call these errors "confabulations" or "hallucinations." Use a chatbot as a starting point, then check anything important, like health, money or legal facts, with a real source or a professional.</p>'''),
+            ("AI chatbots can be wrong", '''<p>AI chat tools can state false things with total confidence. Experts call these errors "confabulations" or "hallucinations." Use a chatbot as a starting point, then check anything important, like health, money or legal facts, with a real source or a professional. For what these tools do well, and how to ask and check, see <a href="ai/index.html">AI for real work</a>.</p>'''),
         ],
         "everywhere": '''<p>The same tricks are used worldwide: a familiar voice or face, a sudden emergency, a demand for secrecy and fast payment. Slowing down and checking another way beats almost every one of them.</p>''',
         "us": '''<p>Report scams to the Federal Trade Commission at <a href="https://reportfraud.ftc.gov">ReportFraud.ftc.gov</a> or <a href="tel:18773824357">1-877-382-4357</a>. If you lost money online, also report it to the FBI at <a href="https://www.ic3.gov">ic3.gov</a>. Type that address yourself. The real IC3 never charges to recover lost money. See <a href="scams.html">scams</a>.</p>''',
