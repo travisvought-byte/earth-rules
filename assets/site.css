@@ -229,3 +229,34 @@ li.script .tip{margin:10px 0 0;font-size:16px}
 .sayit{display:block;margin-top:6px;font-weight:600}
 ul.timeline strong{color:var(--deep)}
 @media print{li.script{break-inside:avoid;background:#fff}.blank{color:#000}}
+/* Start a business (business/): numbered part tiles and the plan builder */
+ol.tiles{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.bz-field{margin:0 0 16px}
+.bz-field label{display:block;font-weight:700;margin:0 0 4px}
+.bz-field input,.bz-field select{display:block;box-sizing:border-box;width:100%;max-width:36rem;min-height:44px;padding:8px 10px;border:2px solid #4a5568;border-radius:8px;background:#fff;color:var(--ink);font:inherit}
+.bz-field input:focus,.bz-field select:focus{outline:3px solid #0f6b6b;outline-offset:2px}
+.bz-field input::placeholder{color:#5f6b67}
+.bz-hint{margin:0 0 6px;font-size:15px;color:var(--muted)}
+.bqform fieldset.bq .bz-hint{margin:.25rem 0 .5rem}
+.tablewrap{overflow-x:auto}
+.bz-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.bz-actions .bq-showall{margin-top:0}
+.bz-actions .ic{width:22px;height:22px}
+#bz-out:focus{outline:none}
+.bz-meta{color:var(--muted);font-size:15px}
+.bz-sec{margin:0 0 22px}
+.bz-sec h3{font-size:21px;margin:18px 0 8px;color:var(--deep)}
+.bz-sec h4{font-size:18px;margin:16px 0 6px}
+.bz-warn{border-left:5px solid #a3261b;background:#fdf3f1;padding:8px 12px;border-radius:6px}
+ol.bz-todo li{margin:0 0 10px}
+table.bz-canvas th{width:12rem}
+td.bz-open{color:var(--muted);font-style:italic}
+pre.bz-doc{white-space:pre-wrap;word-wrap:break-word;background:#fff;border:2px solid var(--line);border-radius:10px;padding:14px 16px;font:15px/1.6 ui-monospace,Menlo,Consolas,monospace;color:var(--ink)}
+pre.bz-doc:focus{outline:3px solid #0f6b6b;outline-offset:2px}
+@media print{
+ main:has(#bz-out:not([hidden]))>*:not(#bz-out){display:none!important}
+ .bz-actions{display:none!important}
+ pre.bz-doc{border:1px solid #999;break-inside:auto;font-size:10pt}
+ .bz-sec h3{font-size:14pt}
+ table.bz-canvas th{width:auto}
+}

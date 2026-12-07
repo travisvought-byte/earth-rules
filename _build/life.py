@@ -2,6 +2,9 @@
 "My year" printable checklists, how people work, and places (world, country, state). Imported by build.py."""
 
 
+import os
+
+
 def build(page, ic, ext, checklist, checked, tiles, URLS):
     import factcards
     def layers(world, us, oh, world_h="Everywhere", us_h="In the United States", oh_h="In Ohio"):
@@ -254,39 +257,17 @@ def build(page, ic, ext, checklist, checked, tiles, URLS):
                      "EARTH RULES · RIDES", "Getting around.", "Cheap and free rides to work, the doctor and the store.", rd))
 
     # ================= Business =================
-    bz = f"""
-<section aria-labelledby="z0" class="panel"><h2 id="z0">Step one: say what you sell, in one sentence</h2>
-<p>A business is simple: someone pays you more for something than it costs you to make it. Everything else is detail.</p>
-<p>Your <strong>value proposition</strong> is why a customer would pay you instead of doing nothing or going somewhere else. If you can't say it in one or two sentences, nobody will fund you. Not a bank, not an investor, not a grant. That's the first wall, and most people never get past it.</p></section>
-<section aria-labelledby="z1"><h2 id="z1">{ic("bigarrow")} The path, in order</h2>
-<ol class="steps">
-<li><strong>Value proposition.</strong> For [who], who [have this problem], I [do this], unlike [what they do now].</li>
-<li><strong>Customer.</strong> Name a real person who would buy it. Then ask them.</li>
-<li><strong>How you make money.</strong> What do you charge, and how often?</li>
-<li><strong>Costs.</strong> What does it cost to make, deliver and sell one? What does it cost each month to stay open?</li>
-<li><strong>Plan.</strong> Only now write the business plan. Each part above becomes a page of it.</li>
-</ol></section>
-<section aria-labelledby="z2"><h2 id="z2">{ic("document")} Worksheet</h2>{printbtn()}
-<div class="printable worksheet">
-<p><strong>My value proposition</strong><br>For <span class="blank"></span> who <span class="blank"></span>,<br>I <span class="blank"></span>, unlike <span class="blank"></span>.</p>
-<p><strong>One real customer I could call:</strong> <span class="blank wide"></span></p>
-<p><strong>What I charge:</strong> <span class="blank"></span> &nbsp; <strong>How often:</strong> <span class="blank"></span></p>
-<p><strong>Cost to make and deliver one:</strong> <span class="blank"></span></p>
-<p><strong>Cost each month to stay open:</strong> <span class="blank"></span></p>
-<p><strong>Sales I need each month to break even:</strong> (monthly cost) ÷ (price minus cost of one) = <span class="blank"></span></p>
-</div></section>
-<section aria-labelledby="z3"><h2 id="z3">{ic("phone")} Free help to get there</h2>{checklist([
- ("peer_support", ext("https://www.score.org/", "SCORE") + ": free mentors, many of them retired business owners."),
- ("map_pin", "Small Business Development Centers: free advisers who help with plans, numbers and loans. Ohio has them in every region. Find yours with the " + ext("https://www.sba.gov/local-assistance", "SBA's local help finder") + "."),
- ("veterans", "Veterans and military spouses: " + ext("https://www.sba.gov/tools/local-assistance/vboc", "Veterans Business Outreach Centers") + "."),
- ("book", "The " + ext("https://www.sba.gov/business-guide", "SBA business guide") + " walks through registering, licenses and taxes."),
-])}</section>
-{checked([ext("https://www.sba.gov/business-guide", "SBA business guide"), ext("https://www.sba.gov/local-assistance", "SBA local assistance"),
-          ext("https://www.sba.gov/tools/local-assistance/vboc", "SBA: Veterans Business Outreach Centers"), ext("https://www.score.org/", "SCORE")])}
-"""
-    URLS.append(page("business.html", "Starting a business: value proposition first | Earth Rules",
-                     "How a business works, what a value proposition is, a printable worksheet, and free help from SCORE, Small Business Development Centers and the SBA.",
-                     "EARTH RULES · BUSINESS", "Start a business.", "Say what you sell in one sentence. Then everything else.", bz))
+    # Moved December 7, 2026 to the business/ section (owner direction, December 6, 2026: a full start-a-business guide).
+    # business.html stays as a pointer so old links and bookmarks still land; it is left out of the sitemap.
+    with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "business.html"), "w") as f:
+        f.write('''<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Start a business | Earth Rules</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://earthrules.org/business/index.html">
+<meta http-equiv="refresh" content="0; url=business/">
+</head><body><p>This page moved to <a href="business/">Start a business</a>.</p></body></html>
+''')
 
     # ================= My year =================
     common_money = ["File taxes by April 15 (free help: VITA)", "Check your 3 credit reports, free", "Review insurance at open enrollment",

@@ -22,7 +22,7 @@ PAGE_ICONS = {
     "rights/consumers.html": "store", "rights/voters.html": "ballot", "rights/students.html": "school",
     "rights/veterans.html": "veterans", "rights/disability.html": "service_dog",
     "money.html": "dollar", "help-groups.html": "peer_support", "coverage.html": "medical", "papers.html": "idcard",
-    "basics.html": "food", "work.html": "wrench", "rides.html": "transportation", "business.html": "store",
+    "basics.html": "food", "work.html": "wrench", "rides.html": "transportation",
     "how-people-work.html": "globe", "places/index.html": "map_pin", "places/world.html": "globe", "places/us.html": "map_pin", "places/north-america.html": "globe", "places/south-america.html": "globe", "places/europe.html": "globe", "places/africa.html": "globe", "places/asia.html": "globe", "places/oceania.html": "globe",
     "manipulation.html": "megaphone", "scams.html": "siren", "attention.html": "device", "disagree.html": "chat_q",
     "fine-print.html": "search", "when-someone-dies.html": "comfort", "body-basics.html": "clock",
@@ -52,6 +52,8 @@ PAGE_ICONS.update(counseling.page_icons())
 import groups
 PAGE_ICONS.update(men.page_icons())
 PAGE_ICONS.update(groups.page_icons())
+import business
+PAGE_ICONS.update(business.page_icons())
 PAGE_ICONS.update({_fc.page_path(s): "map_pin" for s in _fc.CARDS if s != "united-states"})
 
 def ic(name):
@@ -120,7 +122,7 @@ def page(path, title, desc, kicker, h1, lead, body, crumbs=None):
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="{NAME}"><meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{SITE}/assets/og-earth-rules.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Earth Rules: the user manual for being a person"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#17423b">
 <link rel="icon" href="{P}favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="{P}assets/site.css?v=20261128">
+<link rel="stylesheet" href="{P}assets/site.css?v=20261207">
 <style>.sr{{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}</style>
 <script type="application/ld+json">{json.dumps(ld)}</script>
 <script>document.documentElement.classList.add("navjs")</script>
@@ -177,6 +179,7 @@ def tiles(items):
 home = summit_promo.card("Community event · Columbus, Ohio", "Two days of plain-language cannabis education for veterans, people with disabilities, moms and families, patients and the cannabis community: learning, record sealing and expungement, cooking and healing.", track="earthrules:summit") + f"""
 {tardy.front_door(ic)}
 {men.front_door(ic)}
+{business.front_door(ic)}
 <p class="lead2">Tap a picture.</p>
 {"".join(f'<section aria-labelledby="tg{n}"><h2 id="tg{n}">{g}</h2>{tiles(t)}</section>' for n, (g, t) in enumerate(TILE_GROUPS))}
 {made_for_you("mfy-h")}
@@ -473,6 +476,7 @@ phone.build(page, ic, ext, checklist, tiles, URLS)
 whyfirst.build(page, ic, ext, checklist, tiles, URLS)
 karen.build(page, ic, ext, checklist, tiles, URLS)
 men.build(page, ic, ext, checklist, tiles, URLS)
+business.build(page, ic, ext, checklist, tiles, URLS)
 counseling.build(page, ic, ext, checklist, tiles, URLS)
 import places
 places.build(page, ic, ext, checklist, checked, tiles, URLS)

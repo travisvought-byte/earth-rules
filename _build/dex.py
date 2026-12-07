@@ -34,7 +34,7 @@ REGIONS = [
         ("work.html", "Work", "Job programs that work"), ("taxes.html", "Taxes", "Filing, step by step"),
         "reading-a-bill", "insurance", "car", "identity-theft", ("papers.html", "Papers", "ID, birth certificate"),
         ("fine-print.html", "Fine print", "Read before you sign"), ("rides.html", "Rides", "Getting around"),
-        ("business.html", "Start a business", "Value proposition first")]),
+        ("business/index.html", "Start a business", "From idea to open, in order")]),
     ("brain", "Brain", "chat_q", "#1d5a72", "Think clearly, learn fast, and don't get played.", [
         "learn", ("learn-why-first.html", "Learn the why first", "Purpose before steps"), "critical-thinking", ("manipulation.html", "Spot the trick", "Persuasion, propaganda, bias"), ("karen-test.html", "The Karen Test", "Am I a Karen or a Boomer?"),
         ("scams.html", "Scams", "How they work, how to report"), "ai-fakes",
