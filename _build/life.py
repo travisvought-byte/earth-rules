@@ -258,16 +258,8 @@ def build(page, ic, ext, checklist, checked, tiles, URLS):
 
     # ================= Business =================
     # Moved December 7, 2026 to the business/ section (owner direction, December 6, 2026: a full start-a-business guide).
-    # business.html stays as a pointer so old links and bookmarks still land; it is left out of the sitemap.
-    with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "business.html"), "w") as f:
-        f.write('''<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Start a business | Earth Rules</title>
-<meta name="robots" content="noindex">
-<link rel="canonical" href="https://earthrules.org/business/index.html">
-<meta http-equiv="refresh" content="0; url=business/">
-</head><body><p>This page moved to <a href="business/">Start a business</a>.</p></body></html>
-''')
+    # No business.html is written: GitHub Pages serves business.html for /business/ when both exist, which hid the hub.
+    # Old links to business.html land on 404.html, which sends them to business/.
 
     # ================= My year =================
     common_money = ["File taxes by April 15 (free help: VITA)", "Check your 3 credit reports, free", "Review insurance at open enrollment",

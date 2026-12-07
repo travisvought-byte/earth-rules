@@ -3,7 +3,7 @@ Asked for by the owner (Travis Vought, December 6, 2026): "a guide for people tr
 they actually need to understand and how they need what they need, like formation documents, organizational documents,
 agreements, how it's operated, how it's funded, their value proposition ... along with like a tailored business strategy
 ... built in and automated and super simple for anyone who wanted to try to start their own business."
-Replaces the single business.html page (now a pointer here). Eight parts in the order a founder needs them, a nonprofit
+Replaces the single business.html page (removed; 404.html sends its old address here). Eight parts in the order a founder needs them, a nonprofit
 path, and builder.html, which turns a few answers into a checklist, a one-page plan, the break-even math and starter
 drafts of the key agreements. The builder runs in assets/business-builder.js: nothing typed is saved or sent.
 Every number rests on a source below, read on CHECKED from its own site. State filing offices live in

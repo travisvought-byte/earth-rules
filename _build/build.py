@@ -457,7 +457,9 @@ pv = """<section aria-labelledby="p1"><h2 id="p1">Privacy</h2><ul><li>There is n
 URLS.append(page("privacy.html", "Privacy | Earth Rules", "What Earth Rules collects: a cookie-free visit counter and nothing else.",
                  "EARTH RULES · PRIVACY", "Privacy.", "What this site collects, which is very little.", pv))
 page("404.html", "Page not found | Earth Rules", "That page isn't here.", "EARTH RULES", "That page isn't here.",
-     "It may have moved.", '<section><p><a href="/">Go to the home page</a>.</p></section>')
+     "It may have moved.", '<section><p><a href="/">Go to the home page</a>.</p></section>'
+     # Pages that moved into a section (December 7, 2026): the old address goes straight to the new one.
+     '<script>if(location.pathname==="/business.html")location.replace("/business/");</script>')
 
 # ---------------- Your rights ----------------
 import sys
