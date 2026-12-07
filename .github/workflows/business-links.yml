@@ -1,0 +1,23 @@
+name: Check start-a-business links
+
+# The start-a-business guide (business/) links every state's business-filing office from
+# _build/business_states.json, plus outside links on the business/ pages. This reports which answer, monthly and on change.
+# Read-only: it fails the run (shows red) only when a link is gone (404, 410, no such host). Sites that refuse
+# automated requests (403) are listed for a person to check. It changes nothing.
+
+on:
+  push:
+    paths: ['_build/business_states.json', 'scripts/check_business_links.py', 'business/**']
+  schedule:
+    - cron: '17 13 3 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/check_business_links.py
