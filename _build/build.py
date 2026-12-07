@@ -54,6 +54,8 @@ PAGE_ICONS.update(men.page_icons())
 PAGE_ICONS.update(groups.page_icons())
 import business
 PAGE_ICONS.update(business.page_icons())
+import ai
+PAGE_ICONS.update(ai.page_icons())
 PAGE_ICONS.update({_fc.page_path(s): "map_pin" for s in _fc.CARDS if s != "united-states"})
 
 def ic(name):
@@ -122,7 +124,7 @@ def page(path, title, desc, kicker, h1, lead, body, crumbs=None):
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="{NAME}"><meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{SITE}/assets/og-earth-rules.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Earth Rules: the user manual for being a person"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#17423b">
 <link rel="icon" href="{P}favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="{P}assets/site.css?v=20261207">
+<link rel="stylesheet" href="{P}assets/site.css?v=20261207b">
 <style>.sr{{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}</style>
 <script type="application/ld+json">{json.dumps(ld)}</script>
 <script>document.documentElement.classList.add("navjs")</script>
@@ -180,6 +182,7 @@ home = summit_promo.card("Community event · Columbus, Ohio", "Two days of plain
 {tardy.front_door(ic)}
 {men.front_door(ic)}
 {business.front_door(ic)}
+{ai.front_door(ic)}
 <p class="lead2">Tap a picture.</p>
 {"".join(f'<section aria-labelledby="tg{n}"><h2 id="tg{n}">{g}</h2>{tiles(t)}</section>' for n, (g, t) in enumerate(TILE_GROUPS))}
 {made_for_you("mfy-h")}
@@ -480,6 +483,7 @@ karen.build(page, ic, ext, checklist, tiles, URLS)
 men.build(page, ic, ext, checklist, tiles, URLS)
 business.build(page, ic, ext, checklist, tiles, URLS)
 counseling.build(page, ic, ext, checklist, tiles, URLS)
+ai.build(page, ic, ext, checklist, tiles, URLS)
 import places
 places.build(page, ic, ext, checklist, checked, tiles, URLS)
 import factcards

@@ -260,3 +260,38 @@ pre.bz-doc:focus{outline:3px solid #0f6b6b;outline-offset:2px}
  .bz-sec h3{font-size:14pt}
  table.bz-canvas th{width:auto}
 }
+/* AI for real work (ai/): try-it boxes, check notes, worked examples, accessible bar charts */
+.ai-use{margin:0 0 30px}
+.ai-use h2{display:flex;align-items:center;gap:10px}
+ol.ai-steps{padding-left:1.4em;margin:0 0 14px}
+ol.ai-steps li{margin:0 0 8px}
+.ai-try{background:#fff;border:2px solid var(--link);border-radius:12px;padding:12px 16px;margin:12px 0}
+.ai-try-h{display:flex;align-items:center;gap:8px;margin:0 0 6px;font-weight:700;color:var(--link)}
+.ai-try-h .ic{color:var(--link);width:24px;height:24px}
+.ai-prompt{margin:0;font:16px/1.6 ui-monospace,Menlo,Consolas,monospace;color:var(--ink);white-space:pre-wrap;word-wrap:break-word}
+.ai-check{display:flex;gap:10px;align-items:flex-start;background:#eef5f1;border-left:5px solid var(--leaf);border-radius:6px;padding:10px 14px;margin:12px 0}
+.ai-check .ic{width:24px;height:24px;margin-top:2px}
+.ai-who{display:flex;gap:10px;align-items:flex-start;font-style:italic;color:var(--muted);margin:0 0 10px}
+.ai-who .ic{width:24px;height:24px;margin-top:2px}
+ol.ai-story{list-style:none;counter-reset:st;padding:0;margin:0 0 12px}
+ol.ai-story>li{counter-increment:st;position:relative;padding:0 0 12px 46px;margin:0}
+ol.ai-story>li::before{content:counter(st);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--deep);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+ol.ai-story>li::after{content:"";position:absolute;left:15px;top:34px;bottom:2px;border-left:2px solid var(--line)}
+ol.ai-story>li:last-child::after{display:none}
+.ai-note{background:#fff;border:1px dashed var(--muted);border-radius:8px;padding:8px 12px;font-size:16px;color:var(--muted)}
+ul.ai-stats{list-style:none;padding:0;margin:0 0 20px;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+ul.ai-stats li{background:#fff;border:1px solid var(--line);border-top:4px solid #1d5a72;border-radius:10px;padding:14px 16px;font-size:16px}
+ul.ai-stats b{display:block;font:700 34px/1.1 Georgia,serif;color:#1d5a72;margin:0 0 6px}
+figure.ai-chart{margin:0 0 26px}
+table.ai-bars{width:100%;border-collapse:collapse;background:#fff}
+table.ai-bars caption{text-align:left;font-weight:700;font-size:19px;color:var(--deep);padding:0 0 8px}
+table.ai-bars th,table.ai-bars td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+table.ai-bars thead th{font-size:15px;color:var(--muted)}
+table.ai-bars tbody th{font-weight:600;width:11rem;white-space:nowrap}
+.barrow{display:flex;align-items:center;gap:10px;min-width:12rem}
+.barrow .bar{display:block;height:22px;background:#1d5a72;border-radius:0 4px 4px 0;flex:none;max-width:calc(100% - 4.5rem)}
+.barrow .val{font-weight:700;font-variant-numeric:tabular-nums;color:var(--ink)}
+figure.ai-chart figcaption{font-size:15px;color:var(--muted);margin:6px 0 0}
+.ai-tool .ai-maker{color:var(--muted);margin:0}
+.ai-tool .ai-price{font-weight:600;margin:6px 0 0}
+@media print{.ai-try,.ai-check,ul.ai-stats li{break-inside:avoid}.barrow .bar{background:#333;print-color-adjust:exact;-webkit-print-color-adjust:exact}}
