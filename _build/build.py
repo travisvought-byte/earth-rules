@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Builds the Earth Rules static site. Run: python3 _build/build.py (from the site root)."""
-import os, json, html
+import os, re, json, html
 import summit_promo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -100,10 +100,27 @@ def ext(url, text):
     return f'<a href="{url}" target="_blank" rel="noopener">{text}<span class="sr"> (opens in a new tab)</span></a>'
 
 
+def scroll_tables(body):
+    """Every table sits in its own sideways-scrolling box, so a wide table never widens the page on a phone. The box can
+    take keyboard focus (to scroll it with the arrow keys) and is named by the table's caption."""
+    body = re.sub(r'<div class="tablewrap">(<table.*?</table>)</div>', r"\1", body, flags=re.S)
+    n = [0]
+
+    def one(m):
+        n[0] += 1
+        tbl, cap = m.group(0), re.search(r"<caption([^>]*)>", m.group(0))
+        if not cap:
+            return f'<div class="tablewrap" role="region" aria-label="Table" tabindex="0">{tbl}</div>'
+        cid = f"tcap{n[0]}"
+        tbl = tbl.replace(cap.group(0), f'<caption id="{cid}"{cap.group(1)}>', 1)
+        return f'<div class="tablewrap" role="region" aria-labelledby="{cid}" tabindex="0">{tbl}</div>'
+    return re.sub(r'(?<!tabindex="0">)<table\b.*?</table>', one, body, flags=re.S)
+
+
 def page(path, title, desc, kicker, h1, lead, body, crumbs=None):
     depth = path.count("/")
     P = "../" * depth
-    body = dex.wrap(path, body, ic, PAGE_ICONS)
+    body = scroll_tables(dex.wrap(path, body, ic, PAGE_ICONS))
     nav = "".join(f'<a href="{P}{h}">{t}</a>' for h, t in NAV)
     url = SITE + "/" + ("" if path == "index.html" else path)
     crumbs = crumbs or [(NAME, SITE + "/")] + ([] if path == "index.html" else [(h1, url)])
@@ -124,7 +141,7 @@ def page(path, title, desc, kicker, h1, lead, body, crumbs=None):
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="{NAME}"><meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{SITE}/assets/og-earth-rules.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Earth Rules: the user manual for being a person"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#17423b">
 <link rel="icon" href="{P}favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="{P}assets/site.css?v=20261207b">
+<link rel="stylesheet" href="{P}assets/site.css?v=20261208a">
 <style>.sr{{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}</style>
 <script type="application/ld+json">{json.dumps(ld)}</script>
 <script>document.documentElement.classList.add("navjs")</script>

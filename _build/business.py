@@ -462,7 +462,7 @@ def build(page, ic, ext, checklist, tiles, URLS):
                        "Most small businesses with any real risk pick an LLC. Read the quick picks, then check the table.")}
 <section aria-labelledby="s1-h"><h2 id="s1-h">{ic("sliders")} Quick picks</h2>{checklist(QUICK_PICKS)}</section>
 <section aria-labelledby="s2-h"><h2 id="s2-h">{ic("document")} Every option side by side</h2>
-<div class="tablewrap" role="region" aria-labelledby="s2-h" tabindex="0"><table><thead><tr><th scope="col">Structure</th><th scope="col">Who owns it</th><th scope="col">Are you personally liable?</th><th scope="col">How it's taxed (federal)</th><th scope="col">Paperwork</th><th scope="col">Good for</th></tr></thead><tbody>{rows}</tbody></table></div></section>
+<div class="tablewrap" role="region" aria-label="Table: every option side by side" tabindex="0"><table><thead><tr><th scope="col">Structure</th><th scope="col">Who owns it</th><th scope="col">Are you personally liable?</th><th scope="col">How it's taxed (federal)</th><th scope="col">Paperwork</th><th scope="col">Good for</th></tr></thead><tbody>{rows}</tbody></table></div></section>
 <section aria-labelledby="s3-h"><h2 id="s3-h">{ic("dollar")} How the IRS sees an LLC</h2>
 <p>The IRS doesn't have its own LLC tax category. By default, a one-owner LLC is taxed as if the business were you, and an LLC with two or more owners is taxed as a partnership. An LLC can choose to be taxed as a corporation (Form 8832) or as an S corporation.</p>
 <p>The S corporation choice is made on Form 2553, signed by every shareholder. It can save on self-employment tax once profits are steady, because owners take part of their income as distributions. The catch: the IRS requires a &ldquo;reasonable&rdquo; salary for the work owners do before any distributions, and it can reclassify payments that dodge it. Ask an accountant before you choose it.</p></section>
@@ -487,7 +487,7 @@ def build(page, ic, ext, checklist, tiles, URLS):
 <p>States license many trades and professions. Cities and counties license and permit most everything else, from restaurants and construction to retail and home businesses. Call your city or county clerk and your state's business office and ask, &ldquo;What do I need to do this here?&rdquo; Write down each renewal date.</p></section>
 <section aria-labelledby="f5-h"><h2 id="f5-h">{ic("map_pin")} Where to file, state by state</h2>
 <p>Each link goes to the state's own business filing office. Your state's revenue department, for sales tax and withholding, is listed on SBA's {ext("https://www.sba.gov/business-guide/manage-your-business/pay-taxes", "pay taxes page")}.</p>
-<div class="tablewrap" role="region" aria-labelledby="f5-h" tabindex="0">{state_table(ext)}</div></section>
+<div class="tablewrap" role="region" aria-label="Table: where to file, state by state" tabindex="0">{state_table(ext)}</div></section>
 {builder_cta("The builder puts your state's filing office and the steps that apply to you on one checklist.")}
 """
     part(4, "formation", "Make it official: name, state filing, EIN and licenses",

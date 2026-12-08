@@ -41,6 +41,7 @@
   var css = '.fc-bar{margin:12px 0 4px}' +
     '.fc-toggle{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;background:#fff;color:#1b2a4a;border:2px solid #1b2a4a;border-radius:999px;font:700 16px/1.2 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;cursor:pointer}' +
     '.fc-toggle:hover{background:#eef2f8}.fc-toggle:focus-visible{outline:3px solid #b3261e;outline-offset:3px}' +
+    'header .fc-toggle:focus-visible{outline-color:#fff}.fc-note a:focus-visible{outline:3px solid #1b2a4a;outline-offset:2px}' +
     '.fc-state{font-size:13px;padding:2px 8px;border-radius:999px;background:#e8e8e8;color:#1a1a1a;text-transform:uppercase;letter-spacing:.05em}' +
     '.fc-toggle[aria-pressed=true] .fc-state{background:#1b2a4a;color:#fff}' +
     '.fc-note{margin:14px 0;padding:12px 16px;background:#fff;color:#1a1a1a;border:2px solid #1b2a4a;border-left:10px solid #1b2a4a;border-radius:8px;font-size:16px;line-height:1.55;text-align:left}' +
@@ -90,7 +91,9 @@
   });
 
   // The switch goes under the title (after its lede paragraph, if one follows), the comments right after it.
-  var anchor = h1.nextElementSibling && h1.nextElementSibling.tagName === 'P' ? h1.nextElementSibling : h1;
+  // When the title sits in a picture row (.hero), go after the row, not inside it, so the switch doesn't squeeze the title.
+  var top = h1.parentElement && h1.parentElement.classList.contains('hero') ? h1.parentElement : h1;
+  var anchor = top.nextElementSibling && top.nextElementSibling.tagName === 'P' ? top.nextElementSibling : top;
   anchor.insertAdjacentElement('afterend', bar);
   var after = bar;
   notes.forEach(function (n) { after.insertAdjacentElement('afterend', n); after = n; });
