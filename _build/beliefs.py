@@ -142,7 +142,7 @@ def build(page, ic, ext, checked, tiles, URLS):
     URLS.append(page("beliefs/index.html", "Belief systems, side by side | Earth Rules",
                      "Fair, plain profiles of 25 belief systems, from Catholic Christianity to atheism, each with a way to find that community near you.",
                      "EARTH RULES · BELIEFS", "Belief systems.", "Each one in its own words, with a way to find it near you.",
-                     f'<p class="lead2"><a href="{{P}}find-your-belief.html">Take the quiz</a> to see which are closest to what you believe.</p>' + groups))
+                     f'<p class="lead2"><a href="{{P}}find-your-belief.html">Take the quiz</a> to see which are closest to what you believe.</p>' + '<h2>Belief systems by family</h2>' + groups))
 
     # ---------- profiles ----------
     labels = {k: (q, dict(o)) for k, _, q, o in QUESTIONS}
