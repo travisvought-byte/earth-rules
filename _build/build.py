@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """Builds the Earth Rules static site. Run: python3 _build/build.py (from the site root)."""
 import os, re, json, html
-import summit_promo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://earthrules.org"
@@ -195,7 +194,7 @@ def tiles(items):
         for h, i, t, d, c in items) + "</ul>"
 
 
-home = summit_promo.card("Community event · Columbus, Ohio", "Two days of plain-language cannabis education for veterans, people with disabilities, moms and families, patients and the cannabis community: learning, record sealing and expungement, cooking and healing.", track="earthrules:summit") + f"""
+home = f"""
 {tardy.front_door(ic)}
 {men.front_door(ic)}
 {business.front_door(ic)}
