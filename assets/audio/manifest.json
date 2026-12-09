@@ -140,19 +140,6 @@
    "5309ef942d1dfe2e6ac0",
    "81612c2ef0465b859108"
   ],
-  "legal-ages.html": [
-   "d88fc86384335c7e900d",
-   "1a9a1019c01f92dd91ec",
-   "fac7b28a96afb8641502",
-   "bfaee00a6a424fc4b3f9",
-   "9bacbe494f9a4be8be58",
-   "839478153913a0ff2af7",
-   "dc5d0ad6ab01df61ac76",
-   "4adb3cf64f75fe98e752",
-   "ba4285108365355a8f28",
-   "21f1b6f4f8aa77dd6291",
-   "276262bd03991b5c70f8"
-  ],
   "first-aid.html": [
    "64c4d8e450c548cd0fb2",
    "e4e9306a75d7c2a138eb",
@@ -333,9 +320,6 @@
    "f846835471a46d279c29",
    "53b33bdf0024141072bd",
    "e59ed868736a59effb91"
-  ],
-  "beliefs/index.html": [
-   "db46d896e8b2a8f7fd0d"
   ],
   "beliefs/jainism.html": [
    "51d85d0bdbed42ed7a17",
@@ -1352,6 +1336,10 @@
   "rights/students.html": [
    "ea8f285e631d84ab246c",
    "448f72f5143de8ff6a2b"
+  ],
+  "states/index.html": [
+   "b57ba89bd1b063dda3c9",
+   "840d5e0803b84a34926c"
   ]
  },
  "files": {
@@ -1499,7 +1487,6 @@
   "26f02068b3203f8d1c5c": 875,
   "27202ee085c65f1ada2b": 151,
   "27606687f67eecfd941e": 466,
-  "276262bd03991b5c70f8": 1105,
   "294582ca0c0f183fc9e9": 354,
   "2980ccb758b7602ebab7": 280,
   "2a070bf32d214f5bcdfc": 525,
@@ -1891,6 +1878,7 @@
   "82e8a1c012c4ce70e858": 78,
   "8336f761f7920b44dae5": 184,
   "839478153913a0ff2af7": 571,
+  "840d5e0803b84a34926c": 342,
   "8449c5fbfce6b9000a2d": 386,
   "8473f05b21375a230540": 150,
   "84a334b1d7d69fb373da": 164,
@@ -2247,7 +2235,6 @@
   "dae766170e73c6ee40c0": 1355,
   "daf798efd83e506e008e": 364,
   "db46cc0dd55e67b520f5": 229,
-  "db46d896e8b2a8f7fd0d": 1124,
   "db549a31a444bbf85319": 811,
   "db6349e30128ef687c2a": 616,
   "db770d1367ebcd1b5f03": 295,
