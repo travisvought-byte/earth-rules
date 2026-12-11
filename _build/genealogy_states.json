@@ -1,0 +1,613 @@
+{
+ "_about": "Genealogy guide state data. archive: the state archives as listed by the National Archives' State Archives page (contact information as of April 2022), read December 11, 2026. cdc: page name on CDC's Where to Write for Vital Records (https://www.cdc.gov/nchs/w2w/<cdc>.htm), read December 11, 2026. fs: FamilySearch centers and affiliate libraries counted on https://locations.familysearch.org/en/us/<code>, read December 11, 2026.",
+ "states": {
+  "AL": {
+   "name": "Alabama",
+   "slug": "alabama",
+   "cdc": "alabama",
+   "fs": 67,
+   "archive": {
+    "name": "Alabama Department of Archives & History",
+    "url": "http://www.archives.state.al.us/index.html",
+    "address": "624 Washington Avenue, Montgomery, AL 36130",
+    "phone": "(334) 242-4435"
+   }
+  },
+  "AK": {
+   "name": "Alaska",
+   "slug": "alaska",
+   "cdc": "alaska",
+   "fs": 9,
+   "archive": {
+    "name": "Alaska State Archives",
+    "url": "http://archives.alaska.gov/",
+    "address": "P.O. Box 110571, Juneau, AK 99811-0571",
+    "phone": "(907) 465-2270"
+   }
+  },
+  "AZ": {
+   "name": "Arizona",
+   "slug": "arizona",
+   "cdc": "arizona",
+   "fs": 76,
+   "archive": {
+    "name": "Arizona State Library, Archives, and Public Records",
+    "url": "https://azlibrary.gov/archives",
+    "address": "1901 West Madison Street, Phoenix, AZ 85009",
+    "phone": "(602) 926-3720"
+   }
+  },
+  "AR": {
+   "name": "Arkansas",
+   "slug": "arkansas",
+   "cdc": "arkansas",
+   "fs": 44,
+   "archive": {
+    "name": "Arkansas State Archives",
+    "url": "https://www.arkansasheritage.com/arkansasstatearchives/home",
+    "address": "One Capitol Mall, Little Rock, AR 77201",
+    "phone": "(501) 682-6900"
+   }
+  },
+  "CA": {
+   "name": "California",
+   "slug": "california",
+   "cdc": "california",
+   "fs": 235,
+   "archive": {
+    "name": "California State Archives",
+    "url": "http://www.sos.ca.gov/archives/",
+    "address": "1020 O Street, Sacramento, CA 95814",
+    "phone": "(916) 653-2246 (Reference Desk); (916) 653-7715 (General Information)"
+   }
+  },
+  "CO": {
+   "name": "Colorado",
+   "slug": "colorado",
+   "cdc": "colorado",
+   "fs": 85,
+   "archive": {
+    "name": "Colorado State Archives",
+    "url": "http://www.colorado.gov/archives",
+    "address": "1313 Sherman Street, Room 120, Denver, CO 80203-2274",
+    "phone": "(303) 866-2358"
+   }
+  },
+  "CT": {
+   "name": "Connecticut",
+   "slug": "connecticut",
+   "cdc": "connecticut",
+   "fs": 56,
+   "archive": {
+    "name": "Connecticut State Archives",
+    "url": "https://ctstatelibrary.org/state-archives/",
+    "address": "231 Capitol Avenue, Hartford, CT 06106",
+    "phone": "(860) 757-6511; (860) 757-6500 (History and Genealogy Unit)"
+   }
+  },
+  "DE": {
+   "name": "Delaware",
+   "slug": "delaware",
+   "cdc": "delaware",
+   "fs": 16,
+   "archive": {
+    "name": "Delaware Public Archives",
+    "url": "http://archives.delaware.gov/",
+    "address": "121 Martin Luther King Jr. Blvd. North, Dover, DE 19901",
+    "phone": "(302) 744-5000"
+   }
+  },
+  "DC": {
+   "name": "District of Columbia",
+   "slug": "district-of-columbia",
+   "cdc": "dc",
+   "fs": 2,
+   "archive": null
+  },
+  "FL": {
+   "name": "Florida",
+   "slug": "florida",
+   "cdc": "florida",
+   "fs": 229,
+   "archive": {
+    "name": "State Archives of Florida",
+    "url": "https://dos.myflorida.com/library-archives/archives/",
+    "address": "R.A. Gray Building, 500 South Bronough Street, Tallahassee, FL 32399-0250",
+    "phone": "(850) 245-6700"
+   }
+  },
+  "GA": {
+   "name": "Georgia",
+   "slug": "georgia",
+   "cdc": "georgia",
+   "fs": 121,
+   "archive": {
+    "name": "Georgia Archives",
+    "url": "http://www.georgiaarchives.org",
+    "address": "5800 Jonesboro Road, Morrow, GA 30260",
+    "phone": "(678) 364-3710"
+   }
+  },
+  "HI": {
+   "name": "Hawaii",
+   "slug": "hawaii",
+   "cdc": "hawaii",
+   "fs": 23,
+   "archive": {
+    "name": "Hawaii State Archives",
+    "url": "http://ags.hawaii.gov/archives/",
+    "address": "Kekauluohi Building, Iolani Palace Grounds, 364 S. King Street, Honolulu, HI 96813",
+    "phone": "(808) 586-0329"
+   }
+  },
+  "ID": {
+   "name": "Idaho",
+   "slug": "idaho",
+   "cdc": "idaho",
+   "fs": 49,
+   "archive": {
+    "name": "Idaho State Archives",
+    "url": "http://history.idaho.gov/idaho-state-archives",
+    "address": "2205 Old Penitentiary Road, Boise, ID 83712",
+    "phone": "(208) 334-2620"
+   }
+  },
+  "IL": {
+   "name": "Illinois",
+   "slug": "illinois",
+   "cdc": "illinois",
+   "fs": 188,
+   "archive": {
+    "name": "Illinois State Archives",
+    "url": "https://www.ilsos.gov/departments/archives/home.html",
+    "address": "Margaret Cross Norton Building, Capitol Complex, Springfield, IL 62756",
+    "phone": "(217) 782-4682"
+   }
+  },
+  "IN": {
+   "name": "Indiana",
+   "slug": "indiana",
+   "cdc": "indiana",
+   "fs": 122,
+   "archive": {
+    "name": "Indiana Archives and Records Administration",
+    "url": "http://www.in.gov/icpr/2358.htm",
+    "address": "6440 East 30th Street, Indianapolis, IN 46219",
+    "phone": "(317) 591-5222"
+   }
+  },
+  "IA": {
+   "name": "Iowa",
+   "slug": "iowa",
+   "cdc": "iowa",
+   "fs": 43,
+   "archive": {
+    "name": "State Historical Society of Iowa: State Archives of Iowa",
+    "url": "https://iowaculture.gov/history/research/collections/state-archives",
+    "address": "State of Iowa Historical Building, 600 East Locust, Des Moines, IA 50319-0290",
+    "phone": "(515) 281-6200"
+   }
+  },
+  "KS": {
+   "name": "Kansas",
+   "slug": "kansas",
+   "cdc": "kansas",
+   "fs": 59,
+   "archive": {
+    "name": "Kansas Historical Society: State Archives",
+    "url": "http://www.kshs.org/",
+    "address": "6425 SW 6th Avenue, Topeka, KS 66615-1099",
+    "phone": "(785) 272-8681"
+   }
+  },
+  "KY": {
+   "name": "Kentucky",
+   "slug": "kentucky",
+   "cdc": "kentucky",
+   "fs": 51,
+   "archive": {
+    "name": "Kentucky Department for Libraries and Archives",
+    "url": "http://kdla.ky.gov/Pages/default.aspx",
+    "address": "P.O. Box 537, Frankfort, KY 40601",
+    "phone": "(502) 564-8300"
+   }
+  },
+  "LA": {
+   "name": "Louisiana",
+   "slug": "louisiana",
+   "cdc": "louisiana",
+   "fs": 67,
+   "archive": {
+    "name": "Louisiana State Archives",
+    "url": "http://www.sos.la.gov/HistoricalResources/LearnAboutTheArchives/Pages/default.aspx",
+    "address": "P.O. Box 94125, Baton Rouge, LA 70804-9125",
+    "phone": "(225) 922-1208"
+   }
+  },
+  "ME": {
+   "name": "Maine",
+   "slug": "maine",
+   "cdc": "maine",
+   "fs": 28,
+   "archive": {
+    "name": "Maine State Archives",
+    "url": "http://www.state.me.us/sos/arc/",
+    "address": "84 State House Station, Augusta, ME 04333",
+    "phone": "(207) 287-5790"
+   }
+  },
+  "MD": {
+   "name": "Maryland",
+   "slug": "maryland",
+   "cdc": "maryland",
+   "fs": 24,
+   "archive": {
+    "name": "Maryland State Archives",
+    "url": "http://msa.maryland.gov/",
+    "address": "350 Rowe Boulevard, Annapolis, MD 21401",
+    "phone": "(410) 260-6400; (800) 235-4045 (toll-free)"
+   }
+  },
+  "MA": {
+   "name": "Massachusetts",
+   "slug": "massachusetts",
+   "cdc": "massachusetts",
+   "fs": 74,
+   "archive": {
+    "name": "Massachusetts Archives Division",
+    "url": "http://www.sec.state.ma.us/arc/arcidx.htm",
+    "address": "220 Morrissey Boulevard, Boston, MA 02125",
+    "phone": "(617) 727-2816"
+   }
+  },
+  "MI": {
+   "name": "Michigan",
+   "slug": "michigan",
+   "cdc": "michigan",
+   "fs": 123,
+   "archive": {
+    "name": "Archives of Michigan",
+    "url": "https://www.michigan.gov/archivesofmi",
+    "address": "702 W. Kalamazoo Street, Lansing, MI 48915",
+    "phone": "(517) 335-2576"
+   }
+  },
+  "MN": {
+   "name": "Minnesota",
+   "slug": "minnesota",
+   "cdc": "minnesota",
+   "fs": 154,
+   "archive": {
+    "name": "Minnesota State Archives",
+    "url": "http://www.mnhs.org/preserve/records/index.html",
+    "address": "345 Kellogg Boulevard, St. Paul, MN 55102-1906",
+    "phone": "(651) 259-3260"
+   }
+  },
+  "MS": {
+   "name": "Mississippi",
+   "slug": "mississippi",
+   "cdc": "mississippi",
+   "fs": 10,
+   "archive": {
+    "name": "Mississippi Department of Archives & History",
+    "url": "https://www.mdah.ms.gov/",
+    "address": "P.O. Box 571, Jackson, MS 39205-0571",
+    "phone": "(601) 576-6876"
+   }
+  },
+  "MO": {
+   "name": "Missouri",
+   "slug": "missouri",
+   "cdc": "missouri",
+   "fs": 116,
+   "archive": {
+    "name": "Missouri State Archives",
+    "url": "http://www.sos.mo.gov/archives/",
+    "address": "600 W. Main Street, P.O. Box 1747, Jefferson City, MO 65102",
+    "phone": "(573) 751-3280"
+   }
+  },
+  "MT": {
+   "name": "Montana",
+   "slug": "montana",
+   "cdc": "montana",
+   "fs": 36,
+   "archive": {
+    "name": "Montana Historical Society",
+    "url": "http://montanahistoricalsociety.org/research/",
+    "address": "P.O. Box 201201, 225 North Roberts Street, Helena, MT 59620-1201",
+    "phone": "(406) 444-2681"
+   }
+  },
+  "NE": {
+   "name": "Nebraska",
+   "slug": "nebraska",
+   "cdc": "nebraska",
+   "fs": 30,
+   "archive": {
+    "name": "History Nebraska",
+    "url": "https://history.nebraska.gov/",
+    "address": "P.O. Box 82554, 1500 R Street, Lincoln, NE 68501",
+    "phone": "(402) 471-3270"
+   }
+  },
+  "NV": {
+   "name": "Nevada",
+   "slug": "nevada",
+   "cdc": "nevada",
+   "fs": 33,
+   "archive": {
+    "name": "Nevada State Library, Archives, and Public Records",
+    "url": "https://nsla.nv.gov/archives/",
+    "address": "100 North Stewart Street, Carson City, NV 89701-4285",
+    "phone": "(775) 684-3310; (800) 922-2880 (toll-free, in Nevada only)"
+   }
+  },
+  "NH": {
+   "name": "New Hampshire",
+   "slug": "new-hampshire",
+   "cdc": "new_hampshire",
+   "fs": 31,
+   "archive": {
+    "name": "New Hampshire State Archives Division",
+    "url": "https://www.sos.nh.gov/archives",
+    "address": "9 Ratification Way, Concord, NH 03301",
+    "phone": "(603) 271-2236"
+   }
+  },
+  "NJ": {
+   "name": "New Jersey",
+   "slug": "new-jersey",
+   "cdc": "new_jersey",
+   "fs": 77,
+   "archive": {
+    "name": "New Jersey State Archives",
+    "url": "http://www.nj.gov/state/archives/index.html",
+    "address": "225 West State Street, P.O. Box 307, Trenton, NJ 08625-0307",
+    "phone": "(609) 292-6260"
+   }
+  },
+  "NM": {
+   "name": "New Mexico",
+   "slug": "new-mexico",
+   "cdc": "new_mexico",
+   "fs": 53,
+   "archive": {
+    "name": "New Mexico State Records Center and Archives",
+    "url": "http://www.nmcpr.state.nm.us/",
+    "address": "1205 Camino Carlos Rey, Santa Fe, NM 87507",
+    "phone": "(505) 476-7948"
+   }
+  },
+  "NY": {
+   "name": "New York",
+   "slug": "new-york",
+   "cdc": "new_york",
+   "fs": 127,
+   "archive": {
+    "name": "New York State Archives",
+    "url": "http://www.archives.nysed.gov/aindex.shtml",
+    "address": "Cultural Education Center, Albany, NY 12230",
+    "phone": "(518) 474-8955 (research help); (518) 474-6926 (general information)"
+   },
+   "cdc_extra": "new_york_city"
+  },
+  "NC": {
+   "name": "North Carolina",
+   "slug": "north-carolina",
+   "cdc": "north_carolina",
+   "fs": 109,
+   "archive": {
+    "name": "State Archives of North Carolina",
+    "url": "http://www.archives.ncdcr.gov",
+    "address": "109 E. Jones Street, Raleigh, NC 27601",
+    "phone": "(919) 814-6840"
+   }
+  },
+  "ND": {
+   "name": "North Dakota",
+   "slug": "north-dakota",
+   "cdc": "north_dakota",
+   "fs": 7,
+   "archive": {
+    "name": "North Dakota State Archives",
+    "url": "http://history.nd.gov/archives/index.html",
+    "address": "612 East Boulevard Avenue, Bismarck, ND 58505",
+    "phone": "(701) 328-2666"
+   }
+  },
+  "OH": {
+   "name": "Ohio",
+   "slug": "ohio",
+   "cdc": "ohio",
+   "fs": 241,
+   "archive": {
+    "name": "State Archives, Ohio History Connection",
+    "url": "https://www.ohiohistory.org/research/archives-library/state-archives/",
+    "address": "800 E. 17th Avenue, Columbus, OH 43211",
+    "phone": "(614) 297-2510; (800) 686-6124 (toll-free)"
+   }
+  },
+  "OK": {
+   "name": "Oklahoma",
+   "slug": "oklahoma",
+   "cdc": "oklahoma",
+   "fs": 60,
+   "archive": {
+    "name": "Oklahoma State Archives",
+    "url": "https://libraries.ok.gov/state-government/archives-and-records/",
+    "address": "200 NE 18th Street, Oklahoma City, OK 73105",
+    "phone": "(405) 522-3579 (archives); (405) 524-4416 (records center)"
+   }
+  },
+  "OR": {
+   "name": "Oregon",
+   "slug": "oregon",
+   "cdc": "oregon",
+   "fs": 72,
+   "archive": {
+    "name": "Oregon State Archives",
+    "url": "http://sos.oregon.gov/archives/Pages/default.aspx",
+    "address": "800 Summer Street NE, Salem, OR 97310",
+    "phone": "(503) 373-0701"
+   }
+  },
+  "PA": {
+   "name": "Pennsylvania",
+   "slug": "pennsylvania",
+   "cdc": "pennsylvania",
+   "fs": 123,
+   "archive": {
+    "name": "Pennsylvania State Archives",
+    "url": "https://www.phmc.pa.gov/archives/pages/default.aspx",
+    "address": "350 North Street, Harrisburg, PA 17120",
+    "phone": "(717) 783-3281"
+   }
+  },
+  "RI": {
+   "name": "Rhode Island",
+   "slug": "rhode-island",
+   "cdc": "rhode_island",
+   "fs": 10,
+   "archive": {
+    "name": "Rhode Island State Archives",
+    "url": "https://www.sos.ri.gov/divisions/state-archives",
+    "address": "33 Broad Street, Providence, RI 02903",
+    "phone": "(401) 222-2353"
+   }
+  },
+  "SC": {
+   "name": "South Carolina",
+   "slug": "south-carolina",
+   "cdc": "south_carolina",
+   "fs": 35,
+   "archive": {
+    "name": "South Carolina Department of Archives and History",
+    "url": "https://scdah.sc.gov/",
+    "address": "8301 Parklane Road, Columbia, SC 29223",
+    "phone": "(803) 896-6104 (reference room)"
+   }
+  },
+  "SD": {
+   "name": "South Dakota",
+   "slug": "south-dakota",
+   "cdc": "south_dakota",
+   "fs": 10,
+   "archive": {
+    "name": "South Dakota State Archives",
+    "url": "http://history.sd.gov/archives/",
+    "address": "900 Governors Drive, Pierre, SD 57501",
+    "phone": "(605) 773-3804"
+   }
+  },
+  "TN": {
+   "name": "Tennessee",
+   "slug": "tennessee",
+   "cdc": "tennessee",
+   "fs": 65,
+   "archive": {
+    "name": "Tennessee State Library and Archives",
+    "url": "http://www.tennessee.gov/tsla/",
+    "address": "1001 Rep. John Lewis Way North, Nashville, TN 37219",
+    "phone": "(615) 741-2764"
+   }
+  },
+  "TX": {
+   "name": "Texas",
+   "slug": "texas",
+   "cdc": "texas",
+   "fs": 216,
+   "archive": {
+    "name": "Texas State Library and Archives Commission",
+    "url": "https://www.tsl.texas.gov/",
+    "address": "P.O. Box 12927, Austin, TX 78711-2927",
+    "phone": "(512) 463-5455"
+   }
+  },
+  "UT": {
+   "name": "Utah",
+   "slug": "utah",
+   "cdc": "utah",
+   "fs": 135,
+   "archive": {
+    "name": "Utah State Archives",
+    "url": "http://archives.utah.gov/index.html",
+    "address": "300 S. Rio Grande, Salt Lake City, UT 84101",
+    "phone": "(801) 531-3847 (research center)"
+   }
+  },
+  "VT": {
+   "name": "Vermont",
+   "slug": "vermont",
+   "cdc": "vermont",
+   "fs": 10,
+   "archive": {
+    "name": "Vermont State Archives and Records Administration",
+    "url": "https://sos.vermont.gov/vsara/",
+    "address": "1078 Route 2, Middlesex, Montpelier, VT 05633-7701",
+    "phone": "(802) 828-2308 (reference room)"
+   }
+  },
+  "VA": {
+   "name": "Virginia",
+   "slug": "virginia",
+   "cdc": "virginia",
+   "fs": 131,
+   "archive": {
+    "name": "Library of Virginia",
+    "url": "http://www.lva.virginia.gov/",
+    "address": "800 East Broad Street, Richmond, VA 23219-8000",
+    "phone": "(804) 692-3500"
+   }
+  },
+  "WA": {
+   "name": "Washington",
+   "slug": "washington",
+   "cdc": "washington",
+   "fs": 107,
+   "archive": {
+    "name": "Washington State Archives",
+    "url": "http://www.sos.wa.gov/archives/Default.aspx",
+    "address": "P.O. Box 40238, Olympia, WA 98504-0238",
+    "phone": "(360) 586-1492"
+   }
+  },
+  "WV": {
+   "name": "West Virginia",
+   "slug": "west-virginia",
+   "cdc": "west_virginia",
+   "fs": 27,
+   "archive": {
+    "name": "West Virginia State Archives",
+    "url": "http://www.wvculture.org/history/archivesindex.aspx",
+    "address": "The Cultural Center, 1900 Kanawha Boulevard East, Charleston, WV 25305-0300",
+    "phone": "(304) 558-0230"
+   }
+  },
+  "WI": {
+   "name": "Wisconsin",
+   "slug": "wisconsin",
+   "cdc": "wisconsin",
+   "fs": 79,
+   "archive": {
+    "name": "Wisconsin Historical Society Library-Archives",
+    "url": "https://wisconsinhistory.org/Records/Article/CS15325",
+    "address": "816 State Street, Madison, WI 53706",
+    "phone": "(608) 264-6460"
+   }
+  },
+  "WY": {
+   "name": "Wyoming",
+   "slug": "wyoming",
+   "cdc": "wyoming",
+   "fs": 38,
+   "archive": {
+    "name": "Wyoming State Archives",
+    "url": "http://wyoarchives.state.wy.us/",
+    "address": "Barrett Building, 2301 Central Avenue, Cheyenne, WY 82002",
+    "phone": "(307) 777-7826"
+   }
+  }
+ }
+}
