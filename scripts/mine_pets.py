@@ -26,8 +26,8 @@ OUT = os.path.join(ROOT, "_build", "pets", "orgs")
 SUMMARY = os.path.join(ROOT, "_build", "pets", "summary.json")
 BMF_URL = "https://www.irs.gov/pub/irs-soi/eo_{}.csv"
 BMF_PAGE = "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf"
-CENSUS_URL = "https://geocoding.geo.census.gov/geocoder/geographies/addressbatch"
-BATCH = 1000
+CENSUS_URL = "https://geocoding.geo.census.gov/geocoder/locations/addressbatch"
+BATCH = 400
 GEOCODE_MINUTES = int(os.environ.get("GEOCODE_MINUTES", "75"))
 POP_CSV = "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/state/totals/NST-EST2024-ALLDATA.csv"
 POP_URL = "https://api.census.gov/data/2024/pep/charv?get=NAME,POP&for=state:*&YEAR=2024"
@@ -99,21 +99,21 @@ def keep(row):
 
 
 def geocode(rows):
-    """rows: [(ein, street, city, state, zip)] -> {ein: result}. Census allows 10,000 per batch; smaller batches
+    """rows: [(ein, street, city, state, zip)] -> {ein: result}. Census allows 10,000 per batch, but its gateway gives up after about 80 seconds, so small batches
     finish before the gateway times out."""
     out, started, fails = {}, time.time(), 0
     for i in range(0, len(rows), BATCH):
         if time.time() - started > GEOCODE_MINUTES * 60:
             print(f"  geocoder: stopping at {i} of {len(rows)} after {GEOCODE_MINUTES} minutes; the next run continues", flush=True)
             break
-        if fails >= 3:
-            print("  geocoder: three batches in a row failed; stopping, the next run tries again", flush=True)
+        if fails >= 6:
+            print("  geocoder: six batches in a row failed; stopping, the next run tries again", flush=True)
             break
         buf = io.StringIO()
         csv.writer(buf).writerows(rows[i:i + BATCH])
         boundary = uuid.uuid4().hex
         body = io.BytesIO()
-        for name, val in (("benchmark", "Public_AR_Current"), ("vintage", "Current_Current")):
+        for name, val in (("benchmark", "Public_AR_Current"),):
             body.write(f'--{boundary}\r\nContent-Disposition: form-data; name="{name}"\r\n\r\n{val}\r\n'.encode())
         body.write(f'--{boundary}\r\nContent-Disposition: form-data; name="addressFile"; filename="a.csv"\r\nContent-Type: text/csv\r\n\r\n'.encode())
         body.write(buf.getvalue().encode("utf-8") + f"\r\n--{boundary}--\r\n".encode())
@@ -143,7 +143,7 @@ def geocode(rows):
                 res.update(type=f[3], matched=f[4], lat=round(lat, 6), lon=round(lon, 6), tiger_line_id=f[6], side=f[7])
                 if len(f) >= 12:
                     res.update(state_fips=f[8], county_fips=f[9], tract=f[10], block=f[11])
-            res.update(benchmark="Public_AR_Current", vintage="Current_Current", read=TODAY)
+            res.update(benchmark="Public_AR_Current", read=TODAY)
             out[f[0]] = res
         print(f"  geocoded batch {i}: {len(out)} answers so far", flush=True)
     return out
