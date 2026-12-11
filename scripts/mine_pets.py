@@ -28,6 +28,7 @@ BMF_URL = "https://www.irs.gov/pub/irs-soi/eo_{}.csv"
 BMF_PAGE = "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf"
 CENSUS_URL = "https://geocoding.geo.census.gov/geocoder/geographies/addressbatch"
 BATCH = 1000
+GEOCODE_MINUTES = int(os.environ.get("GEOCODE_MINUTES", "75"))
 POP_CSV = "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/state/totals/NST-EST2024-ALLDATA.csv"
 POP_URL = "https://api.census.gov/data/2024/pep/charv?get=NAME,POP&for=state:*&YEAR=2024"
 POP_FALLBACK = "https://api.census.gov/data/2023/acs/acs1?get=NAME,B01003_001E&for=state:*"
@@ -52,6 +53,9 @@ NAME_KEEP = re.compile(
     r"|\b(DOG|DOGS|CAT|CATS|PET|PETS|K9|K-9|CANINE|FELINE|KITTEN|KITTY|PUPPY|PUPPIES|PAW|PAWS) ?(RESCUE|SHELTER|PANTRY|FOOD BANK|ADOPTION|SANCTUARY)"
     r"|PET (FOOD|PANTRY)|(SERVICE|GUIDE|ASSISTANCE|HEARING|SEEING EYE) DOGS?\b|SPAY|NEUTER|\bTNR\b|FERAL CAT|COMMUNITY CATS|K9S? FOR WARRIORS|CANINE COMPANIONS|VETDOGS")
 NAME_DROP = re.compile(r"WILDLIFE|\bZOO\b|AQUARIUM|FISH AND GAME|\bHUNT(ING|ERS?)?\b|DUCKS UNLIMITED|TROUT|AUDUBON|BIRD|RAPTOR|4-H|KENNEL CLUB|BREEDERS")
+
+# Never pets, whatever the NTEE code says.
+NAME_NEVER = re.compile(r"\bZOO\b|ZOOLOGICAL|AQUARIUM|AUDUBON|NATURE CENTER|RAPTOR|FISH AND GAME|\bHUNT(ING|ERS?)?\b|DUCKS UNLIMITED|TROUT")
 
 KINDS = [  # (tag, pattern on the name), first match wins; NTEE codes fill in when the name says nothing
     ("service_dog", r"SERVICE DOG|GUIDE DOG|ASSISTANCE DOG|HEARING DOG|SEEING EYE|CANINE COMPANIONS|\bVETDOGS\b|K9S? FOR WARRIORS|PAWS FOR"),
@@ -87,7 +91,7 @@ def kind_of(row):
 
 def keep(row):
     ntee, name = row.get("NTEE_CD", ""), row.get("NAME", "") + " " + row.get("SORT_NAME", "")
-    if NTEE_DROP.match(ntee):
+    if NTEE_DROP.match(ntee) or NAME_NEVER.search(name):
         return False
     if NTEE_KEEP.match(ntee):
         return True
@@ -97,8 +101,14 @@ def keep(row):
 def geocode(rows):
     """rows: [(ein, street, city, state, zip)] -> {ein: result}. Census allows 10,000 per batch; smaller batches
     finish before the gateway times out."""
-    out = {}
+    out, started, fails = {}, time.time(), 0
     for i in range(0, len(rows), BATCH):
+        if time.time() - started > GEOCODE_MINUTES * 60:
+            print(f"  geocoder: stopping at {i} of {len(rows)} after {GEOCODE_MINUTES} minutes; the next run continues", flush=True)
+            break
+        if fails >= 3:
+            print("  geocoder: three batches in a row failed; stopping, the next run tries again", flush=True)
+            break
         buf = io.StringIO()
         csv.writer(buf).writerows(rows[i:i + BATCH])
         boundary = uuid.uuid4().hex
@@ -121,7 +131,9 @@ def geocode(rows):
                 print(f"  geocoder batch {i}: {type(e).__name__} {e}, retry", flush=True)
                 time.sleep(20)
         if text is None:
+            fails += 1
             continue
+        fails = 0
         for f in csv.reader(io.StringIO(text)):
             if not f:
                 continue
