@@ -1,0 +1,37 @@
+# Puts map pins on the occult directory (occult/map.html): geocodes new street addresses in _build/occult/places.json
+# with the Census geocoder, rebuilds the site and commits. A run with nothing new ends in seconds.
+name: Geocode occult places
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['_build/occult/places.json', 'scripts/geocode_occult.py', '.github/workflows/geocode-occult.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: geocode-occult
+  cancel-in-progress: false
+
+jobs:
+  geocode:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Geocode, rebuild and commit
+        run: |
+          python3 scripts/geocode_occult.py
+          git diff --quiet -- _build/occult/places.json && { echo "Nothing new."; exit 0; }
+          python3 _build/build.py
+          git add -A
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -q -m 'Add map pins to the occult directory'
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1

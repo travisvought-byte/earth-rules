@@ -164,6 +164,8 @@ def build(page, ic, ext, checked, tiles, URLS):
         if b["find"]:
             find = tiles([(u, "map_pin", _esc(t.split(" (")[0])[:60], "Opens their finder", "tile-calm") for u, t in b["find"]])
             find += "<p>These finders are run by the groups themselves or by free directories. Earth Rules doesn't check every listing.</p>"
+            if b["slug"] == "paganism":
+                find += '<p>See also the <a href="{P}occult/map.html">map of Pagan churches, groves, festivals and shops</a>, and <a href="{P}occult/witchcraft.html">how modern witchcraft works and what critics say</a>.</p>'
         else:
             find = "<p>There's no single group or place for this. Many people find others who think the same way through friends, books or local meetups.</p>"
         body = f"""<p class="lead2">{_esc(b["line"])}</p>

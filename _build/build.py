@@ -55,6 +55,8 @@ import business
 PAGE_ICONS.update(business.page_icons())
 import ai
 PAGE_ICONS.update(ai.page_icons())
+import occult
+PAGE_ICONS.update(occult.page_icons())
 PAGE_ICONS.update({_fc.page_path(s): "map_pin" for s in _fc.CARDS if s != "united-states"})
 
 def ic(name):
@@ -199,6 +201,7 @@ home = f"""
 {men.front_door(ic)}
 {business.front_door(ic)}
 {ai.front_door(ic)}
+{occult.front_door(ic)}
 <p class="lead2">Tap a picture.</p>
 {"".join(f'<section aria-labelledby="tg{n}"><h2 id="tg{n}">{g}</h2>{tiles(t)}</section>' for n, (g, t) in enumerate(TILE_GROUPS))}
 {made_for_you("mfy-h")}
@@ -500,6 +503,7 @@ men.build(page, ic, ext, checklist, tiles, URLS)
 business.build(page, ic, ext, checklist, tiles, URLS)
 counseling.build(page, ic, ext, checklist, tiles, URLS)
 ai.build(page, ic, ext, checklist, tiles, URLS)
+occult.build(page, ic, ext, checklist, tiles, URLS)
 import places
 places.build(page, ic, ext, checklist, checked, tiles, URLS)
 import factcards

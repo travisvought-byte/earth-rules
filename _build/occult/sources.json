@@ -1,0 +1,764 @@
+{
+ "pew_astro": {
+  "url": "https://www.pewresearch.org/religion/2025/05/21/3-in-10-americans-consult-astrology-tarot-cards-or-fortune-tellers/",
+  "title": "Pew Research Center: 3 in 10 Americans consult astrology, tarot cards or fortune tellers (May 21, 2025)",
+  "facts": [
+   "Survey fall 2024, 9,593 U.S. adults",
+   "30% consult astrology/horoscope, tarot or a fortune teller at least once a year",
+   "Astrology/horoscope 28%; tarot 11%; fortune teller 6% at least yearly",
+   "37% of women consult astrology yearly, 46% of women 18-49",
+   "Tarot: nearly a quarter of adults 18-29 vs 6% of 50-64 and 3% of 65+",
+   "Fortune teller: 14% of under-30s vs 2% of 65+",
+   "27% believe in astrology (29% in 2017); women 35%, men 18%",
+   "20% mostly do it just for fun; 10% mostly because they believe it gives helpful insights",
+   "1% rely a lot on it for major life decisions; 5% rely a little"
+  ],
+  "quote": "30% of U.S. adults say they consult astrology (or a horoscope), tarot cards or a fortune teller at least once a year",
+  "primary": true
+ },
+ "pew_newage": {
+  "url": "https://www.pewresearch.org/short-reads/2018/10/01/new-age-beliefs-common-among-both-religious-and-nonreligious-americans/",
+  "title": "Pew Research Center: 'New Age' beliefs common among both religious and nonreligious Americans (Oct 1, 2018)",
+  "facts": [
+   "33% believe in reincarnation",
+   "29% believe in astrology",
+   "About four-in-ten believe in psychics",
+   "About four-in-ten believe spiritual energy can be located in physical objects like mountains or trees",
+   "Roughly six-in-ten U.S. adults hold at least one of these four beliefs",
+   "Six-in-ten Christians hold at least one, from 47% of evangelical Protestants to about seven-in-ten Catholics",
+   "22% of atheists, 56% of agnostics, about eight-in-ten 'nothing in particular' hold at least one"
+  ],
+  "quote": "Overall, roughly six-in-ten American adults accept at least one of these New Age beliefs.",
+  "primary": true
+ },
+ "pagan_count": {
+  "url": "https://wildhunt.org/2019/01/estimating-growing-number-of-us-pagans.html",
+  "title": "The Wild Hunt (Sean McShee): Estimating growing number of US Pagans (Jan 9, 2019)",
+  "facts": [
+   "ARIS 2008 data (via 2012 Statistical Abstract of the US, Table 75): about 340,000 identified as Pagan and about 342,000 as Wiccan, combined 682,000",
+   "ARIS reported a 148.9% increase in Pagan and Wiccan identification from 2001 to 2008; ARIS stopped collecting this after 2008",
+   "Pew 2014 Religious Landscape Study: about 0.3% identified as Pagan or Wiccan (article also contains a conflicting 0.03% figure)",
+   "Pew reports percentages only, not numerical size",
+   "A 2018 Quartz claim of 1-1.5 million (0.4%) has an unclear basis; Pew's RLS doesn't support the claim that Pagans outnumber Presbyterians or Episcopalians"
+  ],
+  "primary": false,
+  "also": {
+   "url": "https://www.pewresearch.org/religion/2025/02/26/decline-of-christianity-in-the-us-has-slowed-may-have-leveled-off/",
+   "title": "Pew Research Center: Religious Landscape Study 2023-24 (Feb 26, 2025)",
+   "facts": [
+    "Survey July 17, 2023 - March 4, 2024; 36,908 respondents",
+    "0.7% of U.S. adults identify with New Age groups (within 1.9% 'something else'); report text read did not break out Pagan/Wiccan separately"
+   ],
+   "primary": true
+  }
+ },
+ "gallup_paranormal": {
+  "url": "https://news.gallup.com/poll/16915/three-four-americans-believe-paranormal.aspx",
+  "title": "Gallup (David W. Moore): Three in Four Americans Believe in Paranormal (June 16, 2005)",
+  "facts": [
+   "Poll June 6-8, 2005",
+   "73% believe in at least one paranormal item",
+   "Astrology 25%; witches 21%; psychic or spiritual healing 55%; ESP 41%; haunted houses 37%; ghosts 32%; telepathy 31%; clairvoyance 26%; communicating with the dead 21%; reincarnation 20%; channeling 9%"
+  ],
+  "quote": "Three in Four Americans Believe in Paranormal",
+  "primary": true
+ },
+ "carlson": {
+  "url": "https://escholarship.org/content/qt0b40b045/qt0b40b045_noSplash_aa3bf76a6b22470b8665af02a57d27ae.pdf",
+  "title": "Lawrence Berkeley Laboratory report LBL-20480 (Shawn Carlson), preprint submitted to Nature (Apr 1983); published as 'A double-blind test of astrology', Nature 318:419 (Dec 1985), doi 10.1038/318419a0",
+  "facts": [
+   "Tested whether natal charts can accurately describe personality traits, double-blind",
+   "Part 2: 28 astrologers matched each natal chart to one of three California Psychological Inventory (CPI) profiles (subject's own plus two random); 116 usable subjects",
+   "Chance = 1 in 3; astrologers had predicted at least 1 in 2",
+   "Astrologers chose the correct CPI first 34% of the time, consistent with chance, 3.3 standard deviations below their predicted 50%",
+   "Astrologers' confidence ratings did not predict correct matches",
+   "Part 1: subjects could not reliably pick their own chart interpretation out of three",
+   "Note: figures read from the LBL preprint; Nature abstract page (ADS) confirms title, journal, volume, date: https://ui.adsabs.harvard.edu/abs/1985Natur.318..419C/abstract"
+  ],
+  "quote": "The experiment clearly refutes the astrological hypothesis.",
+  "primary": true
+ },
+ "dean_kelly": {
+  "url": "https://www.ingentaconnect.com/content/imp/jcs/2003/00000010/f0020006/art00010",
+  "title": "Journal of Consciousness Studies (Ingenta abstract): Is Astrology Relevant to Consciousness and Psi? (Dean & Kelly, 2003)",
+  "facts": [
+   "Meta-analysis of more than forty controlled studies: astrologers performed no better than chance, even on basic tasks like predicting extraversion",
+   "Astrologers claiming psychic ability performed no better than those who didn't",
+   "Large-scale test of 'time twins' (people born less than five minutes apart) found no hint of the similarities astrology predicts",
+   "Abstract estimates roughly 1 in 10,000 people in Western countries practise or seriously study astrology",
+   "Abstract page did not show number of subjects/variables (commonly cited as ~2,000 people, 110 variables, but not confirmed on page read)"
+  ],
+  "quote": "no hint of the similarities predicted by astrology",
+  "primary": true
+ },
+ "forer": {
+  "url": "https://skepdic.com/forer.html",
+  "title": "The Skeptic's Dictionary (Robert Todd Carroll): Forer effect",
+  "facts": [
+   "Forer gave a personality test to his students, ignored their answers, and gave each the same evaluation",
+   "Rated on 0-5 scale (5 = excellent); class average 4.26",
+   "Statements taken from a newsstand astrology column/book",
+   "Citation: Forer, B. R. (1949). The Fallacy of Personal Validation: A Classroom Demonstration of Gullibility. Journal of Abnormal (and Social) Psychology 44:118-123",
+   "Original paper text (copy at raggeduniversity.co.uk PDF): 39 students received the sketches; scale zero (poor) to five (perfect); statements 'came largely from a news-stand astrology book'"
+  ],
+  "quote": "These statements came largely from a news-stand astrology book.",
+  "primary": false,
+  "also_url": "https://raggeduniversity.co.uk/wp-content/uploads/2025/01/10.1037_h0059240.pdf"
+ },
+ "nasa_zodiac": {
+  "url": "https://nasa.tumblr.com/post/150688852794/zodiac",
+  "title": "NASA (official Tumblr): Constellations and the Calendar (Sep 20, 2016)",
+  "facts": [
+   "NASA did not change any zodiac signs; it 'just did the math'",
+   "Astrology is not considered a science; astronomy is the scientific study of space",
+   "Over 3,000 years ago the Babylonians divided the zodiac into 12 equal parts to match their 12-month calendar",
+   "Babylonian lore had 13 zodiac constellations; they left out Ophiuchus",
+   "Sun spends about 45 days in Virgo and about 7 in Scorpius",
+   "Earth's axis wobbles, so the sky has shifted; July 23-Aug 22 birthdays no longer fall under Leo"
+  ],
+  "quote": "Here at NASA, we study astronomy, not astrology.",
+  "primary": true,
+  "note": "Reached via NASA short link go.nasa.gov/3gZnBwK"
+ },
+ "tarot_study": {
+  "url": "https://pubmed.ncbi.nlm.nih.gov/3360083/",
+  "title": "Experientia 44(4):326-32: The cold reading technique (D. L. Dutton, Apr 15, 1988), PubMed abstract",
+  "facts": [
+   "Many people's belief in the paranormal comes from sessions with astrologers, palm readers, aura and Tarot readers, and spirit mediums",
+   "Cold reading: the reader makes calculated guesses about a client's background and problems and adjusts to the client's reactions, producing an impression of uniquely accurate insight",
+   "Relies first on the Barnum effect: people embrace generalized personality descriptions as their own",
+   "Suggests research into the degree to which cold readers may have convinced themselves they have psychic abilities"
+  ],
+  "quote": "a process in which a reader makes calculated guesses about a client's background and problems",
+  "primary": true,
+  "author_confirmed_at": "https://link.springer.com/article/10.1007/BF01961271"
+ },
+ "tarot_therapy": {
+  "url": "https://dspace.library.uvic.ca/items/934ab6a7-fdd3-40fc-a475-093daecf52f5/full",
+  "title": "University of Victoria (M.A. thesis, Gigi Michelle Hofer): Tarot cards: an investigation of their benefit as a tool for self reflection (2009)",
+  "facts": [
+   "Qualitative heuristic study of four women who used tarot regularly for self-reflection",
+   "Participants used tarot to gain insight into current situations and consider action plans",
+   "Relied on it most in difficult times; it offered comfort and a sense of underlying order",
+   "Author concluded these uses support tarot in therapy for gaining new perspectives and identifying wishes or goals",
+   "Small sample; a master's thesis, not a controlled trial"
+  ],
+  "primary": true,
+  "also": {
+   "url": "https://psychcentral.com/health/using-tarot-in-psychotherapy",
+   "title": "Psych Central (Jenna Fletcher, medically reviewed by Debra Sullivan PhD): Using tarot in psychotherapy (updated Nov 14, 2024)",
+   "facts": [
+    "Vague statements can prompt reflection and help people think differently about their circumstances",
+    "Tarot may support mental health in certain circumstances when used ethically alongside therapy",
+    "Research is limited; excessive use may be addictive-like; for-profit readings making big claims about the future should be avoided"
+   ],
+   "quote": "There are no certifications or formal requirements for tarot readings as a complementary therapy.",
+   "primary": false
+  }
+ },
+ "tarot_history": {
+  "url": "https://www.metmuseum.org/perspectives/tarot-2",
+  "title": "The Metropolitan Museum of Art (Tim Husband): Before Fortune-Telling: The History and Structure of Tarot Cards (Apr 8, 2016)",
+  "facts": [
+   "Earliest references to tarot date to the 1440s-1450s in Venice, Milan, Florence and Urbino",
+   "Tarot used the standard Italian suits (56 cards) plus a fool and 21 figural trump cards (tarocchi)",
+   "Visconti Tarot likely made before 1447 for Filippo Maria Visconti; Visconti-Sforza Tarot ca. 1450, probably for Francesco Sforza",
+   "The association of tarot with fortune-telling and the occult emerged only in the 19th century"
+  ],
+  "quote": "The present-day association of tarot with fortune-telling and the occult gained currency only in the 19th century.",
+  "primary": true,
+  "also": [
+   {
+    "url": "https://www.themorgan.org/print/186226",
+    "title": "The Morgan Library & Museum: Visconti-Sforza Tarot Cards",
+    "facts": [
+     "Most of the deck illuminated in Milan around 1450; three replacement cards around 1480",
+     "Morgan holds 35 cards; Accademia Carrara (Bergamo) 26; Colleoni family 13",
+     "Cards were used in a normal card game enjoyed by the nobility",
+     "Astrological/occult use stemmed from misinformation published by Antoine Court de Gebelin in 1781"
+    ],
+    "quote": "were used in a normal card game enjoyed by the nobility",
+    "primary": true
+   },
+   {
+    "url": "https://www.vam.ac.uk/articles/tarot-cards",
+    "title": "Victoria and Albert Museum: Tarot cards",
+    "facts": [
+     "Tarot entered Europe in the 15th century, most likely through Venice; a trick-taking/trump game of Renaissance nobles",
+     "In the 1770s Etteilla (Jean-Baptiste Alliette) created the first deck made specifically for divination",
+     "By the 1780s several writers linked tarot to Egypt, a claim that remains unproven",
+     "Hermetic Order of the Golden Dawn formed two years after Waite's 1886 English translation of Levi",
+     "Rider-Waite-Smith deck first published 1909, designed by Pamela Colman Smith with Waite's instructions for the Major Arcana (captions say first printed 1910)"
+    ],
+    "quote": "It was the first deck to have fully illustrated pip cards which could be read intuitively.",
+    "primary": true
+   },
+   {
+    "url": "https://www.britannica.com/topic/The-Book-of-Thoth",
+    "title": "Britannica: The Book of Thoth",
+    "facts": [
+     "Crowley's The Book of Thoth (1944) interprets a new tarot deck called the Thoth, designed with artist Frieda Harris"
+    ],
+    "primary": false
+   }
+  ]
+ },
+ "wicca_history": {
+  "url": "https://www.gresham.ac.uk/sites/default/files/transcript/2025-04-28_1425_Hutton-T.pdf",
+  "title": "Gresham College (Prof. Ronald Hutton): Modern Pagan Witchcraft, lecture transcript (May 14, 2025)",
+  "facts": [
+   "Gardner claimed in 1951 that the pagan witch religion had survived in secret and that he had been initiated into a coven in 1939",
+   "No evidence has confirmed that coven; Gardner remains the only known source for his religion, which kept evolving through the 1950s",
+   "Historians from the 1970s showed accused witches had not practised a surviving pagan religion",
+   "Hutton calls modern Wicca a new religion, 'a viable and successful new one'"
+  ],
+  "quote": "a viable and successful new one especially well-suited to radical late modernity",
+  "primary": true,
+  "also": [
+   {
+    "url": "https://www.open.edu/openlearn/history-the-arts/a-spiritual-revolution-wicca-and-religious-change-the-1960s/content-section-3.1",
+    "title": "The Open University (OpenLearn): A spiritual revolution? Wicca and religious change in the 1960s, section 3.1",
+    "facts": [
+     "Gardner published Witchcraft Today in 1954, three years after the Witchcraft Act was repealed",
+     "Book recounted his initiation by Dorothy Clutterbuck; foreword by anthropologist Margaret Murray",
+     "Presented Wicca as a Goddess-worshipping religion surviving in secret since before Christianity reached Britain",
+     "Murray's 1921 'witch-cult' theory is described as now-discredited",
+     "Doreen Valiente broke with Gardner and founded her own coven in 1957; Gardner died in 1964"
+    ],
+    "primary": false
+   },
+   {
+    "url": "https://www.publishersweekly.com/9780198207443",
+    "title": "Publishers Weekly: review of Ronald Hutton, The Triumph of the Moon: A History of Modern Pagan Witchcraft (Oxford University Press, ISBN 9780198207443)",
+    "facts": [
+     "Hutton argues 19th- and early 20th-century scholars, novelists and poets who revived Pan and the Goddess shaped Gardner's system more than any ancient tradition"
+    ],
+    "quote": "It will remain the standard for many years to come.",
+    "primary": false
+   }
+  ]
+ },
+ "hutton_insider": {
+  "url": "https://www.christianitytoday.com/2004/01/invention-of-modern-witchcraft/",
+  "title": "Christianity Today / Books & Culture (Irving Hexham): The Invention of Modern Witchcraft, review of Hutton (2004)",
+  "facts": [
+   "Reports many educated neopagan leaders accept their religion is new and that the 'burning times' story is a modern invention",
+   "Says Hutton finds most Wiccans practise a sincere nature religion"
+  ],
+  "quote": "many educated neopagan leaders now accept that their religion is a new religion",
+  "primary": false,
+  "also": {
+   "url": "https://patheos.com/resources/additional-resources/2011/02/revisiting-the-moon-an-interview-with-ben-whitmore-star-foster-02-08-2011",
+   "title": "Patheos (Star Foster): Revisiting the Moon: An Interview with Ben Whitmore (Feb 8, 2011)",
+   "facts": [
+    "Ben Whitmore, an Alexandrian Wiccan High Priest in New Zealand, wrote Trials of the Moon: Reopening the Case for Historical Witchcraft",
+    "Argues Hutton's book contains errors and closes off lines of inquiry too early",
+    "Says some Pagans treated Hutton's book as beyond criticism and met his questioning with condescension"
+   ],
+   "primary": true,
+   "note": "Shows inside debate: some Pagans accept Hutton, some dispute him"
+  }
+ },
+ "witch_trials": {
+  "url": "https://www.smithsonianmag.com/history-archaeology/brief-salem.html",
+  "title": "Smithsonian Magazine (Jess Blumberg): A Brief History of the Salem Witch Trials (Oct 23, 2007, updated Oct 24, 2022)",
+  "facts": [
+   "More than 200 people were accused of practicing witchcraft",
+   "20 executed: 19 hanged on Gallows Hill plus Giles Corey, 71, crushed with heavy stones in September 1692 after refusing to submit to trial",
+   "At least five accused died in jail",
+   "Court of Oyer and Terminer set up May 27, 1692; first hanging (Bridget Bishop) June 10, 1692; court dissolved Oct 29, 1692",
+   "By May 1693 Gov. Phips pardoned all imprisoned on witchcraft charges; 1711 bill restored many of the accused's good names"
+  ],
+  "quote": "More than 200 people were accused of practicing witchcraft",
+  "primary": false,
+  "also": {
+   "url": "https://daily.jstor.org/where-witch-hunts-began",
+   "title": "JSTOR Daily (Livia Gershon): Where Witch Hunts Began (June 23, 2018, modified June 9, 2025)",
+   "facts": [
+    "European witch hunts resulted in the execution of 25,000 to 60,000 people, most of them women, between the 14th and 17th centuries",
+    "Editor's note: the count was changed to reflect more recent scholarship",
+    "Cites Nachman Ben-Yehuda, American Journal of Sociology 86(1), July 1980"
+   ],
+   "quote": "resulting in the execution of 25,000 to 60,000 people, most of them women, between the fourteenth and seventeenth centuries",
+   "primary": false
+  }
+ },
+ "golden_dawn": {
+  "url": "https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/golden-dawn-hermetic-order",
+  "title": "Encyclopedia of Occultism and Parapsychology (via Encyclopedia.com): Golden Dawn, Hermetic Order of the",
+  "facts": [
+   "William Wynn Westcott found a cipher manuscript in 1887; with S. L. MacGregor Mathers and W. R. Woodman founded the Isis-Urania Temple in London in 1888",
+   "Anna Sprengel, the German adept whose authorization Westcott cited, may not have existed",
+   "Ten-grade system based on Kabbalistic symbolism; ritual magic, occultism, mysticism",
+   "Members included W. B. Yeats, Florence Farr, Aleister Crowley, A. E. Waite, Israel Regardie, Arthur Machen, Algernon Blackwood",
+   "Crowley joined Nov 1898, tried to take over the London lodge in 1900 and was expelled; founded his own order, the A.A., in 1905"
+  ],
+  "quote": "a rather complicated Freemasonry embroidered with occult symbolism",
+  "primary": false,
+  "also": [
+   {
+    "url": "https://blog.oup.com/2014/08/aleister-crowley-thelema/",
+    "title": "OUPblog, Oxford University Press (Alyssa Bender): Aleister Crowley and Thelema (Aug 12, 2014)",
+    "facts": [
+     "In spring 1904 on honeymoon in Cairo Crowley received Liber AL vel Legis (The Book of the Law): 220 verses, three chapters",
+     "Names Crowley as prophet of Thelema; first dictum 'Do what thou wilt shall be the whole of the Law'"
+    ],
+    "primary": false
+   },
+   {
+    "url": "https://gnarledoak.oto-usa.org/faq",
+    "title": "Gnarled Oak Lodge, O.T.O. (U.S. Grand Lodge body): FAQ",
+    "facts": [
+     "Describes O.T.O. as a religious organization and magical fraternity, and says it is not a cult",
+     "O.T.O. makes no claims to be Satanic or anti-Christian; calls itself pro-Thelema",
+     "Thelema founded when Crowley received the Book of the Law in 1904",
+     "Membership fees nominal: less than $50 per year in the lower degrees"
+    ],
+    "quote": "O.T.O. makes no claims or representations to be either Satanic or anti-Christian.",
+    "primary": true
+   },
+   {
+    "url": "https://oto-usa.org/",
+    "title": "U.S. Grand Lodge, Ordo Templi Orientis: home page",
+    "facts": [
+     "O.T.O. is a Thelemic order with two rites: Mysteria Mystica Maxima (initiatory) and Ecclesia Gnostica Catholica (ecclesiastical; Gnostic Mass)",
+     "Calls itself the first of the great Old Aeon orders to accept The Book of the Law"
+    ],
+    "primary": true
+   }
+  ]
+ },
+ "satanism": {
+  "url": "https://churchofsatan.com/faq-fundamental-beliefs/",
+  "title": "Church of Satan: F.A.Q. Fundamental Beliefs",
+  "facts": [
+   "Satanists don't worship the Devil; they reject belief in gods and supernatural beings",
+   "Satan is a symbol of pride, self-determination and independence",
+   "Calls LaVey the first to define Satanism as a philosophy grounded in atheism"
+  ],
+  "quote": "We do not believe in Satan as a being or person.",
+  "primary": true,
+  "also": [
+   {
+    "url": "https://thesatanictemple.com/pages/faq",
+    "title": "The Satanic Temple: FAQ",
+    "facts": [
+     "Does not worship Satan or believe in Satan or the supernatural; Satan is a symbol of rebellion against arbitrary authority and independent inquiry",
+     "Says it is the only Satanic religious organization recognized as a church by the IRS and federal courts",
+     "Seven tenets: compassion and empathy, pursuit of justice, bodily autonomy, respecting others' freedoms including to offend, beliefs conforming to science, acknowledging fallibility and repairing harm, compassion/wisdom/justice over the written word"
+    ],
+    "quote": "No, nor do we believe in the existence of Satan or the supernatural.",
+    "primary": true
+   },
+   {
+    "url": "https://www.history.com/articles/satanism",
+    "title": "HISTORY.com Editors: Satanism",
+    "facts": [
+     "Church of Satan formalized April 30, 1966 by Anton LaVey; The Satanic Bible published 1969",
+     "After LaVey died in 1997, Blanche Barton led; Peter H. Gilmore high priest since 2001; Temple of Set split off in 1975 (Michael Aquino)",
+     "The Satanic Temple, co-founded by Lucien Greaves and Malcolm Jarry, first gained attention in 2013 with a satirical rally for Florida Gov. Rick Scott",
+     "TST: non-theistic, activism on church-state separation, religious equality, reproductive rights; Baphomet statue campaigns Oklahoma (2015), Arkansas (2018)",
+     "TST opened in Salem MA 2016; recognized as a religion with tax-exempt status in 2019"
+    ],
+    "primary": false
+   }
+  ]
+ },
+ "tst_inside": {
+  "url": "https://www.salon.com/2018/08/28/can-the-satanic-temple-survive-its-civil-war",
+  "title": "Salon (Gwenda Bond): Can the Satanic Temple survive its 'civil war'? (Aug 28, 2018)",
+  "facts": [
+   "Co-founder Lucien Greaves hired attorney Marc Randazza (who had defended Alex Jones and the Daily Stormer founder), reportedly pro bono",
+   "Los Angeles and Portland chapters cut ties with TST; the co-head of the New York chapter resigned",
+   "Critics also alleged most of TST's leadership are white men despite inclusive ideals",
+   "Builds on Jezebel reporting by Anna Merlan"
+  ],
+  "primary": false,
+  "also_url": "https://jezebel.com/the-satanic-temple-is-engulfed-in-a-civil-war-over-a-de-1828130997"
+ },
+ "hoodoo": {
+  "url": "https://www.nps.gov/articles/000/hoodoo-in-st-louis-an-african-american-religious-tradition.htm",
+  "title": "National Park Service: Hoodoo in St. Louis: An African American Religious Tradition (updated Nov 23, 2021)",
+  "facts": [
+   "Hoodoo, also called root work and conjure, is a spiritual religious tradition created by enslaved African Americans",
+   "Inspired by Central and West African religions including Yoruba, Vodun and Bantu-Kongo traditions",
+   "Practices include herbal healing, honoring ancestors, divination and protective charms",
+   "Enslaved Africans were often forced to become Christians; African practices blended with Christianity (Afro-Christianity)",
+   "Distinct from Vodou, though the terms overlapped historically"
+  ],
+  "quote": "Hoodoo (not to be confused with Voudou) is a spiritual religious tradition",
+  "primary": true
+ },
+ "braucherei": {
+  "url": "https://glencairnmuseum.org/newsletter/2017/3/2/powwowing-in-pennsylvania",
+  "title": "Glencairn Museum News (Patrick J. Donmoyer, guest curator): Powwowing in Pennsylvania: Healing Rituals of the Dutch Country (Mar 9, 2017)",
+  "facts": [
+   "Powwowing (Braucherei) is a Pennsylvania Dutch tradition of ritual healing mixing Christian prayers, gestures and everyday objects",
+   "Heals people and livestock, protects against harm; mostly passed down orally",
+   "Practitioners are Braucher/Braucherin or 'powwow doctors'",
+   "Traced to 18th-century German-speaking immigrants (Lutheran, Reformed, Moravian, Anabaptist) and medieval Catholic devotion to saints",
+   "Examples: removing warts with a potato timed to the moon, stopping bleeding by reciting scripture",
+   "Most rituals include the sign of the cross and invocation of the Trinity; some clergy took part, others condemned it"
+  ],
+  "primary": false
+ },
+ "dettmer": {
+  "url": "https://law.justia.com/cases/federal/appellate-courts/F2/799/929/117777/",
+  "title": "Justia: Dettmer v. Landon, 799 F.2d 929 (4th Cir. 1986), opinion by Senior Judge Butzner",
+  "facts": [
+   "Fourth Circuit affirmed the district court's finding that the Church of Wicca's doctrine is a religion protected by the First Amendment",
+   "But reversed the injunction: prison security concerns about unsupervised candles, salt and incense were reasonable, so Dettmer did not get the ritual items"
+  ],
+  "quote": "the least restrictive means test is not an appropriate measure of a prisoner's first amendment rights.",
+  "primary": true
+ },
+ "va_pentacle": {
+  "url": "https://www.aclu.org/press-releases/veterans-win-right-post-religious-symbol-headstones",
+  "title": "ACLU press release: Veterans Win Right to Post Religious Symbol on Headstones (Apr 23, 2007)",
+  "facts": [
+   "VA agreed to add the Wiccan Pentacle to its approved emblems of belief and provide pentacle headstones to the families who sued",
+   "National Cemetery Administration had refused since the mid-1990s to act on Wiccan requests",
+   "VA had already approved 38 emblems of belief before the settlement"
+  ],
+  "quote": "Veterans who have served their country honorably should not have to worry that their faith will be ignored after death.",
+  "primary": true,
+  "also": {
+   "url": "https://www.au.org/the-latest/articles/pentacle-symbol-victory/",
+   "title": "Americans United for Separation of Church and State: Pentacle symbol victory (Apr 2007)",
+   "facts": [
+    "Settlement announced at the National Press Club on Apr 23, 2007",
+    "Plaintiffs included Roberta Stewart, widow of Sgt. Patrick D. Stewart (killed in Afghanistan, Sept 2005), plus Circle Sanctuary and Isis Invicta Military Mission",
+    "Suit filed Nov 13, 2006; VA had refused the pentacle on Stewart's marker at the Northern Nevada Veterans Memorial Cemetery"
+   ],
+   "primary": true
+  }
+ },
+ "fortune_law": {
+  "url": "https://nysenate.gov/legislation/laws/PEN/165.35",
+  "title": "New York State Senate: Penal Law Section 165.35 Fortune telling (read Dec 2026)",
+  "facts": [
+   "Offense: for a fee, claiming to tell fortunes, or claiming occult powers to answer questions or advise on personal matters, or to exorcise or influence evil spirits or curses",
+   "Exempts a show or exhibition solely for entertainment or amusement",
+   "Class B misdemeanor",
+   "Repeal bill S8682A (Sen. Kristen Gonzalez) in Senate Codes Committee; amended and recommitted Jan 29, 2026: https://www.nysenate.gov/legislation/bills/2025/S8682/amendment/A"
+  ],
+  "quote": "show or exhibition solely for the purpose of entertainment or amusement",
+  "primary": true,
+  "also": [
+   {
+    "url": "https://www.aclu.org/press-releases/marylands-high-court-strikes-down-montgomery-county-fortunetelling-ban-under-first",
+    "title": "ACLU press release: Maryland's High Court Strikes Down Montgomery County Fortunetelling Ban Under First Amendment (June 10, 2010)",
+    "facts": [
+     "Nick Nefedro sued in 2008 after the county denied him a fortunetelling business license",
+     "County law made accepting payment for fortunetelling an offense",
+     "Maryland Court of Appeals held fortunetelling for pay is fully protected speech, rejected the claim it is inherently fraudulent, struck down the ordinance",
+     "Fraud laws still apply where fraud occurs"
+    ],
+    "quote": "The County need not, and must not, enforce a law that unduly burdens protected speech to accomplish its goal.",
+    "primary": true,
+    "court_opinion": "https://www.mdcourts.gov/data/opinions/coa/2010/84a09.pdf (not fetched)"
+   },
+   {
+    "url": "https://kqed.org/news/11685360/why-do-san-francisco-psychics-need-permits-from-the-police",
+    "title": "KQED (Carly Severn): Why do San Francisco psychics need permits from the police? (Aug 9, 2018, updated Nov 21, 2023)",
+    "facts": [
+     "San Francisco requires police permits for fortunetellers: fee just under $350, background check, fingerprinting, public hearing",
+     "75 permits approved since 2003; rules took effect 2003 after more fraud complaints",
+     "Permit holders must post rates and give receipts",
+     "1985: California Supreme Court (Spiritual Psychic Science Church v. Azusa) ruled fortunetelling bans unconstitutional"
+    ],
+    "primary": false
+   }
+  ]
+ },
+ "ftc_psychic": {
+  "url": "https://www.ftc.gov/node/44374",
+  "title": "Federal Trade Commission: 'Miss Cleo' Promoters to Forgive Approximately $500 Million In Outstanding Consumer Charges and Pay an Additional $5 Million to Settle FTC Charges (Nov 14, 2002)",
+  "facts": [
+   "Access Resource Services Inc. and Psychic Readers Network Inc. ran the 'Miss Cleo' pay-per-call psychic lines",
+   "Settlement: forgive about $500 million in outstanding consumer charges, stop collection, pay $5 million",
+   "FTC alleged ads said readings were free, misrepresented costs, billed people for charges they didn't owe, made repeated calls and threatened credit reports"
+  ],
+  "quote": "companies that make a promise in an ad need to deliver on it.",
+  "primary": true,
+  "also": [
+   {
+    "url": "https://www.uspis.gov/news/scam-article/psychic-scam",
+    "title": "U.S. Postal Inspection Service: Psychic Scam (updated May 2, 2019)",
+    "facts": [
+     "Scammers promise to remove a bad luck curse, bring fortune or find a soulmate; victims pay more and more and the result never arrives",
+     "Warning signs: guarantees of health or wealth for a fee; requests for money or bank details; unclear or hidden ongoing fees"
+    ],
+    "quote": "Psychic scams deprive citizens of both money and emotional well-being.",
+    "primary": true
+   },
+   {
+    "url": "https://www.aarp.org/money/scams-fraud/psychic/",
+    "title": "AARP Fraud Resource Center: Psychic Scams (undated)",
+    "facts": [
+     "Scammers target people who are grieving, lonely or struggling",
+     "Escalating fees: new 'negativity' needing more paid rituals; threats of harm unless you pay; can reach thousands of dollars",
+     "Cites about 94,000 psychic businesses nationwide and IBISWorld estimate of over $2 billion a year in revenue"
+    ],
+    "quote": "Scam psychics prey on people who are grieving, lonely or struggling emotionally, physically or financially.",
+    "primary": false
+   }
+  ]
+ },
+ "psychic_fraud_case": {
+  "url": "https://www.justice.gov/usao-sdfl/pr/jury-convicts-defendant-25-million-fraud-scheme",
+  "title": "U.S. Attorney's Office, Southern District of Florida: Jury Convicts Defendant in $25 Million Fraud Scheme (Sept 26, 2013)",
+  "facts": [
+   "Rose Marks, 62, of Fort Lauderdale, found guilty on all 14 counts: mail and wire fraud conspiracy, mail fraud, wire fraud, money laundering, false tax returns",
+   "Marks and relatives posed as fortune tellers and spiritual advisers, claimed curses caused victims' illnesses and problems, took money and valuables to be 'sacrificed' and 'cleansed'",
+   "About $25 million from more than twenty victims",
+   "Eight relatives/co-defendants pleaded guilty"
+  ],
+  "quote": "In reality, however, these individuals defrauded more than twenty victims out of $25 million.",
+  "primary": true,
+  "also": {
+   "url": "https://www.foxnews.com/us/florida-psychic-gets-10-years-for-18m-fraud",
+   "title": "Fox News / Newser: Florida psychic gets 10 years for $18M fraud (Mar 4, 2014)",
+   "facts": [
+    "Sentenced March 3, 2014 to 10 years in prison (prosecutors sought at least 22); amount at sentencing $17.8 million",
+    "Bestselling author Jude Devereaux reportedly gave $12 million over 20 years"
+   ],
+   "primary": false
+  }
+ },
+ "catechism": {
+  "url": "https://www.vatican.va/archive/ENG0015/__P7E.HTM",
+  "title": "The Holy See: Catechism of the Catholic Church, paragraphs 2116-2117",
+  "facts": [
+   "2116: all forms of divination are to be rejected, including recourse to Satan or demons, conjuring the dead, horoscopes, astrology, palm reading, omens and lots, clairvoyance and mediums",
+   "Says these reflect a wish for power over time, history and people and conflict with reverence owed to God alone",
+   "2117: magic and sorcery, attempts to tame occult powers for oneself or over others, are gravely contrary to religion even for healing; worse if meant to harm or involving demons",
+   "Wearing charms is also reprehensible; spiritism often implies divination or magic and the Church warns against it"
+  ],
+  "quote": "All forms of divination are to be rejected",
+  "primary": true
+ },
+ "deut18": {
+  "url": "https://www.esv.org/verses/Deuteronomy%2018%3A10-12/",
+  "title": "ESV.org: Deuteronomy 18:10-12 (English Standard Version)",
+  "facts": [
+   "Forbids anyone who practices divination, tells fortunes, interprets omens, a sorcerer, charmer, medium, necromancer, or one who inquires of the dead",
+   "Verse 12 calls whoever does these things an abomination to the Lord"
+  ],
+  "quote": "anyone who practices divination or tells fortunes or interprets omens, or a sorcerer or a charmer",
+  "primary": true
+ },
+ "satanic_panic": {
+  "url": "https://www.ojp.gov/pdffiles1/Digitization/136592NCJRS.pdf",
+  "title": "U.S. Dept of Justice / FBI (Kenneth V. Lanning, Supervisory Special Agent, Behavioral Science Unit, NCAVC): Investigator's Guide to Allegations of 'Ritual' Child Abuse (Jan 1992), NCJ 136592",
+  "facts": [
+   "In none of the multidimensional child sex ring cases Lanning knew of were bodies of alleged murder victims found, despite major excavations (p. 18)",
+   "In none of the cases he knew of was any evidence of a well-organized satanic cult found (p. 19)",
+   "NCJRS abstract: the widespread existence of satanic/ritualistic abuse groups has never been documented; lists alternative explanations (mental disorders, traumatic memory, childhood fears, overzealous interveners, urban legends)"
+  ],
+  "quote": "in none of the cases of which I am aware has any evidence of a well-organized satanic cult been found.",
+  "primary": true,
+  "abstract_url": "https://www.ojp.gov/ncjrs/virtual-library/abstracts/investigators-guide-allegations-ritual-child-abuse"
+ },
+ "cult_def": {
+  "url": "https://www.britannica.com/topic/new-religious-movement",
+  "title": "Encyclopaedia Britannica (Murray Rubinstein): New religious movement",
+  "facts": [
+   "'New religious movement' is the generally accepted term for what is sometimes called, often pejoratively, a 'cult'"
+  ],
+  "quote": "the generally accepted term for what is sometimes called, often with pejorative connotations, a 'cult.'",
+  "primary": false,
+  "also": [
+   {
+    "url": "https://blogs.lse.ac.uk/religionglobalsociety/2024/05/the-c-word-why-are-academics-so-concerned-about-the-word-cult",
+    "title": "LSE Religion and Global Society blog (Aled Thomas and Edward Graham-Hyde): The C-word: why are academics so concerned about the word 'cult'? (May 2024)",
+    "facts": [
+     "There is no scholarly consensus on what 'cult' means",
+     "Labeling a group a cult often reflects the observer's perceptions and biases",
+     "Avoiding the term is about rigour, not endorsing groups; the term can still matter to survivors of spiritual abuse"
+    ],
+    "quote": "There is no scholarly consensus on what the term entails.",
+    "primary": false
+   },
+   {
+    "url": "https://freedomofmind.com/bite-model/",
+    "title": "Freedom of Mind Resource Center (Steven Hassan): BITE Model of Authoritarian Control",
+    "facts": [
+     "BITE = Behavior, Information, Thought and Emotional control",
+     "Hassan, a former member turned critic, uses it to identify authoritarian control in groups; not every group uses every category",
+     "Examples: deception, teaching distrust of critics and former members, installing phobias about leaving"
+    ],
+    "quote": "Steven Hassan developed the BITE Model© to describe cults' specific methods to recruit and maintain control over people.",
+    "primary": true
+   }
+  ]
+ },
+ "un_witchcraft": {
+  "url": "https://digitallibrary.un.org/record/3936009/files/A_HRC_RES_47_8-EN.pdf",
+  "title": "UN Human Rights Council: Resolution A/HRC/RES/47/8, Elimination of harmful practices related to accusations of witchcraft and ritual attacks (adopted July 12, 2021, without vote)",
+  "facts": [
+   "Concern for women, children, persons with disabilities, older persons and persons with albinism",
+   "Harms listed: killings, mutilation, burning, coerced trafficking, torture, stigmatization, social exclusion, forced displacement, often with impunity",
+   "Urges states to condemn and eliminate these practices while distinguishing them from lawful exercise of religion or belief, including for religious minorities",
+   "Asked the High Commissioner for an expert consultation and a study for the Council's 52nd session"
+  ],
+  "quote": "harmful practices amounting to human rights violations",
+  "primary": true,
+  "record_url": "https://digitallibrary.un.org/record/3936009"
+ },
+ "appropriation": {
+  "url": "https://fortune.com/2023/02/27/burning-sage-cultural-appropriation-native-american-walmart-anthropologie-pagan-scholar-anthropologist-religion/",
+  "title": "The Conversation, republished by Fortune (Helen A. Berger, Brandeis University): on white sage, Pagans and cultural appropriation (Feb 27, 2023)",
+  "facts": [
+   "White sage is sacred to several Native American tribes in the Southwest; some Pagans and New Age practitioners use it for purification",
+   "Demand is causing overharvesting and shortages, making it harder for Native Americans to get it for ceremonies",
+   "In the early 1990s Native spokespeople objected to outsiders' use of their culture as 'cultural strip mining'",
+   "Berger writes most Pagans then gave up sage for salt and water or rosemary; mass retail (Walmart, Anthropologie) brought it back to newcomers"
+  ],
+  "quote": "It would be both ironic and sad if in celebrating Mother Earth, Pagans helped to make a sacred herb extinct.",
+  "primary": false,
+  "also": {
+   "url": "https://pluralism.org/%E2%80%9Csanter%C3%ADa%E2%80%9D-the-lucumi-way",
+   "title": "The Pluralism Project, Harvard University: 'Santeria': La Regla de Ocha-Ifa and Lukumi",
+   "facts": [
+    "Afro-Caribbean tradition rooted in Yoruba religion, brought to Cuba by enslaved Africans; U.S. practitioners may number 250,000 to one million",
+    "Organized in Ile ('houses') led by a priestess or priest; new initiates (Iyawo) make a lifelong commitment to an Orisha and go through ritual seclusion; members are 'godchildren'",
+    "Many practitioners prefer 'Lukumi' or 'Ocha-Ifa' because 'Santeria' downplays African heritage"
+   ],
+   "quote": "Typically practiced in private ritual communities rather than public worship spaces",
+   "primary": false
+  }
+ },
+ "doreen_virtue": {
+  "url": "https://wildhunt.org/2017/09/doreen-virtues-conversion-to-christianity-sparks-debate.html",
+  "title": "The Wild Hunt (Renu Aldrich): Doreen Virtue's conversion to Christianity sparks debate (Sept 5, 2017)",
+  "facts": [
+   "Virtue, author of 50+ books plus angel oracle and tarot decks published by Hay House, ran Earth Angel certification programs",
+   "Baptized in the Episcopal Church Feb 25, 2017; publicly denounced tarot and fortunetelling in a video in August 2017",
+   "Stopped tarot readings, mediumship and predictions; Hay House took her deities book and its cards out of print",
+   "Former students expressed grief and betrayal; American Tarot Association said it was 'deeply disappointed'"
+  ],
+  "quote": "I'm not telling people to change their path.",
+  "primary": false,
+  "note": "Pagan news outlet; major-outlet coverage not fetched (Christian Post piece seen in search but not read)"
+ },
+ "keene": {
+  "url": "https://www.inkl.com/news/scam-the-bereaved-defraud-the-dead-the-shocking-crimes-of-america-s-greatest-psychic-conman",
+  "title": "The Guardian via inkl (Hollie Richardson): Scam the bereaved, defraud the dead: the shocking crimes of America's greatest psychic conman (preview of BBC Radio 4 podcast Fake Psychic; publication date not shown on page)",
+  "facts": [
+   "M. Lamar Keene was a prominent Tampa-based medium in the 1960s and 1970s",
+   "Learned techniques at Camp Chesterfield, an Indiana spiritualist centre",
+   "Exposed 'hot readings' using client information mediums shared with each other, and stealing jewellery then claiming spirits returned it",
+   "Confessed to being a conman in his 1976 book The Psychic Mafia; died 1996"
+  ],
+  "quote": "Keene confessed to being a conman in his 1976 book, The Psychic Mafia.",
+  "primary": false
+ },
+ "abuse_in_groups": {
+  "url": "https://huffingtonpost.co.uk/amp/entry/witches-coven-peter-petrauske-jack-kemp-child-sex-abuse_n_2299623",
+  "title": "HuffPost UK: Pagan Sex Trial: Witches' Peter Petrauske And Jack Kemp Convicted Of 'Ritualistic' Child Abuse (date not shown on page; Dec 2012 per other coverage)",
+  "facts": [
+   "Truro Crown Court, Cornwall: Peter Petrauske, 72, who described himself as high priest of a white witches' coven in St Ives, convicted of rape, aiding and abetting attempted rape, and indecent assault",
+   "Jack Kemp, 69, convicted of indecent assault and indecency with a child; acquitted on four other counts; Kemp denied involvement in paganism",
+   "Victims were young girls abused in Cornwall in the 1970s"
+  ],
+  "quote": "Two men have been convicted of carrying out \"ritualistic\" sex abuse on children as part of a witches' coven.",
+  "primary": false,
+  "note": "Present as an individual criminal case, not as typical of Pagans",
+  "also": {
+   "url": "https://cog.org/about-cog",
+   "title": "Covenant of the Goddess: About CoG",
+   "facts": [
+    "Code of ethics opens with 'An ye harm none, do as ye will'",
+    "Code also covers fair fees for services, coven autonomy, respect for traditional secrecy"
+   ],
+   "primary": true
+  }
+ },
+ "cog": {
+  "url": "https://cog.org/about-cog",
+  "title": "Covenant of the Goddess: About CoG",
+  "facts": [
+   "Founded 1975; incorporated as a California nonprofit religious organization Oct 31, 1975; describes itself as a public 501(c)(3)",
+   "Confederation of covens and solitary practitioners worshipping the Goddess and the Old Gods",
+   "Issues ministerial credentials to its qualified clergy"
+  ],
+  "quote": "An ye harm none, do as ye will.",
+  "primary": true,
+  "also": {
+   "url": "https://cog.org/how-to-join",
+   "title": "Covenant of the Goddess: How to Join",
+   "facts": [
+    "Coven: met at least monthly for 6+ months, 3+ members in formal clergy training, at least one Elder with 3+ years' practice, compatible code of ethics",
+    "Solitary: membership form, Statement of Practice, two letters of recommendation from members of two different covens or individual members",
+    "Membership offers legal recognition through ministerial credentials; Friends of CoG not eligible",
+    "Dues not listed on the page"
+   ],
+   "primary": true
+  }
+ },
+ "afa_cert": {
+  "url": "https://astrologers.com/product/afa-professional-certification-exam/",
+  "title": "American Federation of Astrologers: AFA Professional Certification Exam",
+  "facts": [
+   "AFA offers three exams in order: Advanced, Professional, Teacher; each $25 (members) or $50 (non-members); Advanced also in Spanish",
+   "Professional exam: natal astrology, up to 8 hours, open book, proctored (or at AFA HQ in Tempe, Arizona); must pass Advanced first",
+   "Covers erecting a natal chart, progressions, solar returns, horary, rectification, mundane, composite",
+   "Positions must be within five minutes of exact; results in about 14 days"
+  ],
+  "quote": "House cusps and planetary positions must be corrected to the within five minutes of exact.",
+  "primary": true,
+  "also_url": "https://astrologers.com/product-category/exams/"
+ },
+ "ncgr": {
+  "url": "https://ncgrastrology.org/?p=5012",
+  "title": "NCGR (National Council for Geocosmic Research): FAQ on PAA certification",
+  "facts": [
+   "Four levels: I astronomy and natal chart calculation; II predictive (transits, solar arc, progressions); III horary, electional, synastry, solar returns, mundane, midpoints, Uranian dial; IV rectification and client consultation",
+   "Online exams with live proctor (paper option); mostly multiple choice plus essays; English, Spanish, Turkish",
+   "Must pass each level in order; certification and title granted after Level IV: 'C.A., PAA-NCGR'",
+   "Fees not stated on page"
+  ],
+  "quote": "PAA certification and the title are granted after passing Level IV.",
+  "primary": true
+ },
+ "kepler": {
+  "url": "https://www.keplercollege.org/?p=24630",
+  "title": "Kepler College: Professional Diploma in Astrology (KPDA)",
+  "facts": [
+   "130 credits; about 3-4 years at one ten-week class per term",
+   "All classes on Zoom and recorded; covers natal, predictive techniques, history of astrology, consultation, astronomy, chart calculation",
+   "Calls itself one of the longest-established colleges of astrology in the US; tuition and accreditation not stated on page",
+   "Former degree program (separate page): graduates 2004-2012 earned AA, BA, MA under Washington Higher Education Coordinating Board authorization; ended because Kepler could not complete federal accreditation"
+  ],
+  "quote": "In 2010, Kepler had been faced with the economic reality that we could not complete our federal accreditation effort.",
+  "primary": true,
+  "also_url": "https://www.keplercollege.org/?p=6551"
+ },
+ "ata_tarot": {
+  "url": "https://benebellwen.com/2013/03/31/tcba-tarot-certification-my-experience-from-catr-to-ctm",
+  "title": "Benebell Wen (tarot author/practitioner blog): Tarot Certification: My Experience from CATR to CTM (Mar 31, 2013, with 2016-2017 updates)",
+  "facts": [
+   "Tarot Certification Board of America (TCBA) levels: CATR, CTR, CPTR, CTC, CTM, CTI, CTGM",
+   "CATR $50 (upright keywords, 1-3 card readings); CTR $50; CPTR $50 (personal code of ethics, 25 professional readings); CTC $75; author reports $300 total through CTM",
+   "Private certification from a non-profit board, not a government license",
+   "2016 update: TCBA had gone inactive; newer certifiers were for-profit without an established track record"
+  ],
+  "primary": false,
+  "note": "Practitioner's first-hand account, not TCBA's own site; American Tarot Association site not found/read. Psych Central (tarot_therapy.also) notes no certification or formal requirements exist for tarot readers."
+ },
+ "cherry_hill": {
+  "url": "https://cherryhillseminary.org/academics/degrees/",
+  "title": "Cherry Hill Seminary: Degree Programs",
+  "facts": [
+   "Master of Divinity tracks: Ministry, Advocacy & Leadership (72 credit hours); Pastoral Counseling & Chaplaincy (81); Theology & Religious History (69); each about 3 years full-time",
+   "Master of Pagan Studies: 48 credit hours, about 2 years, with thesis",
+   "Classes online (distance education); practicums and internships local, supervised",
+   "Tuition on separate page (not read); accreditation not stated",
+   "About page: origins in early-1990s Vermont Pagans; classes online since 2000; moved to South Carolina 2008; IRS 501(c)(3) March 2007"
+  ],
+  "quote": "Classes are online, i.e., distance education.",
+  "primary": true,
+  "also_url": "https://cherryhillseminary.org/?p=16"
+ }
+}
