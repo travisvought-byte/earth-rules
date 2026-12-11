@@ -26,8 +26,8 @@
   "checked": "2026-12-11",
   "caveat": "No nonprofit registration found yet.",
   "pin": true,
-  "lat": null,
-  "lon": null
+  "lat": 41.438125,
+  "lon": -81.699607
  },
  {
   "id": "cherry-hill-seminary",
@@ -116,8 +116,8 @@
   "checked": "2026-12-11",
   "caveat": "Street and founding year from Cause IQ, a nonprofit data site.",
   "pin": true,
-  "lat": null,
-  "lon": null
+  "lat": 33.361769,
+  "lon": -111.928518
  },
  {
   "id": "kepler-college",
@@ -236,8 +236,8 @@
   "checked": "2026-12-11",
   "caveat": "Street, phone and founding year from Cause IQ, a nonprofit data site.",
   "pin": true,
-  "lat": null,
-  "lon": null
+  "lat": 42.351321,
+  "lon": -79.325607
  },
  {
   "id": "national-spiritualist-association-of-churches",
@@ -326,8 +326,8 @@
   "checked": "2026-12-11",
   "caveat": "Address from Experience Columbus, the city visitors bureau. No shop website found.",
   "pin": true,
-  "lat": null,
-  "lon": null
+  "lat": 40.071107,
+  "lon": -83.018961
  },
  {
   "id": "magical-druid-columbus",
@@ -356,8 +356,8 @@
   "checked": "2026-12-11",
   "caveat": "An older article gives 3165 N. High St., so the shop may have moved. Check before you go.",
   "pin": true,
-  "lat": null,
-  "lon": null
+  "lat": 40.021177,
+  "lon": -83.013193
  },
  {
   "id": "witchlab-columbus",
@@ -386,8 +386,8 @@
   "checked": "2026-12-11",
   "caveat": "Address from Experience Columbus, the city visitors bureau. No shop website found.",
   "pin": true,
-  "lat": null,
-  "lon": null
+  "lat": 39.958311,
+  "lon": -83.032338
  },
  {
   "id": "goddess-elite",
@@ -416,8 +416,8 @@
   "checked": "2026-12-11",
   "caveat": "",
   "pin": true,
-  "lat": null,
-  "lon": null
+  "lat": 41.408002,
+  "lon": -81.941112
  },
  {
   "id": "spirit-apothecary-bedford",
@@ -446,8 +446,8 @@
   "checked": "2026-12-11",
   "caveat": "",
   "pin": true,
-  "lat": null,
-  "lon": null
+  "lat": 41.391521,
+  "lon": -81.535397
  },
  {
   "id": "oktobers-occult-shoppe",
@@ -476,8 +476,8 @@
   "checked": "2026-12-11",
   "caveat": "",
   "pin": true,
-  "lat": null,
-  "lon": null
+  "lat": 41.476878,
+  "lon": -81.776689
  },
  {
   "id": "enchanted-moments-milford",
@@ -506,8 +506,8 @@
   "checked": "2026-12-11",
   "caveat": "",
   "pin": true,
-  "lat": null,
-  "lon": null
+  "lat": 39.173118,
+  "lon": -84.296
  },
  {
   "id": "enchanted-candle-apothecary",
@@ -536,8 +536,8 @@
   "checked": "2026-12-11",
   "caveat": "",
   "pin": true,
-  "lat": null,
-  "lon": null
+  "lat": 39.434286,
+  "lon": -84.208204
  },
  {
   "id": "gravity-metaphysical-toledo",
@@ -566,8 +566,8 @@
   "checked": "2026-12-11",
   "caveat": "",
   "pin": true,
-  "lat": null,
-  "lon": null
+  "lat": 41.691827,
+  "lon": -83.618767
  },
  {
   "id": "dayton-pagan-coalition",
@@ -626,8 +626,8 @@
   "checked": "2026-12-11",
   "caveat": "",
   "pin": true,
-  "lat": null,
-  "lon": null
+  "lat": 39.735716,
+  "lon": -84.281108
  },
  {
   "id": "cleveland-pagan-pride",
@@ -656,8 +656,8 @@
   "checked": "2026-12-11",
   "caveat": "",
   "pin": true,
-  "lat": null,
-  "lon": null
+  "lat": 41.390934,
+  "lon": -81.534907
  },
  {
   "id": "rosicrucian-order-amorc",
@@ -686,8 +686,8 @@
   "checked": "2026-12-11",
   "caveat": "",
   "pin": true,
-  "lat": null,
-  "lon": null
+  "lat": 37.334698,
+  "lon": -121.922974
  },
  {
   "id": "rosicrucian-egyptian-museum",
@@ -716,8 +716,8 @@
   "checked": "2026-12-11",
   "caveat": "",
   "pin": true,
-  "lat": null,
-  "lon": null
+  "lat": 37.333066,
+  "lon": -121.922885
  },
  {
   "id": "theosophical-society-in-america",
@@ -746,8 +746,8 @@
   "checked": "2026-12-11",
   "caveat": "",
   "pin": true,
-  "lat": null,
-  "lon": null
+  "lat": 41.884348,
+  "lon": -88.106872
  },
  {
   "id": "theosophical-society-cleveland",
@@ -776,8 +776,8 @@
   "checked": "2026-12-11",
   "caveat": "Its site shows (216) 645-1225, but the call link on its site dials (216) 741-2082.",
   "pin": true,
-  "lat": null,
-  "lon": null
+  "lat": 41.4191,
+  "lon": -81.696942
  },
  {
   "id": "oto-usa",
@@ -836,8 +836,8 @@
   "checked": "2026-12-11",
   "caveat": "ZIP not on the page read.",
   "pin": true,
-  "lat": null,
-  "lon": null
+  "lat": 42.531055,
+  "lon": -70.889109
  },
  {
   "id": "ncgr",
@@ -986,8 +986,8 @@
   "checked": "2026-12-11",
   "caveat": "",
   "pin": true,
-  "lat": null,
-  "lon": null
+  "lat": 42.523445,
+  "lon": -70.891085
  },
  {
   "id": "starwood-festival",
@@ -1016,8 +1016,8 @@
   "checked": "2026-12-11",
   "caveat": "",
   "pin": true,
-  "lat": null,
-  "lon": null
+  "lat": 39.150925,
+  "lon": -82.136928
  },
  {
   "id": "wisteria-campground",
@@ -1046,8 +1046,8 @@
   "checked": "2026-12-11",
   "caveat": "Visitors are admitted only on listed event dates.",
   "pin": true,
-  "lat": null,
-  "lon": null
+  "lat": 39.150925,
+  "lon": -82.136928
  },
  {
   "id": "autumn-fires-wisteria",
@@ -1076,8 +1076,8 @@
   "checked": "2026-12-11",
   "caveat": "",
   "pin": true,
-  "lat": null,
-  "lon": null
+  "lat": 39.150925,
+  "lon": -82.136928
  },
  {
   "id": "lucky-mojo-curio-co",
@@ -1106,8 +1106,8 @@
   "checked": "2026-12-11",
   "caveat": "",
   "pin": true,
-  "lat": null,
-  "lon": null
+  "lat": 38.475328,
+  "lon": -122.89025
  },
  {
   "id": "philosophical-research-society",
@@ -1136,8 +1136,8 @@
   "checked": "2026-12-11",
   "caveat": "",
   "pin": true,
-  "lat": null,
-  "lon": null
+  "lat": 34.113665,
+  "lon": -118.277197
  },
  {
   "id": "association-research-enlightenment",
@@ -1166,8 +1166,8 @@
   "checked": "2026-12-11",
   "caveat": "Details from Cause IQ, a nonprofit data site.",
   "pin": true,
-  "lat": null,
-  "lon": null
+  "lat": 36.892404,
+  "lon": -75.989614
  },
  {
   "id": "morris-pratt-institute",
@@ -1226,8 +1226,8 @@
   "checked": "2026-12-11",
   "caveat": "",
   "pin": true,
-  "lat": null,
-  "lon": null
+  "lat": 29.959764,
+  "lon": -90.063557
  },
  {
   "id": "pa-german-cultural-heritage-center",
@@ -1256,8 +1256,8 @@
   "checked": "2026-12-11",
   "caveat": "",
   "pin": true,
-  "lat": null,
-  "lon": null
+  "lat": 40.50805,
+  "lon": -75.786111
  },
  {
   "id": "heemet-fescht",
@@ -1286,8 +1286,8 @@
   "checked": "2026-12-11",
   "caveat": "",
   "pin": true,
-  "lat": null,
-  "lon": null
+  "lat": 40.508408,
+  "lon": -75.787658
  },
  {
   "id": "the-troth",
@@ -1346,8 +1346,8 @@
   "checked": "2026-12-11",
   "caveat": "",
   "pin": true,
-  "lat": null,
-  "lon": null
+  "lat": 39.083896,
+  "lon": -84.51057
  },
  {
   "id": "beardos-curiosities",
@@ -1376,8 +1376,8 @@
   "checked": "2026-12-11",
   "caveat": "",
   "pin": true,
-  "lat": null,
-  "lon": null
+  "lat": 39.162936,
+  "lon": -84.539792
  },
  {
   "id": "oto-chariot-of-eternity-oasis",
@@ -1466,8 +1466,8 @@
   "checked": "2026-12-11",
   "caveat": "",
   "pin": true,
-  "lat": null,
-  "lon": null
+  "lat": 42.521387,
+  "lon": -70.898824
  },
  {
   "id": "rosicrucian-fellowship",
