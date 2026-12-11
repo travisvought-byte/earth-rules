@@ -16,6 +16,7 @@ import json
 import os
 import re
 import time
+import urllib.error
 import urllib.request
 import uuid
 from datetime import date
@@ -26,6 +27,8 @@ SUMMARY = os.path.join(ROOT, "_build", "pets", "summary.json")
 BMF_URL = "https://www.irs.gov/pub/irs-soi/eo_{}.csv"
 BMF_PAGE = "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf"
 CENSUS_URL = "https://geocoding.geo.census.gov/geocoder/geographies/addressbatch"
+BATCH = 1000
+POP_CSV = "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/state/totals/NST-EST2024-ALLDATA.csv"
 POP_URL = "https://api.census.gov/data/2024/pep/charv?get=NAME,POP&for=state:*&YEAR=2024"
 POP_FALLBACK = "https://api.census.gov/data/2023/acs/acs1?get=NAME,B01003_001E&for=state:*"
 UA = "Mozilla/5.0 (compatible; EarthRulesBot/1.0; +https://earthrules.org/about.html)"
@@ -92,11 +95,12 @@ def keep(row):
 
 
 def geocode(rows):
-    """rows: [(ein, street, city, state, zip)] -> {ein: result}. Census batches of up to 10,000."""
+    """rows: [(ein, street, city, state, zip)] -> {ein: result}. Census allows 10,000 per batch; smaller batches
+    finish before the gateway times out."""
     out = {}
-    for i in range(0, len(rows), 9000):
+    for i in range(0, len(rows), BATCH):
         buf = io.StringIO()
-        csv.writer(buf).writerows(rows[i:i + 9000])
+        csv.writer(buf).writerows(rows[i:i + BATCH])
         boundary = uuid.uuid4().hex
         body = io.BytesIO()
         for name, val in (("benchmark", "Public_AR_Current"), ("vintage", "Current_Current")):
@@ -108,10 +112,13 @@ def geocode(rows):
         text = None
         for attempt in range(3):
             try:
-                text = urllib.request.urlopen(req, timeout=1200).read().decode("utf-8", "replace")
+                text = urllib.request.urlopen(req, timeout=600).read().decode("utf-8", "replace")
                 break
+            except urllib.error.HTTPError as e:
+                print(f"  geocoder batch {i}: HTTP {e.code} {e.read()[:300]!r}, retry", flush=True)
+                time.sleep(20)
             except Exception as e:
-                print(f"  geocoder batch {i}: {type(e).__name__}, retry", flush=True)
+                print(f"  geocoder batch {i}: {type(e).__name__} {e}, retry", flush=True)
                 time.sleep(20)
         if text is None:
             continue
@@ -131,6 +138,19 @@ def geocode(rows):
 
 
 def population():
+    raw = get(POP_CSV, 120)
+    if raw:
+        try:
+            rows = list(csv.DictReader(io.StringIO(raw.decode("latin-1"))))
+            pops = {}
+            for r in rows:
+                if r.get("SUMLEV") == "040" and r.get("STATE", "").zfill(2) in FIPS:
+                    pops[FIPS[r["STATE"].zfill(2)]] = int(r["POPESTIMATE2024"])
+            if len(pops) >= 50:
+                return POP_CSV, pops
+            print("  population csv: only", len(pops), "states")
+        except Exception as e:
+            print("  population csv:", type(e).__name__, e)
     for url, col in ((POP_URL, "POP"), (POP_FALLBACK, "B01003_001E")):
         raw = get(url, 60)
         if not raw:
@@ -140,7 +160,7 @@ def population():
             head = rows[0]
             return url, {FIPS[r[head.index("state")]]: int(r[head.index(col)]) for r in rows[1:] if r[head.index("state")] in FIPS}
         except Exception as e:
-            print("  population:", e)
+            print("  population:", e, raw[:200])
     return "", {}
 
 
