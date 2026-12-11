@@ -1,0 +1,41 @@
+# Builds the shelter, rescue and pet help directory (earthrules.org/pets/) from the IRS Business Master File, pins
+# street addresses with the Census geocoder, rebuilds the site and commits. Runs on demand and once a month, when the
+# IRS posts its monthly update; a run whose data hasn't changed ends without a commit.
+name: Mine pet organizations
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 9 20 * *'
+  push:
+    branches: [main]
+    paths: ['scripts/mine_pets.py', '.github/workflows/mine-pets.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mine-pets
+  cancel-in-progress: false
+
+jobs:
+  mine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Mine, geocode, rebuild and commit
+        run: |
+          python3 scripts/mine_pets.py
+          git add _build/pets
+          git diff --cached --quiet -- _build/pets && { echo "Nothing new."; exit 0; }
+          python3 _build/build.py
+          git add -A
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -q -m 'Pet guide: refresh shelters, rescues and pet help from the IRS file'
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1

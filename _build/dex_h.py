@@ -18,6 +18,7 @@ ENTRIES = [
         ],
         "numbers": [("1-888-426-4435", "ASPCA Animal Poison Control, 24/7 (a fee may apply)")],
         "sections": [
+            ("The full pet guide", '''<p>For more, see the <a href="pets/index.html">pet guide</a>: <a href="pets/care.html">dog and cat care</a>, <a href="pets/help.html">help paying for pet food and vet bills</a>, <a href="pets/index.html#states">every shelter and rescue in your state</a>, <a href="pets/volunteer.html">ways to volunteer</a> and <a href="pets/veterans.html">veterans and pets</a>.</p>'''),
             ("What a pet costs", '''<p>The ASPCA estimated these yearly costs in 2021. Prices near you may be higher, so check with local shelters and vets.</p>
 <table><caption>Estimated pet costs (ASPCA, 2021)</caption><tr><th scope="col">Cost</th><th scope="col">Dog</th><th scope="col">Cat</th></tr><tr><td>First year</td><td>$3,221</td><td>$1,904</td></tr><tr><td>Each year after</td><td>$1,391</td><td>$1,149</td></tr><tr><td>Spay or neuter (once)</td><td>$300</td><td>$150</td></tr><tr><td>Food per year</td><td>$300</td><td>$225</td></tr></table>
 <p><strong>Ways to spend less:</strong> spay or neuter your pet (many shelters offer low cost or free surgery), keep up with yearly checkups, prevent fleas and ticks, brush your pet's teeth with pet toothpaste, and do not overfeed.</p>'''),

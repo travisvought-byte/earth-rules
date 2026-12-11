@@ -59,6 +59,8 @@ import occult
 PAGE_ICONS.update(occult.page_icons())
 import genealogy
 PAGE_ICONS.update(genealogy.page_icons())
+import pets
+PAGE_ICONS.update(pets.page_icons())
 PAGE_ICONS.update({_fc.page_path(s): "map_pin" for s in _fc.CARDS if s != "united-states"})
 
 def ic(name):
@@ -205,6 +207,7 @@ home = f"""
 {ai.front_door(ic)}
 {occult.front_door(ic)}
 {genealogy.front_door(ic)}
+{pets.front_door(ic)}
 <p class="lead2">Tap a picture.</p>
 {"".join(f'<section aria-labelledby="tg{n}"><h2 id="tg{n}">{g}</h2>{tiles(t)}</section>' for n, (g, t) in enumerate(TILE_GROUPS))}
 {made_for_you("mfy-h")}
@@ -508,6 +511,7 @@ counseling.build(page, ic, ext, checklist, tiles, URLS)
 ai.build(page, ic, ext, checklist, tiles, URLS)
 occult.build(page, ic, ext, checklist, tiles, URLS)
 genealogy.build(page, ic, ext, checklist, tiles, URLS)
+pets.build(page, ic, ext, checklist, tiles, URLS)
 import places
 places.build(page, ic, ext, checklist, checked, tiles, URLS)
 import factcards
