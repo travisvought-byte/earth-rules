@@ -18,7 +18,7 @@
     "vet": 2
    },
    "orgs": 117,
-   "pinned": 0,
+   "pinned": 51,
    "population": 740133,
    "read": "2026-12-11",
    "revenue": 35616540,
@@ -41,7 +41,7 @@
     "vet": 7
    },
    "orgs": 517,
-   "pinned": 0,
+   "pinned": 401,
    "population": 5157699,
    "read": "2026-12-11",
    "revenue": 61847579,
@@ -64,7 +64,7 @@
     "vet": 2
    },
    "orgs": 367,
-   "pinned": 0,
+   "pinned": 244,
    "population": 3088354,
    "read": "2026-12-11",
    "revenue": 35829704,
@@ -87,7 +87,7 @@
     "vet": 19
    },
    "orgs": 1161,
-   "pinned": 0,
+   "pinned": 927,
    "population": 7582384,
    "read": "2026-12-11",
    "revenue": 326108418,
@@ -110,7 +110,7 @@
     "vet": 78
    },
    "orgs": 4631,
-   "pinned": 0,
+   "pinned": 3306,
    "population": 39431263,
    "read": "2026-12-11",
    "revenue": 1492196094,
@@ -133,7 +133,7 @@
     "vet": 25
    },
    "orgs": 894,
-   "pinned": 0,
+   "pinned": 619,
    "population": 5957493,
    "read": "2026-12-11",
    "revenue": 321871523,
@@ -156,7 +156,7 @@
     "vet": 6
    },
    "orgs": 475,
-   "pinned": 0,
+   "pinned": 364,
    "population": 3675069,
    "read": "2026-12-11",
    "revenue": 77972732,
@@ -178,7 +178,7 @@
     "vet": 1
    },
    "orgs": 48,
-   "pinned": 0,
+   "pinned": 42,
    "population": 702250,
    "read": "2026-12-11",
    "revenue": 362588448,
@@ -200,7 +200,7 @@
     "vet": 4
    },
    "orgs": 164,
-   "pinned": 0,
+   "pinned": 138,
    "population": 1051917,
    "read": "2026-12-11",
    "revenue": 22529699,
@@ -223,7 +223,7 @@
     "vet": 57
    },
    "orgs": 2940,
-   "pinned": 0,
+   "pinned": 2515,
    "population": 23372215,
    "read": "2026-12-11",
    "revenue": 777140990,
@@ -246,7 +246,7 @@
     "vet": 14
    },
    "orgs": 1061,
-   "pinned": 0,
+   "pinned": 100,
    "population": 11180878,
    "read": "2026-12-11",
    "revenue": 177639416,
@@ -268,7 +268,7 @@
     "vet": 2
    },
    "orgs": 190,
-   "pinned": 0,
+   "pinned": 104,
    "population": 1446146,
    "read": "2026-12-11",
    "revenue": 62634326,
@@ -291,7 +291,7 @@
     "vet": 6
    },
    "orgs": 327,
-   "pinned": 0,
+   "pinned": 258,
    "population": 3241488,
    "read": "2026-12-11",
    "revenue": 67364777,
@@ -314,7 +314,7 @@
     "vet": 5
    },
    "orgs": 248,
-   "pinned": 0,
+   "pinned": 173,
    "population": 2001619,
    "read": "2026-12-11",
    "revenue": 46114421,
@@ -337,7 +337,7 @@
     "vet": 14
    },
    "orgs": 1036,
-   "pinned": 0,
+   "pinned": 827,
    "population": 12710158,
    "read": "2026-12-11",
    "revenue": 267431891,
@@ -360,7 +360,7 @@
     "vet": 14
    },
    "orgs": 718,
-   "pinned": 0,
+   "pinned": 558,
    "population": 6924275,
    "read": "2026-12-11",
    "revenue": 139679922,
@@ -382,7 +382,7 @@
     "vet": 3
    },
    "orgs": 301,
-   "pinned": 0,
+   "pinned": 228,
    "population": 2970606,
    "read": "2026-12-11",
    "revenue": 53913939,
@@ -405,7 +405,7 @@
     "vet": 4
    },
    "orgs": 540,
-   "pinned": 0,
+   "pinned": 383,
    "population": 4588372,
    "read": "2026-12-11",
    "revenue": 95283852,
@@ -428,7 +428,7 @@
     "vet": 5
    },
    "orgs": 385,
-   "pinned": 0,
+   "pinned": 300,
    "population": 4597740,
    "read": "2026-12-11",
    "revenue": 71996669,
@@ -451,7 +451,7 @@
     "vet": 13
    },
    "orgs": 623,
-   "pinned": 0,
+   "pinned": 463,
    "population": 7136171,
    "read": "2026-12-11",
    "revenue": 336486091,
@@ -474,7 +474,7 @@
     "vet": 13
    },
    "orgs": 644,
-   "pinned": 0,
+   "pinned": 511,
    "population": 6263220,
    "read": "2026-12-11",
    "revenue": 193184125,
@@ -497,7 +497,7 @@
     "vet": 5
    },
    "orgs": 222,
-   "pinned": 0,
+   "pinned": 151,
    "population": 1405012,
    "read": "2026-12-11",
    "revenue": 54776652,
@@ -520,7 +520,7 @@
     "vet": 12
    },
    "orgs": 1000,
-   "pinned": 0,
+   "pinned": 804,
    "population": 10140459,
    "read": "2026-12-11",
    "revenue": 283364476,
@@ -543,7 +543,7 @@
     "vet": 12
    },
    "orgs": 512,
-   "pinned": 0,
+   "pinned": 370,
    "population": 5793151,
    "read": "2026-12-11",
    "revenue": 133568966,
@@ -566,7 +566,7 @@
     "vet": 8
    },
    "orgs": 717,
-   "pinned": 0,
+   "pinned": 548,
    "population": 6245466,
    "read": "2026-12-11",
    "revenue": 155149318,
@@ -588,7 +588,7 @@
     "vet": 2
    },
    "orgs": 274,
-   "pinned": 0,
+   "pinned": 184,
    "population": 2943045,
    "read": "2026-12-11",
    "revenue": 29538739,
@@ -610,7 +610,7 @@
     "vet": 4
    },
    "orgs": 220,
-   "pinned": 0,
+   "pinned": 119,
    "population": 1137233,
    "read": "2026-12-11",
    "revenue": 35580565,
@@ -633,7 +633,7 @@
     "vet": 17
    },
    "orgs": 1369,
-   "pinned": 0,
+   "pinned": 1033,
    "population": 11046024,
    "read": "2026-12-11",
    "revenue": 180133851,
@@ -655,7 +655,7 @@
     "vet": 1
    },
    "orgs": 169,
-   "pinned": 0,
+   "pinned": 140,
    "population": 796568,
    "read": "2026-12-11",
    "revenue": 24570624,
@@ -677,7 +677,7 @@
     "vet": 2
    },
    "orgs": 197,
-   "pinned": 0,
+   "pinned": 148,
    "population": 2005465,
    "read": "2026-12-11",
    "revenue": 50793023,
@@ -699,7 +699,7 @@
     "vet": 3
    },
    "orgs": 176,
-   "pinned": 0,
+   "pinned": 122,
    "population": 1409032,
    "read": "2026-12-11",
    "revenue": 50862974,
@@ -722,7 +722,7 @@
     "vet": 10
    },
    "orgs": 966,
-   "pinned": 0,
+   "pinned": 397,
    "population": 9500851,
    "read": "2026-12-11",
    "revenue": 135948405,
@@ -745,7 +745,7 @@
     "vet": 5
    },
    "orgs": 331,
-   "pinned": 0,
+   "pinned": 204,
    "population": 2130256,
    "read": "2026-12-11",
    "revenue": 75302579,
@@ -767,7 +767,7 @@
     "vet": 7
    },
    "orgs": 453,
-   "pinned": 0,
+   "pinned": 371,
    "population": 3267467,
    "read": "2026-12-11",
    "revenue": 119309622,
@@ -790,7 +790,7 @@
     "vet": 26
    },
    "orgs": 1880,
-   "pinned": 0,
+   "pinned": 1429,
    "population": 19867248,
    "read": "2026-12-11",
    "revenue": 1269040909,
@@ -813,7 +813,7 @@
     "vet": 20
    },
    "orgs": 1350,
-   "pinned": 0,
+   "pinned": 1079,
    "population": 11883304,
    "read": "2026-12-11",
    "revenue": 239259743,
@@ -836,7 +836,7 @@
     "vet": 5
    },
    "orgs": 507,
-   "pinned": 0,
+   "pinned": 327,
    "population": 4095393,
    "read": "2026-12-11",
    "revenue": 45479719,
@@ -859,7 +859,7 @@
     "vet": 12
    },
    "orgs": 652,
-   "pinned": 0,
+   "pinned": 456,
    "population": 4272371,
    "read": "2026-12-11",
    "revenue": 200061029,
@@ -882,7 +882,7 @@
     "vet": 24
    },
    "orgs": 1530,
-   "pinned": 0,
+   "pinned": 1246,
    "population": 13078751,
    "read": "2026-12-11",
    "revenue": 349667469,
@@ -903,7 +903,7 @@
     "vet": 5
    },
    "orgs": 141,
-   "pinned": 0,
+   "pinned": 113,
    "population": 1112308,
    "read": "2026-12-11",
    "revenue": 28819067,
@@ -926,7 +926,7 @@
     "vet": 5
    },
    "orgs": 663,
-   "pinned": 0,
+   "pinned": 535,
    "population": 5478831,
    "read": "2026-12-11",
    "revenue": 130470982,
@@ -948,7 +948,7 @@
     "vet": 1
    },
    "orgs": 102,
-   "pinned": 0,
+   "pinned": 76,
    "population": 924669,
    "read": "2026-12-11",
    "revenue": 14705511,
@@ -971,7 +971,7 @@
     "vet": 21
    },
    "orgs": 931,
-   "pinned": 0,
+   "pinned": 722,
    "population": 7227750,
    "read": "2026-12-11",
    "revenue": 133866613,
@@ -994,7 +994,7 @@
     "vet": 44
    },
    "orgs": 3232,
-   "pinned": 0,
+   "pinned": 2417,
    "population": 31290831,
    "read": "2026-12-11",
    "revenue": 633619861,
@@ -1017,7 +1017,7 @@
     "vet": 11
    },
    "orgs": 265,
-   "pinned": 0,
+   "pinned": 192,
    "population": 3503613,
    "read": "2026-12-11",
    "revenue": 213635628,
@@ -1040,7 +1040,7 @@
     "vet": 24
    },
    "orgs": 1126,
-   "pinned": 0,
+   "pinned": 91,
    "population": 8811195,
    "read": "2026-12-11",
    "revenue": 454193780,
@@ -1062,7 +1062,7 @@
     "vet": 2
    },
    "orgs": 144,
-   "pinned": 0,
+   "pinned": 92,
    "population": 648493,
    "read": "2026-12-11",
    "revenue": 25865833,
