@@ -166,6 +166,8 @@ def build(page, ic, ext, checklist, checked, tiles, URLS):
     # ---------- Asia ----------
     continent("asia", "Asia", "The biggest continent, with many different numbers. Look yours up when you arrive.",
         numbers([("India", f"{tel('112')} for police, fire and ambulance"),
+                 ("Pakistan", f"Police {tel('15')} · Ambulance and fire {tel('1122')}"),
+                 ("Bangladesh", f"{tel('999')} for police, fire and ambulance"),
                  ("China", f"Police {tel('110')} · Ambulance {tel('120')} · Fire {tel('119')}"),
                  ("Japan", f"Police {tel('110')} · Fire and ambulance {tel('119')}"),
                  ("South Korea", f"Police {tel('112')} · Fire and ambulance {tel('119')}"),
@@ -174,7 +176,7 @@ def build(page, ic, ext, checklist, checked, tiles, URLS):
         "",
         "<p>Asia has no region-wide human rights treaty or court. Southeast Asian countries agreed the ASEAN Human Rights Declaration in 2012, but it's a statement, with no court behind it. Several Arab countries have joined the Arab Charter on Human Rights, which has a committee but no court yet. In most of Asia, your rights come from each country's own laws.</p>",
         none_yet,
-        [ukadvice("India", "india"), ukadvice("China", "china"), ukadvice("Japan", "japan"),
+        [ukadvice("India", "india"), ukadvice("Pakistan", "pakistan"), ukadvice("Bangladesh", "bangladesh"), ukadvice("China", "china"), ukadvice("Japan", "japan"),
          ukadvice("South Korea", "south-korea"), ukadvice("the Philippines", "philippines"), ukadvice("Indonesia", "indonesia"),
          ext("https://www.indonesia.travel/gb/en/general-information/staying-safe-in-indonesia", "Indonesia Travel: staying safe"),
          ext("https://asean.org/asean-human-rights-declaration/", "ASEAN Human Rights Declaration"),

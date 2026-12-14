@@ -1,0 +1,99 @@
+{
+  "slug": "pakistan",
+  "name": "Pakistan",
+  "continent": "asia",
+  "checked": "2026-12",
+  "facts": {
+    "population": {
+      "value": "255 million people",
+      "year": "2025",
+      "src": [
+        "https://api.worldbank.org/v2/country/PAK;BGD/indicator/SP.POP.TOTL?format=json&mrnev=1",
+        "World Bank: Population, total"
+      ]
+    },
+    "capital": {
+      "value": "Islamabad",
+      "year": "2026",
+      "src": [
+        "https://api.worldbank.org/v2/country/PAK;BGD?format=json",
+        "World Bank: country data, capital city"
+      ]
+    },
+    "languages": {
+      "value": "Urdu and English, plus Punjabi, Pashto, Sindhi, Balochi and Saraiki",
+      "year": "2024",
+      "src": [
+        "https://assets.publishing.service.gov.uk/media/6717aaa7d29a0f082ac9c174/Pakistan_Toponymic_Factfile.pdf",
+        "UK government: Pakistan toponymic factfile"
+      ]
+    },
+    "money": {
+      "value": "Pakistani rupee (PKR)",
+      "year": "2026",
+      "src": [
+        "https://www.sbp.org.pk/",
+        "State Bank of Pakistan: USD/PKR rates and rupee banknotes"
+      ]
+    },
+    "government": {
+      "value": "A federal republic where people elect the National Assembly, which picks the prime minister. A president, chosen by parliament and the provincial assemblies, is head of state",
+      "year": "2026",
+      "src": [
+        "https://www.constituteproject.org/constitution/Pakistan_2018",
+        "Constitute Project: Constitution of Pakistan, Articles 1, 41, 50 and 91"
+      ]
+    },
+    "religions": {
+      "value": "Mostly Muslim: about 96 in 100. About 2 in 100 Hindu, 1 in 100 Christian",
+      "year": "2020",
+      "src": [
+        "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/02/PR_2026.02.12_religious-diversity-around-the-world_appendix-c.pdf",
+        "Pew Research Center: religious composition by country, 2020 (appendix C)"
+      ]
+    },
+    "life_expectancy": {
+      "value": "68 years",
+      "year": "2024",
+      "src": [
+        "https://api.worldbank.org/v2/country/PAK;BGD/indicator/SP.DYN.LE00.IN?format=json&mrnev=1",
+        "World Bank: Life expectancy at birth, total (years)"
+      ]
+    }
+  },
+  "emergency": [
+    [
+      "15",
+      "Police"
+    ],
+    [
+      "1122",
+      "Ambulance and fire"
+    ]
+  ],
+  "help": [
+    [
+      "0304 111 1741",
+      "Rozan Counseling Helpline, for emotional support, abuse and suicide"
+    ],
+    [
+      "0300-5251717",
+      "Bedari Helpline, for violence against women and girls, weekdays 9 to 5"
+    ],
+    [
+      "1121",
+      "Child Helpline, for children and young people"
+    ]
+  ],
+  "help_src": [
+    [
+      "https://www.gov.uk/foreign-travel-advice/pakistan/getting-help",
+      "UK government: Pakistan travel advice, getting help"
+    ],
+    [
+      "https://findahelpline.com/countries/pk",
+      "findahelpline.com: helplines in Pakistan"
+    ]
+  ],
+  "note": "Police and ambulance have different numbers here: 15 for police, 1122 for ambulance and fire."
+}
