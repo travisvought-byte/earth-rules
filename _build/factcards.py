@@ -82,10 +82,74 @@ def tiles_for(cont, prefix=""):
     return out
 
 
-# Countries Nina's Map has a guide for (ninas-map.com/world/<slug>.html, checked to exist November 30, 2026).
-NINA = {s: s for s in ("argentina", "australia", "brazil", "canada", "chile", "colombia", "india", "indonesia",
-                       "japan", "kenya", "mexico", "peru", "philippines", "south-africa")}
-NINA["new-zealand"] = "aotearoa-new-zealand"
+# Sister guides' pages for each country, read from their repos by scripts/sister_pages.py (only pages that exist).
+SISTER = json.load(open(os.path.join(os.path.dirname(__file__), "sister_pages.json"), encoding="utf-8"))["pages"]
+
+# One heading per topic, in this order. Each links the sister guide's page for that country.
+# (key in SISTER, heading, icon, big words, guide name). Black communities: Afromaps' country pages can't be checked
+# from its repo yet, so that heading waits until they can.
+HUB = [("veterans", "Veterans", "veterans", "Veterans in {}", "Veteran Resource Guide"),
+       ("disability", "Disability", "equipment", "Disability help in {}", "Mobility Talk"),
+       ("moms", "Moms and families", "children", "Help for moms in {}", "Yoga Mom Talk"),
+       ("indigenous", "Indigenous peoples", "map_pin", "Indigenous peoples in {}", "Nina's Map"),
+       ("cannabis", "Cannabis law", "medical", "Cannabis laws in {}", "The Reefer")]
+
+# People from these countries in the US: Yoga Mom Talk lists groups run by and for them in every state. Spanish-speaking
+# countries go to its Latino and Hispanic section, Asian countries to its Asian American and Pacific Islander section.
+LATINO = ("argentina", "chile", "colombia", "mexico", "peru")
+AAPI = ("bangladesh", "china", "india", "indonesia", "japan", "pakistan", "philippines", "south-korea")
+
+# Words in a country's "Beliefs" fact -> Earth Rules belief pages (beliefs/<slug>.html) that describe them.
+BELIEF_WORDS = [("Christian", ("catholic", "evangelical", "mainline-protestant", "orthodox-christian")),
+                ("Muslim", ("sunni-islam", "shia-islam")),
+                ("Hindu", ("hinduism",)),
+                ("Buddhist", ("buddhism",)),
+                ("no religion", ("atheism", "agnosticism", "humanism"))]
+
+
+def belief_pages(c):
+    """Belief pages that match the religions in this country's facts, in the order the facts name them."""
+    import beliefs
+    text = c["facts"]["religions"]["value"]
+    hits = sorted(((text.find(w), pages) for w, pages in BELIEF_WORDS if w in text), key=lambda x: x[0])
+    return [beliefs.BY[s] for _, pages in hits for s in pages if s in beliefs.BY]
+
+
+def hub(slug, ic, tiles):
+    """Help for people in this country on the sister guides, one heading per topic. Empty topics are left out."""
+    c = CARDS[slug]
+    name = c["name"]
+    out = []
+
+    def ext_tiles(items):
+        return '<ul class="tiles">' + "".join(
+            f'<li><a class="tile" href="{h}" target="_blank" rel="noopener"><span class="pic">{ic(i)}</span>'
+            f'<span class="tl">{t}</span><span class="th">{d}</span><span class="sr"> (opens in a new tab)</span></a></li>'
+            for h, i, t, d in items) + "</ul>"
+
+    for key, head, icon, words, guide in HUB:
+        url = SISTER.get(key, {}).get(slug)
+        if url:
+            out.append((key, head, icon, ext_tiles([(url, icon, words.format(name), guide)])))
+    if slug in LATINO or slug in AAPI:
+        if slug in LATINO:
+            url, words = "https://www.yogamomtalk.com/latino/index.html", "Latino and Hispanic family groups"
+        else:
+            url, words = "https://www.yogamomtalk.com/aapi/index.html", "Asian American and Pacific Islander family groups"
+        out.append(("diaspora", "Diaspora groups in the US", "peer_support",
+                    f'<p>From {name} and living in the United States? These groups are run by and for your community, in every state.</p>'
+                    + ext_tiles([(url, "peer_support", words, "Yoga Mom Talk")])))
+    bel = belief_pages(c)
+    if bel:
+        out.append(("beliefs", "Beliefs", "book",
+                    f'<p>What the main faiths in {name} teach, in plain words.</p>'
+                    + tiles([(f'../beliefs/{b["slug"]}.html', "book", b["name"], b["family"], "") for b in bel]
+                            + [("../religions.html", "globe", "All world religions", "Compare them side by side", "")])))
+    if not out:
+        return ""
+    body = "".join(f'<h3 id="hub-{k}">{ic(i)} {h}</h3>{t}' for k, h, i, t in out)
+    return (f'<section aria-labelledby="hub-h"><h2 id="hub-h">{ic("link")} More for people in {name}</h2>'
+            f'<p class="lead2">Free guides made for one group of people each, opened at their page for {name}.</p>{body}</section>')
 
 
 def build(page, ic, ext, checked, tiles, URLS, continent_names):
@@ -99,15 +163,13 @@ def build(page, ic, ext, checked, tiles, URLS, continent_names):
         else:
             hl = ""
         hl += (f'<p>{ext("https://findahelpline.com/", "Find A Helpline")} lists free, checked help lines here and in more than 150 other countries.</p>')
-        if slug in NINA:
-            hl += (f'<p>Indigenous in {name}? <a href="https://ninas-map.com/world/{NINA[slug]}.html">Nina\'s Map: {name}</a> '
-                   'lists help and community for Indigenous peoples there.</p>')
         note = f'<p class="lead2">{c["note"]}</p>' if c["note"] else ""
         cont = c["continent"]
         body = f"""{note}{card(slug, ic, ext)}
 <section aria-labelledby="em-h"><h2 id="em-h">{ic("siren")} Emergency numbers</h2>{em}
 <p>Save these in your phone when you arrive.</p></section>
 <section aria-labelledby="hl-h"><h2 id="hl-h">{ic("crisis")} If you're struggling or not safe</h2>{hl}</section>
+{hub(slug, ic, tiles)}
 <section aria-labelledby="mr-h"><h2 id="mr-h">{ic("globe")} More about this part of the world</h2>{tiles([
             (f"{cont}.html", "globe", continent_names[cont], "Rights and numbers nearby", ""),
             ("../world-almanac.html", "chart", "World at a glance", "People, cities, languages", ""),

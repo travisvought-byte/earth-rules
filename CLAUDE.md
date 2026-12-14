@@ -5,6 +5,7 @@ earthrules.org. The user manual for being a person: what adults are expected to 
 - Build: `python3 _build/build.py`
 - Check before pushing: the build runs clean; `python3 scripts/check_business_links.py` when business links change
 - Edit content in `_build/`, never the built pages. Sister-guide footer line is `RELATED` in `_build/build.py`.
+- Country pages (`_build/countries/*.json`) link each sister guide's page for that country from `_build/sister_pages.json`. After adding a country, run `python3 scripts/sister_pages.py /home/claude` (reads the sister repos' file lists) and rebuild.
 
 ## Owner standards (same in all of Travis's repos)
 

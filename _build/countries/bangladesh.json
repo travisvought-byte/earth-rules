@@ -1,0 +1,95 @@
+{
+  "slug": "bangladesh",
+  "name": "Bangladesh",
+  "continent": "asia",
+  "checked": "2026-12",
+  "facts": {
+    "population": {
+      "value": "176 million people",
+      "year": "2025",
+      "src": [
+        "https://api.worldbank.org/v2/country/PAK;BGD/indicator/SP.POP.TOTL?format=json&mrnev=1",
+        "World Bank: Population, total"
+      ]
+    },
+    "capital": {
+      "value": "Dhaka",
+      "year": "2026",
+      "src": [
+        "https://api.worldbank.org/v2/country/PAK;BGD?format=json",
+        "World Bank: country data, capital city"
+      ]
+    },
+    "languages": {
+      "value": "Bangla (Bengali)",
+      "year": "2026",
+      "src": [
+        "https://www.constituteproject.org/constitution/Bangladesh_2014",
+        "Constitute Project: Constitution of Bangladesh, Article 3"
+      ]
+    },
+    "money": {
+      "value": "Bangladeshi taka (BDT)",
+      "year": "2026",
+      "src": [
+        "https://www.gov.uk/foreign-travel-advice/bangladesh/entry-requirements",
+        "UK government: Bangladesh travel advice, entry requirements"
+      ]
+    },
+    "government": {
+      "value": "A republic where people elect a parliament, and the prime minister is the member most of it supports. Parliament elects the president, who is head of state",
+      "year": "2026",
+      "src": [
+        "https://www.constituteproject.org/constitution/Bangladesh_2014",
+        "Constitute Project: Constitution of Bangladesh, Articles 1, 48, 56 and 65"
+      ]
+    },
+    "religions": {
+      "value": "Mostly Muslim: about 91 in 100. About 8 in 100 Hindu",
+      "year": "2020",
+      "src": [
+        "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/02/PR_2026.02.12_religious-diversity-around-the-world_appendix-c.pdf",
+        "Pew Research Center: religious composition by country, 2020 (appendix C)"
+      ]
+    },
+    "life_expectancy": {
+      "value": "75 years",
+      "year": "2024",
+      "src": [
+        "https://api.worldbank.org/v2/country/PAK;BGD/indicator/SP.DYN.LE00.IN?format=json&mrnev=1",
+        "World Bank: Life expectancy at birth, total (years)"
+      ]
+    }
+  },
+  "emergency": [
+    [
+      "999",
+      "Police, fire and ambulance"
+    ]
+  ],
+  "help": [
+    [
+      "+880 9638 881 888",
+      "Talk Hope, free, any time"
+    ],
+    [
+      "+880 9612-119911",
+      "Kaan Pete Roi, emotional support and suicide prevention"
+    ],
+    [
+      "1098",
+      "Bangladesh Child Helpline, free, any time"
+    ]
+  ],
+  "help_src": [
+    [
+      "https://www.gov.uk/foreign-travel-advice/bangladesh/getting-help",
+      "UK government: Bangladesh travel advice, getting help"
+    ],
+    [
+      "https://findahelpline.com/countries/bd",
+      "findahelpline.com: helplines in Bangladesh"
+    ]
+  ],
+  "note": "Dial 999 for police, fire or ambulance anywhere in Bangladesh."
+}
