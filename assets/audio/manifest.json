@@ -1650,71 +1650,6 @@
    "b9e066d937dc88b53694",
    "a9f0a1bd0e9b4daa9783"
   ],
-  "places/argentina.html": [
-   "b3bf9613cba5e93c8637",
-   "a2c87e73a994a6f586ea",
-   "583de00773eab86a093a",
-   "91c0dc4c358f19b86f5c",
-   "d2e9c8f6caf02761ea52"
-  ],
-  "places/asia.html": [
-   "9bbf3450fd278033389f",
-   "15962e32da9a3518f62b",
-   "b718224fbc6f6c59a6c1",
-   "455a1adca5a675148e8d",
-   "701491ae9cb6fdee87e7",
-   "7679e7616ff2f2b7c482",
-   "1d159846187b9bf62535"
-  ],
-  "places/australia.html": [
-   "7311c001cd3a7115c1d6",
-   "1b9310deaccc69caad7d",
-   "ac8489102983c0482b83",
-   "7f9065c33a34e771eaff",
-   "f56891e320da0e632e50"
-  ],
-  "places/brazil.html": [
-   "3bfc9f439e4348dd5b13",
-   "5a5e3a55b39b11172ca6",
-   "e41f55e51e25fb15628e",
-   "c22f1387851992ed4add",
-   "d2e9c8f6caf02761ea52"
-  ],
-  "places/canada.html": [
-   "e2cbe6cfd794ac8044b8",
-   "11caa4ab100e29863474",
-   "97e42f13a686ad6c390a",
-   "5fe4af9a57b64a02d3a5",
-   "44a97c38840e56215af9"
-  ],
-  "places/chile.html": [
-   "127319272f6244c9c1df",
-   "950086ae610ebef99ead",
-   "b48c9adcf3d08b43e9d9",
-   "8449c5fbfce6b9000a2d",
-   "d2e9c8f6caf02761ea52"
-  ],
-  "places/china.html": [
-   "b9057ff13350fa4b6661",
-   "677f06a05cc4d7ac1281",
-   "aa68c64b4b8e2036f8df",
-   "308d8bb29e960bb51a5f",
-   "1965b4a836b230ebffb4"
-  ],
-  "places/colombia.html": [
-   "9ed9039ddbdc27aa55cb",
-   "bc120b06f44137c3f8e4",
-   "2cb6e2ba04088f066534",
-   "f95b2d7fe0af54117427",
-   "d2e9c8f6caf02761ea52"
-  ],
-  "places/egypt.html": [
-   "43314124ad16e12722fc",
-   "b053fee75951d4247069",
-   "f22f3ed278cd37f5d729",
-   "0a054241c74d0081c386",
-   "63bdc99c7acf671b109f"
-  ],
   "places/europe.html": [
    "2fc740d98149e1f909d0",
    "488a840726d33bd053d5",
@@ -1724,74 +1659,11 @@
    "abb185b4635fa0247ad8",
    "a318ecff115a062cd189"
   ],
-  "places/france.html": [
-   "d93b824e33bd24b8531c",
-   "8175f116cccdd3c83535",
-   "36f684ccd601b1236270",
-   "0b29d66f889093f97449",
-   "343165e94d01b40e957b"
-  ],
-  "places/germany.html": [
-   "1ea948d75b13a428fd6b",
-   "0b28d5447543d6bc1a96",
-   "243b87ef0e37962a34c9",
-   "52b97be4615d6abea7ab",
-   "343165e94d01b40e957b"
-  ],
   "places/index.html": [
    "5ea29e1588fd45a1600d",
    "a0940682c19bc5a9c697",
    "ad5da9da448e2c526f23",
    "ba9ea07616cc7d5588b3"
-  ],
-  "places/india.html": [
-   "7014e9351b97b63cf56f",
-   "c3f500b77d5c68666ec8",
-   "fcfef391417077a4f7c6",
-   "a91a58cbc77ad5a3d495",
-   "1965b4a836b230ebffb4"
-  ],
-  "places/indonesia.html": [
-   "d2dcb4525356370a99c7",
-   "60a17e32c9f76bd98d24",
-   "1f0cea624ad0a9c44b4d",
-   "88521926a9f2f2c193a3",
-   "1965b4a836b230ebffb4"
-  ],
-  "places/japan.html": [
-   "cf254fa4466903a4774c",
-   "e1bf922c026097bf2404",
-   "906fd914cb2c74d48fc7",
-   "27606687f67eecfd941e",
-   "1965b4a836b230ebffb4"
-  ],
-  "places/kenya.html": [
-   "6a5c623b7acc8bc6f959",
-   "7cd0c8351b47003f9e60",
-   "d73c690ad593c43300f2",
-   "a742444fb3b0bd7b9270",
-   "63bdc99c7acf671b109f"
-  ],
-  "places/mexico.html": [
-   "2e59030a8de5f019a99d",
-   "62b546b9f5a6ad05c41d",
-   "97e42f13a686ad6c390a",
-   "9ff51180ac8b6ae156f2",
-   "44a97c38840e56215af9"
-  ],
-  "places/new-zealand.html": [
-   "46d29aeed3d6c6be858a",
-   "e3c1511ebaa4d4d23dd0",
-   "b2553b2707c03b9b9a71",
-   "2054eab2857f7cc95f60",
-   "f56891e320da0e632e50"
-  ],
-  "places/nigeria.html": [
-   "9ffb4b29bd2488f76f54",
-   "62b8c0fe094977be3c06",
-   "fcfef391417077a4f7c6",
-   "c8dfe30b9b68f22a7a7a",
-   "63bdc99c7acf671b109f"
   ],
   "places/north-america.html": [
    "78a92503adb09520539b",
@@ -1811,27 +1683,6 @@
    "f394c294364694b81d85",
    "7782b12244c4d496c6b1"
   ],
-  "places/peru.html": [
-   "dc37ebc21e1be68f6f09",
-   "b06457fa99af28643b9f",
-   "bf0b29ef6abc0df9ee8d",
-   "37b118c674fb3ec4107a",
-   "d2e9c8f6caf02761ea52"
-  ],
-  "places/philippines.html": [
-   "59506393cb70d37b9630",
-   "5af776ff74b344647854",
-   "97e42f13a686ad6c390a",
-   "cd43d0e7a886e520243b",
-   "1965b4a836b230ebffb4"
-  ],
-  "places/south-africa.html": [
-   "5509e19e073ab0836b23",
-   "bcce76b6df3e0b9f5589",
-   "07a6adb6160f0b74729a",
-   "67871bd8322160d6d46c",
-   "63bdc99c7acf671b109f"
-  ],
   "places/south-america.html": [
    "331957a163e9e87e825a",
    "1bae2ef956ade976951e",
@@ -1840,20 +1691,6 @@
    "11519cd5475a8de1384e",
    "a678f0d7a6b7bff10e43",
    "1bda591ebb6101dee61b"
-  ],
-  "places/south-korea.html": [
-   "6b2a2df1decfe3163618",
-   "fcd2109f0129f62a6cec",
-   "558911765115e06e9768",
-   "37281b8d733cde03bec5",
-   "1965b4a836b230ebffb4"
-  ],
-  "places/united-kingdom.html": [
-   "cebc91ba4d4995c668ae",
-   "40f11f9912ccbb5760e7",
-   "8f75d11433df95a544ab",
-   "0c579a7524ccbd821083",
-   "343165e94d01b40e957b"
   ],
   "places/us.html": [
    "9ceb849fa21a6d291977",
@@ -2130,7 +1967,6 @@
   "148e83245a746b05053f": 264,
   "14bbf7814cf126ba4fc9": 720,
   "156bbb4d313abb127398": 142,
-  "15962e32da9a3518f62b": 616,
   "15bc599d7f596db93ad3": 345,
   "16077f1777b137a0cc04": 144,
   "161355c6349b9db9ee16": 278,
@@ -2177,7 +2013,6 @@
   "1c41790533b1e967fd6d": 96,
   "1c767e7eaa58ffb37187": 1273,
   "1d01eaa960bdbc8bae32": 370,
-  "1d159846187b9bf62535": 345,
   "1d44c8ea9f44d6c82556": 313,
   "1d583d057e66142face7": 384,
   "1d721bc1d92a26d3a448": 109,
@@ -2200,7 +2035,6 @@
   "1fd3580c80918f814a2f": 363,
   "202e24b49c724fabd927": 3552,
   "204512c4962c3007451a": 130,
-  "2054eab2857f7cc95f60": 395,
   "208a7812301fdec27380": 144,
   "20ed81a1d5e5c7d16d3e": 125,
   "21327493f8752c5297da": 203,
@@ -2234,7 +2068,6 @@
   "2717bc05412bba5d1568": 255,
   "27202ee085c65f1ada2b": 151,
   "272b4e40316215c63362": 273,
-  "27606687f67eecfd941e": 466,
   "277191f9536db99909d6": 300,
   "284f86e94a9a77dbfd7b": 120,
   "29159bccbd6d77cdec81": 279,
@@ -2331,7 +2164,6 @@
   "371cc624eaa925d9204a": 245,
   "37281b8d733cde03bec5": 299,
   "379d1e71d0e993ddc469": 691,
-  "37b118c674fb3ec4107a": 361,
   "37edb43779bee920bf36": 405,
   "38164e53fe038f00828e": 224,
   "381c29804ea2acd458e5": 432,
@@ -2581,7 +2413,6 @@
   "5f8c38abe1ad0069e21e": 336,
   "5f993a21a0fb97d4d8f7": 282,
   "5faad87458dbf2967ab2": 266,
-  "5fe4af9a57b64a02d3a5": 448,
   "5ff18c0fb30e551762e0": 301,
   "602099311ebd2abe63d8": 91,
   "6066b3f07edb5ab7fbb1": 759,
@@ -2626,7 +2457,6 @@
   "6711ee220d9c318f2f12": 358,
   "675bdd6006dff1fb3030": 245,
   "677f06a05cc4d7ac1281": 752,
-  "67871bd8322160d6d46c": 467,
   "67bd2a56bff7ca8055cc": 597,
   "67cd2b037f90bef15e53": 363,
   "68286eb9922cff2b8a1e": 119,
@@ -2779,7 +2609,6 @@
   "7efc410e564f0f3dcf14": 304,
   "7f19f9bcb57401c630a5": 177,
   "7f8c7a0760246a5d49f6": 221,
-  "7f9065c33a34e771eaff": 435,
   "7faa94b56c259cf1cccc": 364,
   "800906c7adaef5ec8829": 353,
   "80cf6fafb925626dffd6": 166,
@@ -2799,7 +2628,6 @@
   "83d3b28b2b7b1da062c8": 277,
   "840d5e0803b84a34926c": 342,
   "840f8ddf729b5b99267e": 275,
-  "8449c5fbfce6b9000a2d": 386,
   "8473f05b21375a230540": 150,
   "849a16a11692c21b97e8": 270,
   "84a334b1d7d69fb373da": 164,
@@ -2825,7 +2653,6 @@
   "87fe210090a886362fed": 686,
   "8838a5294cd87d9c7126": 430,
   "8842df38071810df6556": 263,
-  "88521926a9f2f2c193a3": 312,
   "88df0dbd8941beeacfe7": 143,
   "88e9736586315a612efb": 331,
   "893429367ed1fa31f7f9": 172,
@@ -2883,7 +2710,6 @@
   "90e36cc27e98cb2b7f84": 594,
   "910a733d5c9d7d5caaab": 144,
   "911706f4979c7dc27d63": 261,
-  "91c0dc4c358f19b86f5c": 448,
   "9227553d6a8aa5aa575b": 340,
   "92473b2ed7669ce8667e": 277,
   "927f254bccb28f13170e": 100,
@@ -2967,7 +2793,6 @@
   "9f98cd793b155783f174": 95,
   "9fe27b58f9106ac57369": 967,
   "9ff203b56ce1e38323c8": 207,
-  "9ff51180ac8b6ae156f2": 321,
   "9ffb4b29bd2488f76f54": 150,
   "a03fa60c1c4d680ae88c": 426,
   "a0648a22db20e135a494": 142,
@@ -3014,7 +2839,6 @@
   "a6dd4022b7dec8ba8957": 600,
   "a707139899e369bf7c9f": 274,
   "a71715269cd2fe6a5b33": 268,
-  "a742444fb3b0bd7b9270": 369,
   "a7978cbebd5b271c0a9b": 324,
   "a7ba91d1d77afc9fc4c0": 384,
   "a7e6ea867c9c637677cf": 134,
@@ -3025,7 +2849,6 @@
   "a83c6715f01d52ad0aec": 278,
   "a879893a7303ce99e135": 441,
   "a8ae3c581923b3995990": 770,
-  "a91a58cbc77ad5a3d495": 396,
   "a9345a642013adf38adf": 320,
   "a9620f08e6cf74bbbb70": 730,
   "a97213b9d4b4ce8781a6": 539,
@@ -3184,7 +3007,6 @@
   "c1b9b3d41db34fa5233d": 252,
   "c20d9a894731fba9d818": 225,
   "c227fad7c2af15f07853": 178,
-  "c22f1387851992ed4add": 349,
   "c25be22b7db4512b1466": 257,
   "c28b8e9209761bf767d2": 818,
   "c2baa23bfbcbb376e6a0": 801,
@@ -3258,7 +3080,6 @@
   "cc79e65a872a50ff277c": 295,
   "ccae18bfe8d15c4ba52d": 273,
   "ccfbc3c1612198daabd5": 596,
-  "cd43d0e7a886e520243b": 390,
   "cd673e5e874c05db1f72": 314,
   "cd8eadc4687907c708e4": 590,
   "cdfe214efc5814492348": 272,
@@ -3522,7 +3343,6 @@
   "f8e8880895066da7f1b2": 258,
   "f8f2fdb78efb78b2434b": 142,
   "f8f3b0c257a416102aff": 129,
-  "f95b2d7fe0af54117427": 371,
   "f965c7757f1e5639884e": 612,
   "f98de53322d939d9b4ee": 298,
   "f9effd46cd7a56ebceb1": 822,
