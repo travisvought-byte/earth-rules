@@ -299,3 +299,21 @@ figure.ai-chart figcaption{font-size:15px;color:var(--muted);margin:6px 0 0}
 .ai-tool .ai-maker{color:var(--muted);margin:0}
 .ai-tool .ai-price{font-weight:600;margin:6px 0 0}
 @media print{.ai-try,.ai-check,ul.ai-stats li{break-inside:avoid}.barrow .bar{background:#333;print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+/* Home page ways in (finder.py, find.js): search, your state */
+.findbox,.statepick{background:#fff;border:2px solid var(--leaf);border-radius:14px;padding:20px 22px}
+.findbox h2,.statepick h2{display:flex;align-items:center;gap:10px}
+.find label,.stform label{display:block;font-weight:700;margin:0 0 6px}
+.find input[type=search],.stform select{width:100%;box-sizing:border-box;min-height:52px;font:inherit;font-size:20px;padding:10px 14px;border:2px solid #4b5a55;border-radius:10px;background:#fff;color:var(--ink)}
+.findn{margin:10px 0 0;color:var(--muted);font-size:16px;min-height:1.2em}
+ul.findres{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:8px}
+ul.findres a{display:block;padding:12px 14px;border:1px solid var(--line);border-left:5px solid var(--leaf);border-radius:8px;text-decoration:none;color:var(--ink);background:var(--sand)}
+ul.findres a:hover{border-color:var(--leaf);background:#e6eee8}
+ul.findres b{display:block;color:var(--link);text-decoration:underline;text-underline-offset:3px}
+ul.findres span{display:block;font-size:16px;color:var(--muted);line-height:1.4}
+.findalt,.stalt{margin:12px 0 0;font-size:16px}
+.stout h3{margin:16px 0 6px;color:var(--deep)}
+ul.stlist{padding-left:1.2em;margin:0}
+ul.stlist li{margin:6px 0}
+.stsmall{font-size:15px;color:var(--muted)}
+.stsmall::before{content:"· "}
+@media print{.findbox{display:none}}

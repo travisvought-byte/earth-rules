@@ -146,7 +146,7 @@ def page(path, title, desc, kicker, h1, lead, body, crumbs=None):
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="{NAME}"><meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{SITE}/assets/og-earth-rules.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Earth Rules: the user manual for being a person"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#17423b">
 <link rel="icon" href="{P}favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="{P}assets/site.css?v=20261208a">
+<link rel="stylesheet" href="{P}assets/site.css?v=20261219a">
 <style>.sr{{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}</style>
 <script type="application/ld+json">{json.dumps(ld)}</script>
 <script>document.documentElement.classList.add("navjs")</script>
@@ -162,7 +162,7 @@ def page(path, title, desc, kicker, h1, lead, body, crumbs=None):
 <footer><p>{NAME} is a free guide to the things everyone is expected to know and do, created and maintained by <a href="https://travisvought.com/">Travis Vought</a>. <a href="mailto:travis@vethomeguard.org?subject=Earth%20Rules%20correction">Report a mistake</a> · <a href="{P}about.html">About and sources</a> · <a href="{P}privacy.html">Privacy</a> · <a href="{P}help.html">Help lines</a></p>
 <p>General information from official and published sources, with the date each was checked. It is not legal, tax, financial or medical advice. Rules change and differ by state, so confirm with the source before you act.</p>
 <p>{RELATED}</p></footer>
-</main><script src="{P}assets/nav.js" defer></script><script src="{P}assets/read.js" defer></script><script src="{P}assets/dex.js" defer></script></body></html>
+</main><script src="{P}assets/nav.js" defer></script><script src="{P}assets/read.js" defer></script><script src="{P}assets/dex.js" defer></script><script src="{P}assets/find.js" defer></script></body></html>
 """
     out = out.replace("{P}", P)
     full = os.path.join(ROOT, path)
@@ -200,16 +200,24 @@ def tiles(items):
         for h, i, t, d, c in items) + "</ul>"
 
 
+# Home order (December 19, 2026): search, what's going on, your state, then the big sections. Benchmarked against
+# USA.gov and state new-resident checklists, which open on search and life events; see finder.py.
+import finder
+SECTIONS = [("tardy-school/index.html", "school", "Tardy School", "The lessons school skipped", ""),
+            ("men/index.html", "peer_support", "For men", "Training, mutual aid, allies", ""),
+            ("business/index.html", "store", "Start a business", "Free plan builder", ""),
+            ("ai/index.html", "device", "AI for real work", "How to use it, which one", ""),
+            ("genealogy/index.html", "book", "Find your family", "Records in every state", ""),
+            ("pets/index.html", "service_dog", "Pets and rescues", "Shelters, food, vet help", ""),
+            ("occult/index.html", "globe", "Witchcraft, tarot, astrology", "How it works, critics, map", ""),
+            ("institutional-literacy/index.html", "rights_legal", "Institutional Literacy 101", "How courts and agencies work", "")]
 home = f"""
+{finder.search_box(ic)}
+{finder.life_events(ic, tiles)}
+{finder.state_picker(ic)}
 {tardy.front_door(ic)}
-{men.front_door(ic)}
-{business.front_door(ic)}
-{ai.front_door(ic)}
-{occult.front_door(ic)}
-{genealogy.front_door(ic)}
-{pets.front_door(ic)}
-<p class="lead2">Tap a picture.</p>
 {"".join(f'<section aria-labelledby="tg{n}"><h2 id="tg{n}">{g}</h2>{tiles(t)}</section>' for n, (g, t) in enumerate(TILE_GROUPS))}
+<section aria-labelledby="sec-h"><h2 id="sec-h">Big sections</h2><p class="lead2">Whole guides inside Earth Rules.</p>{tiles(SECTIONS[1:])}</section>
 {made_for_you("mfy-h")}
 <section aria-labelledby="rg-h"><h2 id="rg-h">Explore your life</h2><p class="lead2">{len(dex.REGIONS)} regions. Learn them in any order and watch your progress fill up. <a href="explore.html">See the whole map</a>.</p>{dex.region_cards(ic, PAGE_ICONS)}</section>
 <section aria-labelledby="why-h" class="panel"><h2 id="why-h">Why this exists</h2><p>Nobody hands you a manual. School covers the quadratic formula and skips how to file a tax return, build credit, change your address or make a friend after college. It also tends to teach the steps before it says what they're for, which is backwards for most people (see <a href="learn-why-first.html">learn the why first</a>). Earth Rules puts those things in one place, in plain words, with a link to the official source for every rule and the date it was checked.</p><p>Where someone already explains a topic well, such as the IRS, USA.gov or Khan Academy, we link to them instead of rewriting it.</p></section>
@@ -217,7 +225,7 @@ home = f"""
 URLS.append(page("index.html", "Earth Rules: the user manual for being a person",
                  "A free, plain guide to what everyone is expected to know and do: taxes, credit, moving, checkups, making friends, what's normal, and a yearly calendar of what comes due.",
                  "EARTH RULES", "The user manual for being a person.",
-                 "What you have to do, what's yours, and where to get help. Tap a picture to start.",
+                 "What you have to do, what's yours, and where to get help. Search, or start from what's going on.",
                  home))
 
 # ---------------- Calendar ----------------
@@ -442,7 +450,7 @@ URLS.append(page("stages.html", "Life stages: what to do and when | Earth Rules"
 URLS.append(page("states/index.html", "Rules by state | Earth Rules",
                  "The rules that change by state: licenses, registration, state taxes and voting. Ohio first, more states coming.",
                  "EARTH RULES · STATES", "Rules by state.", "Licenses, registration, state taxes and voting change from state to state.",
-                 '<section aria-labelledby="sx"><h2 id="sx">Choose a state</h2><div class="grid"><a class="card" href="ohio.html"><div class="iconrow">' + ic("map_pin") + '<h3>Ohio</h3></div><p>License, registration, state tax, voting and where to get help.</p></a><a class="card" href="../help-groups.html#sg-states"><div class="iconrow">' + ic("peer_support") + '<h3>Help groups, every state</h3></div><p>AA offices, NA, Al-Anon, NAMI and gambling help in all 50 states and DC.</p></a></div><p>More states are being added one at a time, each checked against the state\'s own pages.</p></section>'))
+                 finder.state_picker(ic) + '<section aria-labelledby="sx"><h2 id="sx">Full state rule pages</h2><div class="grid"><a class="card" href="ohio.html"><div class="iconrow">' + ic("map_pin") + '<h3>Ohio</h3></div><p>License, registration, state tax, voting and where to get help.</p></a><a class="card" href="../help-groups.html#sg-states"><div class="iconrow">' + ic("peer_support") + '<h3>Help groups, every state</h3></div><p>AA offices, NA, Al-Anon, NAMI and gambling help in all 50 states and DC.</p></a></div><p>More states are being added one at a time, each checked against the state\'s own pages.</p></section>'))
 
 oh = f"""
 <section aria-labelledby="o1"><h2 id="o1">Driving and your car</h2>{checklist([
@@ -481,13 +489,19 @@ ab = f"""
 URLS.append(page("about.html", "About Earth Rules: who runs it and where the facts come from | Earth Rules",
                  "Who runs Earth Rules, where its information comes from, and how it is made accessible.",
                  "EARTH RULES · ABOUT", "About Earth Rules.", "Who runs it, where the facts come from, and how to report a mistake.", ab))
-pv = """<section aria-labelledby="p1"><h2 id="p1">Privacy</h2><ul><li>There is no sign-in, and nothing you choose on this site is saved or sent anywhere.</li><li>A visit counter, GoatCounter, counts page views without cookies. It records the page, the site you came from, your browser and screen size, and an approximate country. It does not store your IP address.</li><li>The site is hosted on GitHub Pages, which may keep server logs, including IP addresses, for security.</li><li>Links to other sites go to organizations with their own privacy practices.</li></ul></section>"""
+pv = """<section aria-labelledby="p1"><h2 id="p1">Privacy</h2><ul><li>There is no sign-in, and nothing you choose or type on this site is sent anywhere. The state you pick and the topics you mark as learned are kept only in your own browser, so the site remembers them next time; clearing your browser data removes them. Search runs on your device.</li><li>A visit counter, GoatCounter, counts page views without cookies. It records the page, the site you came from, your browser and screen size, and an approximate country. It does not store your IP address.</li><li>The site is hosted on GitHub Pages, which may keep server logs, including IP addresses, for security.</li><li>Links to other sites go to organizations with their own privacy practices.</li></ul></section>"""
 URLS.append(page("privacy.html", "Privacy | Earth Rules", "What Earth Rules collects: a cookie-free visit counter and nothing else.",
                  "EARTH RULES · PRIVACY", "Privacy.", "What this site collects, which is very little.", pv))
 page("404.html", "Page not found | Earth Rules", "That page isn't here.", "EARTH RULES", "That page isn't here.",
-     "It may have moved.", '<section><p><a href="/">Go to the home page</a>.</p></section>'
+     "It may have moved. Search for it, or go to the home page.", finder.search_box(ic, heading="Search for it") + '<section><p><a href="/">Go to the home page</a>.</p></section>'
      # Pages that moved into a section (December 7, 2026): the old address goes straight to the new one.
      '<script>if(location.pathname==="/business.html")location.replace("/business/");</script>')
+
+# The 404 page is served at whatever address was asked for, so its links and files must start from the site root.
+_p404 = os.path.join(ROOT, "404.html")
+_s = open(_p404, encoding="utf-8").read()
+_s = re.sub(r'(href|src)="(?!https?:|mailto:|tel:|#|/)([^"]+)"', r'\1="/\2"', _s)
+open(_p404, "w", encoding="utf-8").write(_s)
 
 # ---------------- Your rights ----------------
 import sys
@@ -535,4 +549,4 @@ with open(os.path.join(ROOT, "CNAME"), "w") as f:
     f.write("earthrules.org\n")
 with open(os.path.join(ROOT, "favicon.svg"), "w") as f:
     f.write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="#17423b"/><path d="M14 26c8-2 10 6 18 4s8-10 16-8M12 40c10-3 14 5 22 2s10-8 18-6" stroke="#f0d79a" stroke-width="4" fill="none" stroke-linecap="round"/></svg>')
-print(len(URLS), "pages")
+print(len(URLS), "pages;", finder.write_search_index(ROOT, URLS, SITE), "in the search index")
