@@ -74,12 +74,20 @@ def front_door(ic):
 def build(page, ic, checklist, tiles, URLS, all_topics):
     known = {t[0]: t for t in all_topics}
 
+    # Each tile shows "Learned" once the visitor marks that topic learned (assets/dex.js, kept on the device only),
+    # and the bar above the tiles counts them, so people can see how far they've come.
     def group_tiles(items):
-        out = []
-        for path, hint in items:
-            _, title, _, icon = known[path]
-            out.append(("{P}" + path, icon, title, hint, ""))
-        return tiles(out)
+        return '<ul class="tiles">' + "".join(
+            f'<li><a class="tile" href="{{P}}{path}" data-slug="{path}"><span class="pic">{ic(known[path][3])}</span>'
+            f'<span class="tl">{known[path][1]}</span><span class="th">{hint}</span>'
+            f'<span class="dx-done" hidden>{ic("yes")}<span>Learned</span></span></a></li>' for path, hint in items) + "</ul>"
+
+    slugs = [path for _, items in GROUPS for path, _ in items]
+    slugs = list(dict.fromkeys(slugs))
+    progress = (f'<div class="dxprog" data-slugs="{" ".join(slugs)}"><p id="ts-prog"><strong>You\'ve learned '
+                f'<span class="dx-n">0</span> of {len(slugs)}</strong> <span class="dx-hint">Open a lesson and tap '
+                f'"Mark as learned" near the top to fill this up. It\'s saved on this device only.</span></p>'
+                f'<progress max="{len(slugs)}" value="0" aria-labelledby="ts-prog"></progress></div>')
 
     def ext_tiles(items):
         return '<ul class="tiles">' + "".join(
@@ -95,7 +103,7 @@ def build(page, ic, checklist, tiles, URLS, all_topics):
 <section aria-labelledby="ts-e" class="panel"><h2 id="ts-e">Institutional Literacy 101</h2><p class="lead2">{literacy.PRINCIPLE}</p><p>Nine lessons on how power really works: who has it, what limits it, how to read the rules for yourself, and how to push back when an institution gets it wrong.</p><div class="finder"><a href="{{P}}{literacy.HUB}">{ic("rights_legal")}<span>Start Institutional Literacy 101</span></a></div></section>
 <section aria-labelledby="ts-f" class="panel"><h2 id="ts-f">Phone calls without the freeze</h2><p class="lead2">Pick it up. Say who you are. Say what you're calling about.</p><p>What a phone is for, a short history from Bell to the cell phone, and fill-in-the-blank scripts for appointments, questions, voicemail and answering.</p><div class="finder"><a href="{{P}}{phone.PATH}">{ic("phone")}<span>Open the phone guide</span></a></div></section>
 <section aria-labelledby="ts-g" class="panel"><h2 id="ts-g">Learn the why first</h2><p class="lead2">Know what it's for before you learn the steps.</p><p>Why being taught backwards makes things slide off, what that may mean for attention, and how to ask for the purpose first.</p><div class="finder"><a href="{{P}}{whyfirst.PATH}">{ic("navigation")}<span>Learn the why first</span></a></div></section>
-<section aria-labelledby="ts-c"><h2 id="ts-c">Start anywhere</h2><p class="lead2">Tap a picture. Any order, any speed.</p>{groups}
+<section aria-labelledby="ts-c"><h2 id="ts-c">Start anywhere</h2><p class="lead2">Tap a picture. Any order, any speed.</p>{progress}{groups}
 <p>Or <a href="{{P}}explore.html">explore the whole manual</a>: {len(all_topics)} topics, learned in any order.</p></section>
 <section aria-labelledby="ts-d"><h2 id="ts-d">Help made for you</h2><p>Free guides with help for neurodivergent kids, adults and families.</p>{ext_tiles(MADE_FOR_YOU)}</section>
 """
