@@ -54,7 +54,7 @@ def search_box(ic, hid="find-h", heading="Search Earth Rules"):
             f'<form class="find" role="search" data-find hidden onsubmit="return false">'
             f'<label for="{hid}-q">What do you need to know?</label>'
             f'<div class="findrow"><input id="{hid}-q" type="search" autocomplete="off" spellcheck="true" '
-            f'placeholder="Try: change my address, W-2, eviction" aria-describedby="{hid}-n">'
+            f'placeholder="Try: W-2, eviction, passport" aria-describedby="{hid}-n">'
             f'</div><p id="{hid}-n" class="findn" role="status" aria-live="polite"></p>'
             f'<ul class="findres"></ul></form>'
             f'<p class="findalt">Or browse <a href="{{P}}explore.html">every topic on one map</a>.</p></section>')
