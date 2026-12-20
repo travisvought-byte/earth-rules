@@ -122,6 +122,14 @@ def scroll_tables(body):
     return re.sub(r'(?<!tabindex="0">)<table\b.*?</table>', one, body, flags=re.S)
 
 
+def site_ld(desc):
+    """WebSite markup for the home page: the site's name, address and description, and who makes it (the footer says so)."""
+    data = {"@context": "https://schema.org", "@type": "WebSite", "@id": SITE + "/#website", "name": NAME, "url": SITE + "/",
+            "description": desc, "inLanguage": "en-US",
+            "publisher": {"@type": "Person", "name": "Travis Vought", "url": "https://travisvought.com/"}}
+    return '<script type="application/ld+json">' + json.dumps(data).replace("</", "<\\/") + "</script>"
+
+
 def page(path, title, desc, kicker, h1, lead, body, crumbs=None):
     depth = path.count("/")
     P = "../" * depth
@@ -148,7 +156,7 @@ def page(path, title, desc, kicker, h1, lead, body, crumbs=None):
 <link rel="icon" href="{P}favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{P}assets/site.css?v=20261219a">
 <style>.sr{{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}</style>
-<script type="application/ld+json">{json.dumps(ld)}</script>
+<script type="application/ld+json">{json.dumps(ld)}</script>{site_ld(desc) if path == "index.html" else ""}
 <script>document.documentElement.classList.add("navjs")</script>
 {gc}
 </head>
@@ -549,4 +557,9 @@ with open(os.path.join(ROOT, "CNAME"), "w") as f:
     f.write("earthrules.org\n")
 with open(os.path.join(ROOT, "favicon.svg"), "w") as f:
     f.write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="#17423b"/><path d="M14 26c8-2 10 6 18 4s8-10 16-8M12 40c10-3 14 5 22 2s10-8 18-6" stroke="#f0d79a" stroke-width="4" fill="none" stroke-linecap="round"/></svg>')
+# Last: each page's lastmod in sitemap.xml is the day its file last changed (scripts/sitemap_lastmod.py, page-dates.json).
+sys.path.insert(0, os.path.join(ROOT, "scripts"))
+import sitemap_lastmod
+from pathlib import Path as _Path
+sitemap_lastmod.stamp(_Path(ROOT))
 print(len(URLS), "pages;", finder.write_search_index(ROOT, URLS, SITE), "in the search index")
