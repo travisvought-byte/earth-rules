@@ -2,7 +2,7 @@
  "_about": "Counts from the IRS Exempt Organizations Business Master File (one file per state, https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf) filtered to animal welfare organizations by NTEE code and name; population from https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/state/totals/NST-EST2024-ALLDATA.csv. Built by scripts/mine_pets.py.",
  "bmf_page": "https://www.irs.gov/charities-non-profits/exempt-organizations-business-master-file-extract-eo-bmf",
  "population_source": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/state/totals/NST-EST2024-ALLDATA.csv",
- "read": "2026-12-11",
+ "read": "2026-12-20",
  "states": {
   "AK": {
    "assets": 65748458,
@@ -20,7 +20,7 @@
    "orgs": 117,
    "pinned": 51,
    "population": 740133,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 35616540,
    "revenue_reported": 109,
    "source": "https://www.irs.gov/pub/irs-soi/eo_ak.csv"
@@ -43,7 +43,7 @@
    "orgs": 517,
    "pinned": 401,
    "population": 5157699,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 61847579,
    "revenue_reported": 449,
    "source": "https://www.irs.gov/pub/irs-soi/eo_al.csv"
@@ -66,7 +66,7 @@
    "orgs": 367,
    "pinned": 244,
    "population": 3088354,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 35829704,
    "revenue_reported": 321,
    "source": "https://www.irs.gov/pub/irs-soi/eo_ar.csv"
@@ -89,7 +89,7 @@
    "orgs": 1161,
    "pinned": 927,
    "population": 7582384,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 326108418,
    "revenue_reported": 969,
    "source": "https://www.irs.gov/pub/irs-soi/eo_az.csv"
@@ -112,7 +112,7 @@
    "orgs": 4631,
    "pinned": 3691,
    "population": 39431263,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 1492196094,
    "revenue_reported": 3850,
    "source": "https://www.irs.gov/pub/irs-soi/eo_ca.csv"
@@ -135,7 +135,7 @@
    "orgs": 894,
    "pinned": 619,
    "population": 5957493,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 321871523,
    "revenue_reported": 784,
    "source": "https://www.irs.gov/pub/irs-soi/eo_co.csv"
@@ -158,7 +158,7 @@
    "orgs": 475,
    "pinned": 364,
    "population": 3675069,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 77972732,
    "revenue_reported": 425,
    "source": "https://www.irs.gov/pub/irs-soi/eo_ct.csv"
@@ -180,7 +180,7 @@
    "orgs": 48,
    "pinned": 42,
    "population": 702250,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 362588448,
    "revenue_reported": 44,
    "source": "https://www.irs.gov/pub/irs-soi/eo_dc.csv"
@@ -202,7 +202,7 @@
    "orgs": 164,
    "pinned": 138,
    "population": 1051917,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 22529699,
    "revenue_reported": 134,
    "source": "https://www.irs.gov/pub/irs-soi/eo_de.csv"
@@ -225,7 +225,7 @@
    "orgs": 2940,
    "pinned": 2515,
    "population": 23372215,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 777140990,
    "revenue_reported": 2447,
    "source": "https://www.irs.gov/pub/irs-soi/eo_fl.csv"
@@ -248,7 +248,7 @@
    "orgs": 1061,
    "pinned": 842,
    "population": 11180878,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 177639416,
    "revenue_reported": 912,
    "source": "https://www.irs.gov/pub/irs-soi/eo_ga.csv"
@@ -270,7 +270,7 @@
    "orgs": 190,
    "pinned": 104,
    "population": 1446146,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 62634326,
    "revenue_reported": 163,
    "source": "https://www.irs.gov/pub/irs-soi/eo_hi.csv"
@@ -293,7 +293,7 @@
    "orgs": 327,
    "pinned": 258,
    "population": 3241488,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 67364777,
    "revenue_reported": 286,
    "source": "https://www.irs.gov/pub/irs-soi/eo_ia.csv"
@@ -316,7 +316,7 @@
    "orgs": 248,
    "pinned": 173,
    "population": 2001619,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 46114421,
    "revenue_reported": 205,
    "source": "https://www.irs.gov/pub/irs-soi/eo_id.csv"
@@ -339,7 +339,7 @@
    "orgs": 1036,
    "pinned": 827,
    "population": 12710158,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 267431891,
    "revenue_reported": 903,
    "source": "https://www.irs.gov/pub/irs-soi/eo_il.csv"
@@ -362,7 +362,7 @@
    "orgs": 718,
    "pinned": 558,
    "population": 6924275,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 139679922,
    "revenue_reported": 628,
    "source": "https://www.irs.gov/pub/irs-soi/eo_in.csv"
@@ -384,7 +384,7 @@
    "orgs": 301,
    "pinned": 228,
    "population": 2970606,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 53913939,
    "revenue_reported": 259,
    "source": "https://www.irs.gov/pub/irs-soi/eo_ks.csv"
@@ -407,7 +407,7 @@
    "orgs": 540,
    "pinned": 383,
    "population": 4588372,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 95283852,
    "revenue_reported": 477,
    "source": "https://www.irs.gov/pub/irs-soi/eo_ky.csv"
@@ -430,7 +430,7 @@
    "orgs": 385,
    "pinned": 300,
    "population": 4597740,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 71996669,
    "revenue_reported": 338,
    "source": "https://www.irs.gov/pub/irs-soi/eo_la.csv"
@@ -453,7 +453,7 @@
    "orgs": 623,
    "pinned": 463,
    "population": 7136171,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 336486091,
    "revenue_reported": 543,
    "source": "https://www.irs.gov/pub/irs-soi/eo_ma.csv"
@@ -476,7 +476,7 @@
    "orgs": 644,
    "pinned": 511,
    "population": 6263220,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 193184125,
    "revenue_reported": 556,
    "source": "https://www.irs.gov/pub/irs-soi/eo_md.csv"
@@ -499,7 +499,7 @@
    "orgs": 222,
    "pinned": 151,
    "population": 1405012,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 54776652,
    "revenue_reported": 200,
    "source": "https://www.irs.gov/pub/irs-soi/eo_me.csv"
@@ -522,7 +522,7 @@
    "orgs": 1000,
    "pinned": 804,
    "population": 10140459,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 283364476,
    "revenue_reported": 878,
    "source": "https://www.irs.gov/pub/irs-soi/eo_mi.csv"
@@ -545,7 +545,7 @@
    "orgs": 512,
    "pinned": 370,
    "population": 5793151,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 133568966,
    "revenue_reported": 462,
    "source": "https://www.irs.gov/pub/irs-soi/eo_mn.csv"
@@ -568,7 +568,7 @@
    "orgs": 717,
    "pinned": 548,
    "population": 6245466,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 155149318,
    "revenue_reported": 589,
    "source": "https://www.irs.gov/pub/irs-soi/eo_mo.csv"
@@ -590,7 +590,7 @@
    "orgs": 274,
    "pinned": 184,
    "population": 2943045,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 29538739,
    "revenue_reported": 222,
    "source": "https://www.irs.gov/pub/irs-soi/eo_ms.csv"
@@ -612,7 +612,7 @@
    "orgs": 220,
    "pinned": 119,
    "population": 1137233,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 35580565,
    "revenue_reported": 193,
    "source": "https://www.irs.gov/pub/irs-soi/eo_mt.csv"
@@ -635,7 +635,7 @@
    "orgs": 1369,
    "pinned": 1033,
    "population": 11046024,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 180133851,
    "revenue_reported": 1184,
    "source": "https://www.irs.gov/pub/irs-soi/eo_nc.csv"
@@ -657,7 +657,7 @@
    "orgs": 169,
    "pinned": 140,
    "population": 796568,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 24570624,
    "revenue_reported": 154,
    "source": "https://www.irs.gov/pub/irs-soi/eo_nd.csv"
@@ -679,7 +679,7 @@
    "orgs": 197,
    "pinned": 148,
    "population": 2005465,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 50793023,
    "revenue_reported": 178,
    "source": "https://www.irs.gov/pub/irs-soi/eo_ne.csv"
@@ -701,7 +701,7 @@
    "orgs": 176,
    "pinned": 122,
    "population": 1409032,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 50862974,
    "revenue_reported": 154,
    "source": "https://www.irs.gov/pub/irs-soi/eo_nh.csv"
@@ -724,7 +724,7 @@
    "orgs": 966,
    "pinned": 777,
    "population": 9500851,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 135948405,
    "revenue_reported": 833,
    "source": "https://www.irs.gov/pub/irs-soi/eo_nj.csv"
@@ -747,7 +747,7 @@
    "orgs": 331,
    "pinned": 204,
    "population": 2130256,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 75302579,
    "revenue_reported": 289,
    "source": "https://www.irs.gov/pub/irs-soi/eo_nm.csv"
@@ -769,7 +769,7 @@
    "orgs": 453,
    "pinned": 371,
    "population": 3267467,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 119309622,
    "revenue_reported": 365,
    "source": "https://www.irs.gov/pub/irs-soi/eo_nv.csv"
@@ -792,7 +792,7 @@
    "orgs": 1880,
    "pinned": 1429,
    "population": 19867248,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 1269040909,
    "revenue_reported": 1643,
    "source": "https://www.irs.gov/pub/irs-soi/eo_ny.csv"
@@ -815,7 +815,7 @@
    "orgs": 1350,
    "pinned": 1079,
    "population": 11883304,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 239259743,
    "revenue_reported": 1144,
    "source": "https://www.irs.gov/pub/irs-soi/eo_oh.csv"
@@ -838,7 +838,7 @@
    "orgs": 507,
    "pinned": 327,
    "population": 4095393,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 45479719,
    "revenue_reported": 429,
    "source": "https://www.irs.gov/pub/irs-soi/eo_ok.csv"
@@ -861,7 +861,7 @@
    "orgs": 652,
    "pinned": 456,
    "population": 4272371,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 200061029,
    "revenue_reported": 566,
    "source": "https://www.irs.gov/pub/irs-soi/eo_or.csv"
@@ -884,7 +884,7 @@
    "orgs": 1530,
    "pinned": 1246,
    "population": 13078751,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 349667469,
    "revenue_reported": 1322,
    "source": "https://www.irs.gov/pub/irs-soi/eo_pa.csv"
@@ -905,7 +905,7 @@
    "orgs": 141,
    "pinned": 113,
    "population": 1112308,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 28819067,
    "revenue_reported": 124,
    "source": "https://www.irs.gov/pub/irs-soi/eo_ri.csv"
@@ -928,7 +928,7 @@
    "orgs": 663,
    "pinned": 535,
    "population": 5478831,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 130470982,
    "revenue_reported": 558,
    "source": "https://www.irs.gov/pub/irs-soi/eo_sc.csv"
@@ -950,7 +950,7 @@
    "orgs": 102,
    "pinned": 76,
    "population": 924669,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 14705511,
    "revenue_reported": 84,
    "source": "https://www.irs.gov/pub/irs-soi/eo_sd.csv"
@@ -973,7 +973,7 @@
    "orgs": 931,
    "pinned": 722,
    "population": 7227750,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 133866613,
    "revenue_reported": 838,
    "source": "https://www.irs.gov/pub/irs-soi/eo_tn.csv"
@@ -996,7 +996,7 @@
    "orgs": 3232,
    "pinned": 2417,
    "population": 31290831,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 633619861,
    "revenue_reported": 2760,
    "source": "https://www.irs.gov/pub/irs-soi/eo_tx.csv"
@@ -1019,7 +1019,7 @@
    "orgs": 265,
    "pinned": 192,
    "population": 3503613,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 213635628,
    "revenue_reported": 219,
    "source": "https://www.irs.gov/pub/irs-soi/eo_ut.csv"
@@ -1042,7 +1042,7 @@
    "orgs": 1126,
    "pinned": 838,
    "population": 8811195,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 454193780,
    "revenue_reported": 969,
    "source": "https://www.irs.gov/pub/irs-soi/eo_va.csv"
@@ -1064,7 +1064,7 @@
    "orgs": 144,
    "pinned": 92,
    "population": 648493,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 25865833,
    "revenue_reported": 128,
    "source": "https://www.irs.gov/pub/irs-soi/eo_vt.csv"
@@ -1087,7 +1087,7 @@
    "orgs": 901,
    "pinned": 635,
    "population": 7958180,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 241741127,
    "revenue_reported": 785,
    "source": "https://www.irs.gov/pub/irs-soi/eo_wa.csv"
@@ -1110,7 +1110,7 @@
    "orgs": 652,
    "pinned": 506,
    "population": 5960975,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 160344327,
    "revenue_reported": 565,
    "source": "https://www.irs.gov/pub/irs-soi/eo_wi.csv"
@@ -1133,7 +1133,7 @@
    "orgs": 269,
    "pinned": 161,
    "population": 1769979,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 40155015,
    "revenue_reported": 230,
    "source": "https://www.irs.gov/pub/irs-soi/eo_wv.csv"
@@ -1155,7 +1155,7 @@
    "orgs": 138,
    "pinned": 78,
    "population": 587618,
-   "read": "2026-12-11",
+   "read": "2026-12-20",
    "revenue": 57023389,
    "revenue_reported": 115,
    "source": "https://www.irs.gov/pub/irs-soi/eo_wy.csv"
