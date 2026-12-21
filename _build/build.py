@@ -48,6 +48,8 @@ PAGE_ICONS.update(karen.page_icons())
 import men
 import counseling
 PAGE_ICONS.update(counseling.page_icons())
+import diabetes
+PAGE_ICONS.update(diabetes.page_icons())
 import groups
 PAGE_ICONS.update(men.page_icons())
 PAGE_ICONS.update(groups.page_icons())
@@ -211,6 +213,8 @@ def tiles(items):
 # Home order (December 19, 2026): search, what's going on, your state, then the big sections. Benchmarked against
 # USA.gov and state new-resident checklists, which open on search and life events; see finder.py.
 import finder
+# Built before the home page, whose "What's going on?" tiles check that each page exists.
+diabetes.build(page, ic, ext, checklist, tiles, URLS)
 SECTIONS = [("tardy-school/index.html", "school", "Tardy School", "The lessons school skipped", ""),
             ("men/index.html", "peer_support", "For men", "Training, mutual aid, allies", ""),
             ("business/index.html", "store", "Start a business", "Free plan builder", ""),
@@ -387,7 +391,7 @@ URLS.append(page("whats-normal.html", "What's normal: averages for income, home 
 ck_rows = [("Blood pressure", "Adults 18 and older"), ("Depression", "Adults"), ("Anxiety", "Adults under 65"),
            ("Hepatitis C", "Once, ages 18 to 79"), ("HIV", "Ages 15 to 65"),
            ("Cervical cancer", "Ages 21 to 65, on a schedule set with your clinician"),
-           ("Prediabetes and type 2 diabetes", "Ages 35 to 70 who are overweight"),
+           ('<a href="diabetes.html">Prediabetes and type 2 diabetes</a>', "Ages 35 to 70 who are overweight"),
            ("Breast cancer (mammogram)", "Every 2 years, ages 40 to 74"), ("Colorectal cancer", "Ages 45 to 75"),
            ("Lung cancer", "Ages 50 to 80 with a heavy smoking history who smoke now or quit within 15 years")]
 table = '<table><caption>Common screenings recommended by the U.S. Preventive Services Task Force</caption><thead><tr><th scope="col">Screening</th><th scope="col">Who</th></tr></thead><tbody>' + "".join(
@@ -398,6 +402,7 @@ ckp = f"""
  ("medical", "A checkup with a primary care clinician, and a dental cleaning."),
  ("medical", "Ask which vaccines you're due for; CDC posts the adult schedule and pharmacies can give most of them."),
 ])}</section>
+<section aria-labelledby="k4"><h2 id="k4">Told you have diabetes or prediabetes?</h2><p>What the A1C means, free and covered classes, $35 and free insulin programs, and your rights at work: <a href="diabetes.html">diabetes</a>.</p></section>
 <section aria-labelledby="k3"><h2 id="k3">Reading about a condition</h2><p>{ext("https://medlineplus.gov/", "MedlinePlus")}, from the National Library of Medicine, explains conditions, tests and medicines in plain language. It's a place to learn, not a diagnosis. Bring your questions to a doctor, nurse or pharmacist.</p></section>
 {checked([ext("https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics/uspstf-a-and-b-recommendations", "USPSTF A and B recommendations"), ext("https://medlineplus.gov/", "MedlinePlus"), ext("https://www.cdc.gov/vaccines/", "CDC vaccines")])}
 """
@@ -422,6 +427,7 @@ hp = f"""
 <li><a class="tile" href="https://www.consumerfinance.gov/" target="_blank" rel="noopener"><span class="pic">{ic("dollar")}</span><span class="tl">Money trouble</span><span class="th">Debt, bills, scams</span><span class="sr"> (opens in a new tab)</span></a></li>
 <li><a class="tile" href="https://www.usa.gov/benefits" target="_blank" rel="noopener"><span class="pic">{ic("benefits")}</span><span class="tl">Benefits</span><span class="th">Government help</span><span class="sr"> (opens in a new tab)</span></a></li>
 <li><a class="tile" href="help-groups.html"><span class="pic">{ic("peer_support")}</span><span class="tl">Help groups</span><span class="th">AA, NA, grief, every state</span></a></li>
+<li><a class="tile" href="diabetes.html"><span class="pic">{ic("medical")}</span><span class="tl">Diabetes</span><span class="th">Insulin costs, first steps</span></a></li>
 <li><a class="tile" href="free-counseling.html"><span class="pic">{ic("chat_q")}</span><span class="tl">Counseling, no money</span><span class="th">Free and cheap options</span></a></li>
 <li><a class="tile" href="men/struggling.html"><span class="pic">{ic("comfort")}</span><span class="tl">For men</span><span class="th">When you're not okay</span></a></li>
 </ul></section>

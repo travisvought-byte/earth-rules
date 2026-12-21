@@ -129,6 +129,7 @@ def build(page, ic, ext, checklist, checked, tiles, URLS):
  ("medical", ext("https://findahealthcenter.hrsa.gov/", "Community health centers") + " charge on a sliding scale by income, including dental at many of them."),
  ("siren", "Emergency rooms must check and stabilize you even if you can't pay. See <a href=\"rights/patients.html\">your rights as a patient</a>."),
  ("dollar", "Hospitals run by nonprofits must have a financial assistance policy. Ask for it before you pay a big bill."),
+ ("dollar", "Need insulin and can't afford it? Medicare caps it at $35 a month, and drugmakers run $35 and free programs: see <a href=\"diabetes.html#insulin\">paying for insulin</a>."),
  ("map_pin", "<strong>American Indian or Alaska Native?</strong> The " + ext("https://www.ihs.gov/aboutihs/", "Indian Health Service") + " and tribal and urban Indian clinics provide health care for Native people; each clinic sets who it serves. <a href=\"https://ninas-map.com/help.html#health\">Nina's Map: health care for Native people</a> lists them, with a map of clinics near you."),
 ])}</section>
 {checked([ext("https://medicaid.ohio.gov/", "Ohio Department of Medicaid"), ext("https://www.medicare.gov/", "Medicare.gov"), ext("https://www.healthcare.gov/", "HealthCare.gov"),
