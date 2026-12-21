@@ -32,6 +32,7 @@ LIFE_EVENTS = [
     ("credit.html", "chart", "Fixing my credit", "Reports, scores, debt"),
     ("coverage.html", "medical", "Need health coverage", "Medicaid, Marketplace, work"),
     ("pregnancy-birth.html", "children", "Having a baby", "Care, leave, paperwork"),
+    ("diabetes.html", "medical", "Diagnosed with diabetes", "First steps, insulin costs"),
     ("marriage.html", "heart", "Getting married", "License, names, money"),
     ("when-someone-dies.html", "comfort", "Someone died", "First days, papers, estate"),
     ("scams.html", "lock", "Scammed or hacked", "Stop it, report it"),

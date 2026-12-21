@@ -16,7 +16,7 @@ REGIONS = [
         ("help-groups.html", "Help groups", "AA, NA, grief, every state"), ("free-counseling.html", "Counseling, no money", "Free and cheap options"), "immigration-basics"]),
     ("body", "Body", "medical", "#a8323e", "Keep yourself and the people around you alive and well.", [
         "first-aid", ("body-basics.html", "Sleep and food", "The basics that run everything"),
-        ("checkups.html", "Checkups", "What to get and when"), "nutrition-labels", "mental-health-first-aid",
+        ("checkups.html", "Checkups", "What to get and when"), ("diabetes.html", "Diabetes", "Help after a diagnosis"), "nutrition-labels", "mental-health-first-aid",
         "sex-ed-consent", ("coverage.html", "Health coverage", "Medicaid, Medicare, VA")]),
     ("home", "Home", "housing", "#7a5410", "A roof, food on the stove, and things that don't break on you.", [
         ("basics.html", "Basics", "Food, heat, phone, child care"), "cleaning",

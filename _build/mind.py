@@ -222,6 +222,7 @@ def build(page, ic, ext, checklist, checked, tiles, URLS):
  ("food", "Eat mostly real food you can recognize: vegetables, fruit, beans, eggs, meat, fish and whole grains. Cut back on highly processed food and sugary drinks. Drink water."),
  ("dollar", "Cheap and healthy: dry beans, rice, oats, eggs, frozen vegetables, bananas."),
  ("transportation", "Move about 150 minutes a week, like a 30-minute walk five days a week. Any movement beats none."),
+ ("chart", "Told your blood sugar is high, or that you have prediabetes? A free or covered class can cut the risk of type 2 diabetes in half. See <a href=\"diabetes.html#prevent\">diabetes</a>."),
 ])}</section>
 <section aria-labelledby="bb3"><h2 id="bb3">{ic("reuse")} Boredom</h2>
 <p>Boredom isn't a problem to fix with a phone. It's often the feeling right before an idea. But long stretches of nothing to do can push people toward drinking, betting and scrolling.</p>{checklist([
