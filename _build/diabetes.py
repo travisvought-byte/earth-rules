@@ -11,7 +11,7 @@ Rules for this page:
   (owner direction, November 28, 2026).
 - Insulin help and state copay caps come from Ephraim's Law's research files, copied unchanged into
   _build/diabetes/help_programs.json and _build/diabetes/state_caps.json (from travisvought-byte/EphraimsLaw data/).
-  Every field is kept; each row cites its own original source and check date. Refresh by copying them again.
+  Every field is kept; each row cites its own official source and check date (all 51 rows, cap or no cap). Refresh by copying them again.
 Imported by build.py."""
 import html
 import json
@@ -164,24 +164,39 @@ def build(page, ic, ext, checklist, tiles, URLS):
               '<th scope="col">How to get it</th><th scope="col">Source</th></tr></thead><tbody>' + "".join(prow) + "</tbody></table>")
 
     # ---- state caps, from Ephraim's Law's state_caps.json (every field shown) ----
-    common = {s["covers"] for s in CAPS["states"]}
-    common_txt = common.pop().rstrip(";").strip() if len(common) == 1 else ""
     crow = []
+    n_cap = sum(1 for s in CAPS["states"] if s.get("status") == "cap" and s["state"] != "District of Columbia")
+    n_none = sum(1 for s in CAPS["states"] if s.get("status") != "cap")
     for s in CAPS["states"]:
-        covers = "Same as the note above" if common_txt and s["covers"].rstrip(";").strip() == common_txt else e(s["covers"].rstrip(";"))
-        srcs = "; ".join(ext(x["url"], e(x["label"])) for x in s["sources"])
-        status = " Official source checked." if s.get("official_source_status") == "verified" else ""
+        srcs = "; ".join(ext(x["url"], e(x["label"])) + (f' ({e(x["kind"])})' if x.get("kind") else "") for x in s["sources"])
+        if s.get("places_checked"):
+            srcs = (srcs + ". " if srcs else "") + "Official sites checked: " + e(s["places_checked"])
+        extra = ""
+        if s.get("notes"):
+            extra += f'<br><span class="dz-small">{e(s["notes"])}</span>'
+        if s.get("unconfirmed"):
+            extra += f'<br><span class="dz-small"><strong>Not yet confirmed:</strong> {e(s["unconfirmed"])}</span>'
+        if s.get("status") == "cap":
+            capcell = f'<strong>{e(s["cap"])}</strong>'
+            who = e(s.get("covers", ""))
+            if s.get("plans"):
+                who += f'<br><strong>Plans:</strong> {e(s["plans"])}'
+            lawcell = e(s.get("law") or "Not named by the source") + f'<br><span class="dz-small">In effect: {e(s.get("effective") or "Not stated")}</span>'
+            emerg = e(s.get("emergency_supply") or "None in the law")
+        else:
+            capcell = '<strong>No state cap</strong>'
+            who = "Only federal rules apply (Medicare's $35 cap, and drugmaker programs above)."
+            lawcell = e(s.get("law") or "No state law found")
+            emerg = "None in state law"
         crow.append(
-            f'<tr><th scope="row">{e(s["state"])}</th><td><strong>{e(s["cap"])}</strong></td>'
-            f'<td>{e(s.get("law") or "Not named by the source")}</td><td>{e(s.get("effective") or "Not stated")}</td>'
-            f'<td>{e(s.get("emergency_supply") or "None listed")}</td><td class="dz-small">{covers}</td>'
-            f'<td class="dz-small">{srcs}.{status} Checked {_iso(s["checked"])}.</td></tr>')
-    ctable = ('<table class="dz-tbl"><caption>State insulin copay caps for state-regulated health plans</caption><thead><tr>'
-              '<th scope="col">State</th><th scope="col">Cap</th><th scope="col">Law</th><th scope="col">In effect</th>'
-              '<th scope="col">Emergency supply</th><th scope="col">Who it covers</th><th scope="col">Source</th></tr></thead><tbody>'
+            f'<tr><th scope="row">{e(s["state"])}</th><td>{capcell}</td>'
+            f'<td class="dz-small">{who}{extra}</td><td class="dz-small">{lawcell}</td>'
+            f'<td class="dz-small">{emerg}</td>'
+            f'<td class="dz-small">{srcs}. Checked {_iso(s["checked"])}.</td></tr>')
+    ctable = ('<table class="dz-tbl"><caption>Insulin copay caps in all 50 states and D.C., each from the state\'s own law</caption><thead><tr>'
+              '<th scope="col">State</th><th scope="col">Cap</th><th scope="col">What it covers and which plans</th>'
+              '<th scope="col">Law</th><th scope="col">Emergency supply</th><th scope="col">Source</th></tr></thead><tbody>'
               + "".join(crow) + "</tbody></table>")
-    not_listed = ("Alaska, Arizona, Arkansas, Florida, Georgia, Hawaii, Idaho, Indiana, Iowa, Kansas, Michigan, Mississippi, Missouri, "
-                  "North Carolina, Ohio, Pennsylvania, South Carolina, South Dakota, Tennessee, Wisconsin, Wyoming")
 
     made_for = tiles([
         ("https://www.yogamomtalk.com/help/diabetes.html", "children", "Mom or parent", "Yoga Mom Talk", ""),
@@ -244,9 +259,8 @@ def build(page, ic, ext, checklist, tiles, URLS):
 <p class="dz-small">Not yet covered in Ephraim's Law's research: {e("; ".join(x for x in PROGRAMS.get("not_researched", []) if not x.startswith("State insulin copay caps")))}.</p></section>
 
 <section aria-labelledby="caps"><h2 id="caps">{ic("map_pin")} Insulin copay caps by state</h2>
-<p>Many states cap what you pay for insulin at the pharmacy. <strong>Who these caps cover:</strong> {e(common_txt)}. In plain words: if your job's health plan is <strong>self-funded</strong> (the employer pays the claims itself), state caps don't reach it. Ask HR which kind you have.</p>
-<p>Most rows rest on the American Diabetes Association's state list, an advocacy group's summary, labeled <strong>secondary, not official</strong> below. Rows that also cite the state's own law say so.</p>{ctable}
-<p><strong>No cap found yet:</strong> {not_listed} were not on the American Diabetes Association list and have not been checked. Ohio, the Heart of America, has no state insulin cap; Ephraim's Law tracks the <a href="{EL_HELP}">bills waiting in the Ohio General Assembly</a>.</p></section>
+<p>{n_cap} states and D.C. cap what you pay for insulin at the pharmacy; {n_none} states have no state cap. Each row below comes from the state's own law or insurance regulator, read on the date shown. <strong>Who these caps cover:</strong> state-regulated (fully insured) health plans. In plain words: if your job's health plan is <strong>self-funded</strong> (the employer pays the claims itself), a state cap usually doesn't reach it. Ask HR which kind you have. On Medicare, the federal $35 cap above applies in every state.</p>{ctable}
+<p>Ohio, the Heart of America, has no state insulin cap; Ephraim's Law tracks the <a href="{EL_HELP}">bills waiting in the Ohio General Assembly</a>.</p></section>
 
 <section aria-labelledby="rights"><h2 id="rights">{ic("rights_legal")} Your rights: work, driving, flying</h2>
 <h3>{ic("work_school")} At work</h3>{checklist([
