@@ -184,9 +184,9 @@ def build(page, ic, ext, checklist, tiles, URLS):
                   "North Carolina, Ohio, Pennsylvania, South Carolina, South Dakota, Tennessee, Wisconsin, Wyoming")
 
     made_for = tiles([
-        ("https://www.yogamomtalk.com/", "children", "Mom or parent", "Yoga Mom Talk", ""),
-        ("https://guide.vethomeguard.org/", "veterans", "Veteran or military family", "Veteran Resource Guide", ""),
-        ("https://mobilitytalk.org/", "equipment", "Amputation, vision loss or disability", "Mobility Talk", ""),
+        ("https://www.yogamomtalk.com/help/diabetes.html", "children", "Mom or parent", "Yoga Mom Talk", ""),
+        ("https://guide.vethomeguard.org/diabetes.html", "veterans", "Veteran or military family", "Veteran Resource Guide", ""),
+        ("https://mobilitytalk.org/diabetes-disability.html", "equipment", "Amputation, vision loss or disability", "Mobility Talk", ""),
         ("https://ninas-map.com/help.html#health", "map_pin", "Native American or Indigenous", "Nina's Map: Native health care", ""),
         ("https://afromaps.org/", "independent_living", "Black, or building Black community", "Afromaps", ""),
         (EL, "dollar", "Insulin prices and votes", "Ephraim's Law", ""),
@@ -295,9 +295,9 @@ def build(page, ic, ext, checklist, tiles, URLS):
 <p class="lead2">Free guides, each made for one group of people. Tap the one that fits you.</p>{made_for}
 {checklist([
  ("map_pin", "<strong>American Indian and Alaska Native people:</strong> Congress created the " + src("sdpi", "Special Diabetes Program for Indians") + " in 1997. Run by the Indian Health Service, it funds diabetes treatment and prevention at IHS, Tribal and Urban Indian health programs across the country. Ask your clinic about its diabetes program, or find clinics on <a href=\"https://ninas-map.com/help.html#health\">Nina's Map</a>."),
- ("veterans", "<strong>Veterans:</strong> VA health care, benefits and local help in every state are in the <a href=\"https://guide.vethomeguard.org/\">Veteran Resource Guide</a>. Coverage options are on <a href=\"{{P}}coverage.html#va\">health coverage</a>."),
- ("equipment", "<strong>Living with amputation, nerve damage or vision loss:</strong> <a href=\"https://mobilitytalk.org/\">Mobility Talk</a> lists equipment, disability benefits and help in every state."),
- ("children", "<strong>Moms and parents:</strong> <a href=\"https://www.yogamomtalk.com/\">Yoga Mom Talk</a> gathers help for families, including during pregnancy."),
+ ("veterans", "<strong>Veterans:</strong> VA health care, benefits and local help in every state are in the <a href=\"https://guide.vethomeguard.org/diabetes.html\">Veteran Resource Guide's diabetes page</a>. Coverage options are on <a href=\"{{P}}coverage.html#va\">health coverage</a>."),
+ ("equipment", "<strong>Living with amputation, nerve damage or vision loss:</strong> <a href=\"https://mobilitytalk.org/diabetes-disability.html\">Mobility Talk's diabetes and disability guide</a> lists equipment, disability benefits and help in every state."),
+ ("children", "<strong>Moms and parents:</strong> <a href=\"https://www.yogamomtalk.com/help/diabetes.html\">Yoga Mom Talk: Diabetes in the family</a> covers kids with type 1, school rights, camps and gestational diabetes."),
 ])}</section>
 
 <section aria-labelledby="emergency"><h2 id="emergency">{ic("siren")} Emergencies: lows and DKA</h2>
