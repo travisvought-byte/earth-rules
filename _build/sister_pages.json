@@ -1,12 +1,12 @@
 {
   "about": "Written by scripts/sister_pages.py from each sister guide's file list on origin/main. Each entry maps an Earth Rules country slug to the public URL of that guide's page for it.",
-  "checked": "2026-12-14",
+  "checked": "2026-12-21",
   "commits": {
-    "veterans": "vhg-veteran-resident-guide@0f13041d1",
-    "disability": "mobility@f72ce73",
-    "moms": "ohiomom@810de081",
-    "indigenous": "Native@ab4b7f5",
-    "cannabis": "ohio-cannabis-directory@916f603"
+    "veterans": "vhg-veteran-resident-guide@b0225ea2e",
+    "disability": "mobility@ec86214",
+    "moms": "ohiomom@486b0792",
+    "indigenous": "Native@c47866e",
+    "cannabis": "ohio-cannabis-directory@5dbffb66"
   },
   "pages": {
     "veterans": {
@@ -84,6 +84,7 @@
       "brazil": "https://ninas-map.com/world/brazil.html",
       "canada": "https://ninas-map.com/world/canada.html",
       "chile": "https://ninas-map.com/world/chile.html",
+      "china": "https://ninas-map.com/world/china.html",
       "colombia": "https://ninas-map.com/world/colombia.html",
       "india": "https://ninas-map.com/world/india.html",
       "indonesia": "https://ninas-map.com/world/indonesia.html",
